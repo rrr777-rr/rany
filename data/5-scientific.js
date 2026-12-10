@@ -1840,6 +1840,69 @@ window.DATA_5_SCIENTIFIC = {
 }] },
 
     arabic:  { name: 'اللغة العربية',     icon: '📚', chapters: [] },
-    english: { name: 'اللغة الإنجليزية', icon: '🇬🇧', chapters: [] }
+    english: { name: 'اللغة الإنجليزية', icon: '🇬🇧', chapters: [
+     {
+  id: 1,
+  name: 'Unit 1: Present Simple Tense (المضارع البسيط)',
+  icon: '📝',
+  color: '#1E90FF',
+  questions: [
+    { 
+      type: 'mcq', 
+      q: 'متى نستخدم زمن المضارع البسيط؟\n(When do we use the Present Simple tense?)', 
+      options: ['للأشياء التي تحدث بانتظام أو حقائق ثابتة', 'للأحداث التي تحدث الآن', 'للأحداث التي حدثت في الماضي', 'للخطط المستقبلية'], 
+      correct: 0 
+    },
+    { 
+      type: 'mcq', 
+      q: 'أي فاعل يأخذ فعلاً ينتهي بـ (s) في المضارع البسيط؟\n(Which subject takes a verb ending in (s) in the Present Simple?)', 
+      options: ['He, She, It', 'I, We, You, They', 'They, He, I', 'We, She, You'], 
+      correct: 0 
+    },
+    { 
+      type: 'mcq', 
+      q: 'اختر الجملة الصحيحة:\n(Choose the correct sentence:)', 
+      options: ['She always gets up early on Monday.', 'She always get up early on Monday.', 'She always getting up early on Monday.', 'She always got up early on Monday.'], 
+      correct: 0 
+    },
+    { 
+      type: 'mcq', 
+      q: 'أي من الكلمات التالية تعتبر ظرف تكرار؟\n(Which of the following is an adverb of frequency?)', 
+      options: ['Usually', 'Yesterday', 'Tomorrow', 'Now'], 
+      correct: 0 
+    },
+    { 
+      type: 'mcq', 
+      q: 'هم (____) إلى الحديقة كل جمعة.\n(They (____) to the park every Friday.)', 
+      options: ['go', 'goes', 'going', 'went'], 
+      correct: 0 
+    },
+    { 
+      type: 'tf', 
+      q: 'كلمة "Never" هي ظرف تكرار يستخدم مع المضارع البسيط.\n(The word "Never" is an adverb of frequency used with Present Simple.)', 
+      answer: true 
+    },
+    { 
+      type: 'tf', 
+      q: 'نضيف حرف (s) للفعل عندما يكون الفاعل "I" أو "They".\n(We add (s) to the verb when the subject is "I" or "They".)', 
+      answer: false 
+    },
+    { 
+      type: 'match', 
+      q: 'طابق الكلمة مع معناها:\n(Match the word with its meaning:)', 
+      pairs: [
+        { left: 'Usually', right: 'عادةً' }, 
+        { left: 'Always', right: 'دائماً' }, 
+        { left: 'Sometimes', right: 'بعض الوقت' }
+      ] 
+    },
+    { 
+      type: 'essay', 
+      q: 'املأ الفراغ: هو (يعمل) ____ هناك يوم السبت.\n(Fill in the blank: He (work) ____ there on Saturday.)', 
+      modelAnswer: 'works' 
+    }
+  ]
+}, 
+    ] }
   }
 };
