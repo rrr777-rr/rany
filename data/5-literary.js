@@ -1840,7 +1840,519 @@ window.DATA_5_LITERARY = {
 }] },
 
     arabic:  { name: 'اللغة العربية',     icon: '📚', chapters: [] },
-    english: { name: 'اللغة الإنجليزية', icon: '🇬🇧', chapters: [] },
+    english: { name: 'اللغة الإنجليزية', icon: '🇬🇧', chapters: [
+      {
+  id: 1,
+  name: 'Unit 1: Present Simple Tense (المضارع البسيط)',
+  icon: '📝',
+  color: '#1E90FF',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن المضارع البسيط؟\nWhen do we use the Present Simple tense?', options: ['للأشياء التي تحدث بانتظام أو حقائق ثابتة', 'للأحداث التي تحدث الآن', 'للأحداث التي حدثت في الماضي', 'للخطط المستقبلية'], correct: 0 },
+    { type: 'mcq', q: 'أي فاعل يأخذ فعلاً ينتهي بـ (s) في المضارع البسيط؟\nWhich subject takes a verb ending in (s) in the Present Simple?', options: ['He, She, It', 'I, We, You, They', 'They, He, I', 'We, She, You'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة الصحيحة:\nChoose the correct sentence:', options: ['She always gets up early on Monday.', 'She always get up early on Monday.', 'She always getting up early on Monday.', 'She always got up early on Monday.'], correct: 0 },
+    { type: 'mcq', q: 'أي من الكلمات التالية تعتبر ظرف تكرار؟\nWhich of the following is an adverb of frequency?', options: ['Usually', 'Yesterday', 'Tomorrow', 'Now'], correct: 0 },
+    { type: 'mcq', q: 'هم (____) إلى الحديقة كل جمعة.\nThey (____) to the park every Friday.', options: ['go', 'goes', 'going', 'went'], correct: 0 },
+    { type: 'tf', q: 'كلمة "Never" هي ظرف تكرار يستخدم مع المضارع البسيط.\nThe word "Never" is an adverb of frequency used with Present Simple.', answer: true },
+    { type: 'tf', q: 'نضيف حرف (s) للفعل عندما يكون الفاعل "I" أو "They".\nWe add (s) to the verb when the subject is "I" or "They".', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Usually', right: 'عادةً' }, { left: 'Always', right: 'دائماً' }, { left: 'Sometimes', right: 'بعض الوقت' }] },
+    { type: 'essay', q: 'املأ الفراغ: هو (يعمل) ____ هناك يوم السبت.\nFill in the blank: He (work) ____ there on Saturday.', modelAnswer: 'works' }
+  ]
+},
+{
+  id: 2,
+  name: 'Unit 1: Present Simple (Negative & Questions)',
+  icon: '❓',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم don\'t في النفي؟\nWhen do we use don\'t in negative sentences?', options: ['مع I, you, we, they', 'مع He, She, It', 'مع الأسماء المفردة فقط', 'مع جميع الضمائر'], correct: 0 },
+    { type: 'mcq', q: 'متى نستخدم doesn\'t في النفي؟\nWhen do we use doesn\'t?', options: ['مع He, She, It', 'مع I, We, You, They', 'مع الأسماء الجمع', 'مع الضمير I فقط'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة المنفية الصحيحة:\nChoose the correct negative sentence:', options: ['He doesn\'t work there.', 'He don\'t work there.', 'He doesn\'t works there.', 'He not work there.'], correct: 0 },
+    { type: 'mcq', q: 'كيف نكوّن السؤال في المضارع البسيط؟\nHow do we form a question in Present Simple?', options: ['نضع Do أو Does قبل الفاعل', 'نضع Do أو Does بعد الفاعل', 'نضيف s للفعل', 'نستخدم don\'t فقط'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الصحيح:\nChoose the correct question:', options: ['Does she always go to bed late?', 'Does she always goes to bed late?', 'Do she always go to bed late?', 'She does always go to bed late?'], correct: 0 },
+    { type: 'tf', q: 'نستخدم Doesn\'t مع الضمير They.\nWe use Doesn\'t with the pronoun They.', answer: false },
+    { type: 'tf', q: 'في السؤال نضع Do أو Does قبل الفاعل.\nIn questions, we put Do or Does before the subject.', answer: true },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Don\'t', right: 'لا (للنفي مع الجمع)' }, { left: 'Doesn\'t', right: 'لا (للنفي مع المفرد)' }, { left: 'Do / Does', right: 'أدوات الاستفهام' }] },
+    { type: 'essay', q: 'أكمل النفي: هو لا يعمل هنا.\nComplete the negative: He ____ (not/work) here.', modelAnswer: 'doesn\'t work' }
+  ]
+},
+{
+  id: 3,
+  name: 'Unit 1: Short Answers (الاجابات القصيرة)',
+  icon: '💬',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'كيف نبدأ الجواب القصير إذا كان الجواب بـ "نعم"؟\nHow do we start a short answer if it is "Yes"?', options: ['نكتب Yes ثم نضع ضمير الفاعل ثم Do أو Does', 'نكتب Yes فقط', 'نكتب Yes ثم الفعل الرئيسي', 'نكتب No ثم الضمير'], correct: 0 },
+    { type: 'mcq', q: 'كيف نبدأ الجواب القصير إذا كان الجواب بـ "لا"؟\nHow do we start a short answer if it is "No"?', options: ['نكتب No ثم ضمير الفاعل ثم don\'t أو doesn\'t', 'نكتب No فقط', 'نكتب No ثم الفعل الرئيسي', 'نكتب Yes ثم الضمير'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Do you know Bilal?\nWhat is the short answer for: Do you know Bilal?', options: ['Yes, I do.', 'Yes, I know.', 'Yes, you do.', 'Yes, I am.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Does the DVD player work?\nWhat is the short answer for: Does the DVD player work?', options: ['Yes, it does.', 'Yes, it is.', 'Yes, it works.', 'Yes, he does.'], correct: 0 },
+    { type: 'mcq', q: 'ماذا نستخدم في الجواب القصير لضمير "They" في حالة النفي؟\nWhat do we use in the short answer for "They" in the negative?', options: ['No, they don\'t.', 'No, they doesn\'t.', 'No, they aren\'t.', 'No, they not.'], correct: 0 },
+    { type: 'tf', q: 'في الجواب القصير نعيد الفعل الرئيسي كما هو.\nIn the short answer, we repeat the main verb as it is.', answer: false },
+    { type: 'tf', q: 'إذا كان السؤال بـ Does، يكون الجواب بـ Yes, he/she/it does.\nIf the question is with Does, the answer is Yes, he/she/it does.', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Do you remember me?', right: 'Yes, I do.' }, { left: 'Does he work here?', right: 'No, he doesn\'t.' }, { left: 'Do they play football?', right: 'Yes, they do.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير: Does she study English?\nAnswer with a short answer (Yes):', modelAnswer: 'Yes, she does.' }
+  ]
+},
+{
+  id: 4,
+  name: 'Unit 1: Correcting Verbs (تصحيح الأفعال)',
+  icon: '✏️',
+  color: '#CD5C5C',
+  questions: [
+    { type: 'mcq', q: 'عند تصحيح القوس لفاعل جمع (I, we, you, they)، ماذا نفعل؟\nWhen correcting the bracket for a plural subject, what do we do?', options: ['نفتح الحل ونستخدم الفعل مجرد بدون أي تغيير', 'نضيف s للفعل', 'نضيف es للفعل', 'نحذف الفعل'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان الفاعل مفرد (he, she, it)، ماذا نفعل بالفعل؟\nIf the subject is singular, what do we do to the verb?', options: ['نضيف s أو es للفعل', 'نتركه مجرد', 'نضيف ing', 'نحذفه'], correct: 0 },
+    { type: 'mcq', q: 'أي من الأفعال التالية نضيف له (es) عند التصحيح؟\nWhich of the following verbs takes (es) when corrected?', options: ['go', 'play', 'see', 'eat'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الفعل في: He always (work) there on Saturday?\nWhat is the corrected verb in: He always (work) there on Saturday?', options: ['works', 'work', 'working', 'worked'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الفعل في: My sister always (go) to bed late?\nWhat is the corrected verb in: My sister always (go) to bed late?', options: ['goes', 'go', 'going', 'went'], correct: 0 },
+    { type: 'tf', q: 'الأفعال التي تنتهي بـ (sh, ch, o, x, ss, s) نضيف لها (es).\nVerbs ending in (sh, ch, o, x, ss, s) take (es).', answer: true },
+    { type: 'tf', q: 'الفعل (see) في جملة we often (see) يحتاج إلى إضافة s.\nThe verb (see) in we often (see) needs an (s).', answer: false },
+    { type: 'match', q: 'طابق الفعل مع تصحيحه الصحيح:\nMatch the verb with its correct form:', pairs: [{ left: 'go', right: 'goes' }, { left: 'get up', right: 'gets up' }, { left: 'see', right: 'see' }] },
+    { type: 'essay', q: 'صحح الفعل: She always (get up) early.\nCorrect the verb: She always (get up) early.', modelAnswer: 'gets up' }
+  ]
+},
+{
+  id: 5,
+  name: 'Unit 1: Correcting Verbs (Have/Not)',
+  icon: '✏️',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'إذا كان القوس يحتوي على فعل (have) وكان الفاعل مفرد (he, she, it)، ماذا نفعل؟\nIf the bracket has (have) and the subject is singular, what do we do?', options: ['نحولها إلى has', 'نتركها have', 'نحذفها', 'نضيف ing'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان القوس يحتوي على (not)، ماذا نفعل عند التصحيح؟\nIf the bracket has (not), what do we do when correcting?', options: ['نضع don\'t أو doesn\'t بعد الفاعل ونحذف not', 'نضع don\'t أو doesn\'t قبل الفاعل', 'نترك not كما هي', 'نحذف الفعل'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الفعل في: She never (have) breakfast?\nWhat is the corrected verb in: She never (have) breakfast?', options: ['has', 'have', 'having', 'had'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الفعل في: He (not work) on Fridays?\nWhat is the corrected verb in: He (not work) on Fridays?', options: ['doesn\'t work', 'don\'t work', 'not works', 'doesn\'t works'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الفعل في: We (not usually go out) in the middle of the day?\nWhat is the corrected verb in: We (not usually go out) in the middle of the day?', options: ['don\'t usually go out', 'doesn\'t usually go out', 'not usually go out', 'don\'t usually went out'], correct: 0 },
+    { type: 'tf', q: 'عند التصحيح مع الفاعل المفرد نضع doesn\'t بعد الفاعل.\nWhen correcting with a singular subject, we put doesn\'t after the subject.', answer: true },
+    { type: 'tf', q: 'الفعل (have) يبقى كما هو مع الضمير (She).\nThe verb (have) stays the same with the pronoun (She).', answer: false },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'She (have)', right: 'She has' }, { left: 'He (not work)', right: 'He doesn\'t work' }, { left: 'We (not go)', right: 'We don\'t go' }] },
+    { type: 'essay', q: 'صحح الفعل: She (not go out) to work.\nCorrect the verb: She (not go out) to work.', modelAnswer: 'doesn\'t go out' }
+  ]
+},
+{
+  id: 6,
+  name: 'Unit 1: Correcting Questions (تصحيح الأسئلة)',
+  icon: '❓',
+  color: '#9370DB',
+  questions: [
+    { type: 'mcq', q: 'إذا كان لدينا قوس ونهاية الجملة استفهامية، ماذا نفعل عند التصحيح؟\nIf the bracket is in a question, what do we do when correcting?', options: ['نضع Do أو Does قبل الفاعل مباشرة ونفتح القوس بدون تغيير الفعل', 'نضع Do أو Does بعد الفاعل', 'نضيف s للفعل', 'نحذف علامة الاستفهام'], correct: 0 },
+    { type: 'mcq', q: 'ما هو التصحيح الصحيح لـ: (You know) Bilal?\nWhat is the correct form of: (You know) Bilal?', options: ['Do you know Bilal?', 'Does you know Bilal?', 'You do know Bilal?', 'Know you Bilal?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو التصحيح الصحيح لـ: (Children wear) a school uniform?\nWhat is the correct form of: (Children wear) a school uniform?', options: ['Do children wear a school uniform?', 'Does children wear a school uniform?', 'Children do wear a school uniform?', 'Wear children a school uniform?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو التصحيح الصحيح لـ: (This DVD player work)?\nWhat is the correct form of: (This DVD player work)?', options: ['Does this DVD player work?', 'Do this DVD player work?', 'This DVD player does work?', 'Works this DVD player?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو التصحيح الصحيح لـ: What time (he usually) get home?\nWhat is the correct form of: What time (he usually) get home?', options: ['What time does he usually get home?', 'What time do he usually get home?', 'What time he usually does get home?', 'What time he usually get home?'], correct: 0 },
+    { type: 'tf', q: 'في السؤال، لا نضيف (s) للفعل الرئيسي داخل القوس.\nIn questions, we do not add (s) to the main verb inside the bracket.', answer: true },
+    { type: 'tf', q: 'نستخدم Do مع الفاعل المفرد (He, She, It).\nWe use Do with singular subjects (He, She, It).', answer: false },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: '(They work)', right: 'Do they work?' }, { left: '(it ever rain)', right: 'Does it ever rain?' }, { left: '(you remember)', right: 'Do you remember?' }] },
+    { type: 'essay', q: 'صحح السؤال: (They work) in Basra?\nCorrect the question: (They work) in Basra?', modelAnswer: 'Do they work in Basra?' }
+  ]
+},
+{
+  id: 7,
+  name: 'Unit 1: The Verb (be) in Present Simple',
+  icon: '🔤',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'إذا كان لدينا قوس يحتوي على (be) وكان الفاعل (I)، ماذا نضع؟\nIf the bracket has (be) and the subject is (I), what do we put?', options: ['am', 'is', 'are', 'be'], correct: 0 },
+    { type: 'mcq', q: 'ماذا نستخدم مع الفاعل المفرد (She, He, It)؟\nWhat do we use with a singular subject (She, He, It)?', options: ['is', 'am', 'are', 'be'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح الجملة: She (usually be) a lone?\nCorrect the sentence: She (usually be) a lone?', options: ['She is usually a lone.', 'She usually is a lone.', 'She am usually a lone.', 'She be usually a lone.'], correct: 0 },
+    { type: 'mcq', q: 'كيف نصحح سؤال يحتوي على (be) وعلامة استفهام؟\nHow do we correct a question with (be) and a question mark?', options: ['نضع الفعل (Am/Are/Is) قبل الفاعل مباشرة', 'نضع الفعل بعد الفاعل', 'نستخدم Do أو Does', 'نحذف الفعل'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح السؤال: He (be) a good doctor?\nCorrect the question: He (be) a good doctor?', options: ['Is he a good doctor?', 'Does he be a good doctor?', 'He is a good doctor?', 'Am he a good doctor?'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (are) مع الضمير (They).\nWe use (are) with the pronoun (They).', answer: true },
+    { type: 'tf', q: 'عند النفي بكلمة (be) نستخدم (don\'t).\nWhen negating with (be), we use (don\'t).', answer: false },
+    { type: 'match', q: 'طابق الضمير مع الفعل المناسب:\nMatch the pronoun with the correct verb:', pairs: [{ left: 'I', right: 'am' }, { left: 'He / She / It', right: 'is' }, { left: 'They / We / You', right: 'are' }] },
+    { type: 'essay', q: 'صحح النفي: He (not be) a good doctor.\nCorrect the negative: He (not be) a good doctor.', modelAnswer: 'He isn\'t a good doctor.' }
+  ]
+},
+{
+  id: 8,
+  name: 'Unit 1: Present Continuous (المضارع المستمر)',
+  icon: '⏳',
+  color: '#FF4500',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن المضارع المستمر؟\nWhen do we use the Present Continuous tense?', options: ['للأشياء التي تحدث الآن وفي وقت الكلام', 'للأشياء التي تحدث بانتظام', 'للأحداث التي حدثت في الماضي', 'للخطط المستقبلية'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة المضارع المستمر؟\nWhat is the form of Present Continuous?', options: ['فاعل + am/is/are + فعل ينتهي بـ ing', 'فاعل + فعل مجرد', 'فاعل + do/does + فعل', 'فاعل + فعل ينتهي بـ ed'], correct: 0 },
+    { type: 'mcq', q: 'أي فعل مساعد نستخدمه مع الضمير (I) في المضارع المستمر؟\nWhich helping verb do we use with (I)?', options: ['am', 'is', 'are', 'do'], correct: 0 },
+    { type: 'mcq', q: 'أي ظرف من الظروف التالية يستخدم مع المضارع المستمر؟\nWhich of the following adverbs is used with Present Continuous?', options: ['Now', 'Yesterday', 'Every day', 'Usually'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة الصحيحة:\nChoose the correct sentence:', options: ['She is cooking food for the party.', 'She cooking food for the party.', 'She is cook food for the party.', 'She cooks food for the party now.'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (are) مع الضمير (They).\nWe use (are) with the pronoun (They).', answer: true },
+    { type: 'tf', q: 'في المضارع المستمر نضيف (s) للفعل.\nIn Present Continuous, we add (s) to the verb.', answer: false },
+    { type: 'match', q: 'طابق الظرف مع معناه:\nMatch the adverb with its meaning:', pairs: [{ left: 'At the moment', right: 'في هذه اللحظة' }, { left: 'Today', right: 'اليوم' }, { left: 'Now', right: 'الآن' }] },
+    { type: 'essay', q: 'اكتب الجملة في المضارع المستمر: They (travel) around the Middle East.\nWrite in Present Continuous: They (travel) around the Middle East.', modelAnswer: 'They are travelling around the Middle East.' }
+  ]
+},
+{
+  id: 9,
+  name: 'Unit 1: Present Continuous (Negative & Questions)',
+  icon: '🚫',
+  color: '#DC143C',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن النفي في زمن المضارع المستمر؟\nHow do we form a negative sentence in Present Continuous?', options: ['نضع not بعد فعل الكينونة (am/is/are) مباشرة', 'نضع don\'t قبل الفعل', 'نضع not قبل الفاعل', 'نستخدم doesn\'t'], correct: 0 },
+    { type: 'mcq', q: 'كيف نكوّن السؤال في المضارع المستمر؟\nHow do we form a question in Present Continuous?', options: ['نضع فعل الكينونة (Am/Are/Is) قبل الفاعل', 'نستخدم Do أو Does', 'نضع الفاعل قبل الفعل المساعد', 'نضيف s للفعل'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة المنفية الصحيحة:\nChoose the correct negative sentence:', options: ['She is not wearing her glasses today.', 'She not is wearing her glasses today.', 'She doesn\'t wearing her glasses today.', 'She don\'t wearing her glasses today.'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الصحيح:\nChoose the correct question:', options: ['Are you using your English book?', 'Do you using your English book?', 'You are using your English book?', 'Is you using your English book?'], correct: 0 },
+    { type: 'mcq', q: 'ما نفي الجملة: It (rain) at the moment?\nWhat is the negative of: It (rain) at the moment?', options: ['It is not raining at the moment.', 'It not raining at the moment.', 'It doesn\'t raining at the moment.', 'It don\'t raining at the moment.'], correct: 0 },
+    { type: 'tf', q: 'في السؤال نضع الفعل المساعد (Is/Are/Am) قبل الفاعل.\nIn questions, we put the helping verb (Is/Are/Am) before the subject.', answer: true },
+    { type: 'tf', q: 'في النفي نستخدم don\'t مع المضارع المستمر.\nIn negatives, we use don\'t with Present Continuous.', answer: false },
+    { type: 'match', q: 'طابق الجملة مع نوعها:\nMatch the sentence with its type:', pairs: [{ left: 'I am not wearing my glasses.', right: 'جملة منفية' }, { left: 'Is your mobile ringing?', right: 'جملة استفهامية' }, { left: 'She is cooking food.', right: 'جملة مثبتة' }] },
+    { type: 'essay', q: 'صحح السؤال: (You enjoy) your course?\nCorrect the question: (You enjoy) your course?', modelAnswer: 'Are you enjoying your course?' }
+  ]
+},
+{
+  id: 10,
+  name: 'Unit 1: Present Continuous (Wh- Questions & Short Answers)',
+  icon: '❔',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن سؤالاً يبدأ بأداة استفهام في المضارع المستمر؟\nHow do we form a Wh- question in Present Continuous?', options: ['أداة استفهام + am/is/are + فاعل + فعل ing', 'أداة استفهام + فاعل + am/is/are + فعل ing', 'أداة استفهام + do/does + فاعل + فعل', 'فاعل + am/is/are + أداة استفهام'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الصحيح:\nChoose the correct question:', options: ['What are you doing?', 'What you are doing?', 'What do you doing?', 'What are doing you?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Are you eating at the moment? (Yes)\nWhat is the short answer for: Are you eating at the moment? (Yes)', options: ['Yes, I am.', 'Yes, I do.', 'Yes, you are.', 'Yes, I eating.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Is she wearing a hat? (No)\nWhat is the short answer for: Is she wearing a hat? (No)', options: ['No, she isn\'t.', 'No, she doesn\'t.', 'No, she not.', 'No, she aren\'t.'], correct: 0 },
+    { type: 'mcq', q: 'ما الذي نحوله عند الإجابة بـ Yes أو No للضمير (You) في السؤال؟\nWhat do we change (You) to in short answers?', options: ['I', 'You', 'We', 'They'], correct: 0 },
+    { type: 'tf', q: 'في الجواب القصير نعيد الفعل الأساسي (ing) مع الفعل المساعد.\nIn short answers, we repeat the main (ing) verb with the helping verb.', answer: false },
+    { type: 'tf', q: 'إذا بدأ السؤال بـ (Are you)، يكون الجواب (Yes, I am) أو (No, I am not).\nIf the question starts with (Are you), the answer is (Yes, I am) or (No, I am not).', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Is he playing?', right: 'Yes, he is.' }, { left: 'Are they studying?', right: 'No, they aren\'t.' }, { left: 'Are you working?', right: 'Yes, I am.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير: Are you enjoying your course? (Yes)\nAnswer with a short answer (Yes):', modelAnswer: 'Yes, I am.' }
+  ]
+},
+{
+  id: 11,
+  name: 'Unit 1: Present Continuous (Negative Short Answers & Verbs of Movement)',
+  icon: '🏃',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن الجواب القصير المنفي (No) في المضارع المستمر؟\nHow do we form a negative (No) short answer in Present Continuous?', options: ['No + ضمير الفاعل + am/is/are + not', 'No + ضمير الفاعل + do/does + not', 'No + am/is/are + ضمير الفاعل', 'No + not + am/is/are'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Is your mobile ringing? (No)\nWhat is the short answer for: Is your mobile ringing? (No)', options: ['No, it isn\'t.', 'No, it doesn\'t.', 'No, it not.', 'No, he isn\'t.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Are you enjoying your course? (Yes)\nWhat is the short answer for: Are you enjoying your course? (Yes)', options: ['Yes, I am.', 'Yes, I do.', 'Yes, you are.', 'Yes, I enjoy.'], correct: 0 },
+    { type: 'mcq', q: 'ما معنى الفعل (Leave)؟\nWhat is the meaning of the verb (Leave)?', options: ['يفادر (يترك)', 'يبقى', 'يذهب', 'يأتي'], correct: 0 },
+    { type: 'mcq', q: 'ما معنى الفعل (Stay)؟\nWhat is the meaning of the verb (Stay)?', options: ['يبقى', 'يفادر', 'يذهب', 'يأتي'], correct: 0 },
+    { type: 'tf', q: 'الأفعال التي تعبر عن الحركة مثل (Come, Go, Stay) تستخدم مع المضارع المستمر.\nVerbs of movement like (Come, Go, Stay) are used with Present Continuous.', answer: true },
+    { type: 'tf', q: 'في الجواب القصير المنفي نستخدم don\'t أو doesn\'t.\nIn negative short answers, we use don\'t or doesn\'t.', answer: false },
+    { type: 'match', q: 'طابق الفعل مع معناه:\nMatch the verb with its meaning:', pairs: [{ left: 'Come', right: 'يأتي' }, { left: 'Go', right: 'يذهب' }, { left: 'Leave', right: 'يفادر' }] },
+    { type: 'essay', q: 'أجب بجواب قصير منفي: Is she cooking food? (No)\nAnswer with a negative short answer (No):', modelAnswer: 'No, she isn\'t.' }
+  ]
+},
+{
+  id: 12,
+  name: 'Unit 1: Attention Words & Non-Continuous Verbs',
+  icon: '🚫',
+  color: '#8B4513',
+  questions: [
+    { type: 'mcq', q: 'أي من الكلمات التالية تستخدم مع المضارع المستمر للفت الانتباه؟\nWhich of the following words is used with Present Continuous to attract attention?', options: ['Look', 'Always', 'Yesterday', 'Usually'], correct: 0 },
+    { type: 'mcq', q: 'ما معنى الكلمة (Harry up)؟\nWhat is the meaning of (Harry up)?', options: ['أسرع', 'اعتن بنفسك', 'انظر', 'كن منتبهاً'], correct: 0 },
+    { type: 'mcq', q: 'أي من الأفعال التالية لا يمكن استخدامه مع المضارع المستمر؟\nWhich of the following verbs cannot be used with Present Continuous?', options: ['know', 'go', 'play', 'run'], correct: 0 },
+    { type: 'mcq', q: 'أفعال الحواس مثل (see, hear) ماذا تستخدم؟\nVerbs of senses like (see, hear) are used with which tense?', options: ['المضارع البسيط', 'المضارع المستمر', 'الماضي البسيط', 'المستقبل'], correct: 0 },
+    { type: 'mcq', q: 'أي من الأفعال التالية يعبر عن المشاعر والمواقف ولا يستخدم مع المستمر؟\nWhich of the following verbs expresses feelings and is not used in continuous?', options: ['love', 'walk', 'write', 'eat'], correct: 0 },
+    { type: 'tf', q: 'أفعال التفكير مثل (think, believe) يمكن استخدامها في المضارع المستمر.\nThinking verbs like (think, believe) can be used in Present Continuous.', answer: false },
+    { type: 'tf', q: 'الفعل (Listen) من كلمات لفت الانتباه ويستخدم مع المضارع المستمر.\nThe verb (Listen) is an attention word used with Present Continuous.', answer: true },
+    { type: 'match', q: 'طابق الفعل مع نوعه:\nMatch the verb with its type:', pairs: [{ left: 'taste (يذوق)', right: 'أفعال الحواس' }, { left: 'want (يريد)', right: 'أفعال المشاعر' }, { left: 'own (يملك)', right: 'أفعال التملك' }] },
+    { type: 'essay', q: 'ما هي المجموعات الأربع للأفعال التي لا تستخدم مع المضارع المستمر؟\nWhat are the four groups of verbs that are not used with Present Continuous?', modelAnswer: 'أفعال الحواس، أفعال المشاعر، أفعال التفكير، أفعال التملك.' }
+  ]
+},
+{
+  id: 13,
+  name: 'Unit 1: Present Simple vs Present Continuous (الاختيارات)',
+  icon: '🔀',
+  color: '#6A5ACD',
+  questions: [
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Mona can\'t come out today. She (cooks / is cooking) food for the party.\nChoose: Mona can\'t come out today. She (cooks / is cooking) food for the party.', options: ['is cooking', 'cooks', 'cook', 'cooking'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: They (travel / are travelling) around the middle east at the moment.\nChoose: They (travel / are travelling) around the middle east at the moment.', options: ['are travelling', 'travel', 'travelling', 'travelled'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Huda can\'t see the board because she (is not wearing / doesn\'t wear) her glasses today.\nChoose: Huda can\'t see the board because she (is not wearing / doesn\'t wear) her glasses today.', options: ['is not wearing', 'doesn\'t wear', 'not wearing', 'don\'t wear'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Be quiet. I (am listening / listen) to something interesting on the radio.\nChoose: Be quiet. I (am listening / listen) to something interesting on the radio.', options: ['am listening', 'listen', 'listening', 'listened'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Who (is she speaking / does she speak) to on her mobile?\nChoose: Who (is she speaking / does she speak) to on her mobile?', options: ['is she speaking', 'does she speak', 'she is speaking', 'she speaks'], correct: 0 },
+    { type: 'tf', q: 'عند وجود كلمة (at the moment) نختار المضارع المستمر.\nWhen the word (at the moment) is present, we choose Present Continuous.', answer: true },
+    { type: 'tf', q: 'الفعل (wear) في جملة I (am not wearing) صحيح لأنها تدل على حالة مؤقتة اليوم.\nThe verb (wear) in I (am not wearing) is correct because it is a temporary state today.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن المناسب:\nMatch the sentence with the correct tense:', pairs: [{ left: 'Look! She (wear) a crazy hat.', right: 'Present Continuous' }, { left: 'She always (wear) a hat.', right: 'Present Simple' }, { left: 'She (not wear) her glasses today.', right: 'Present Continuous' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: Please be quiet. I (am trying / try) to do my maths homework.\nChoose: Please be quiet. I (am trying / try) to do my maths homework.', modelAnswer: 'am trying' }
+  ]
+},
+  {
+  id: 14,
+  name: 'Unit 1: Correcting Brackets (Present Continuous)',
+  icon: '🔧',
+  color: '#E67E22',
+  questions: [
+    { type: 'mcq', q: 'عند تصحيح القوس الذي يحتوي على فعل، ماذا نفعل إذا كان الفاعل (She)؟\nWhen correcting a bracket with a verb, what do we do if the subject is (She)?', options: ['نضع (is) قبل الفعل ونضيف (ing) للفعل', 'نضع (are) قبل الفعل', 'نضيف (s) للفعل', 'نستخدم (do)'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس في: Look at this picture. She (wear) a crazy hat?\nCorrect the bracket in: Look at this picture. She (wear) a crazy hat?', options: ['is wearing', 'wearing', 'wears', 'are wearing'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس في: They (travel) around the middle east at the moment?\nCorrect the bracket in: They (travel) around the middle east at the moment?', options: ['are travelling', 'is travelling', 'travels', 'travelling'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس المنفي في: Huda (not wear) her glasses today?\nCorrect the negative bracket in: Huda (not wear) her glasses today?', options: ['isn\'t wearing', 'doesn\'t wear', 'not wearing', 'aren\'t wearing'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس في: It (not rain) at the moment?\nCorrect the bracket in: It (not rain) at the moment?', options: ['isn\'t raining', 'doesn\'t rain', 'not raining', 'aren\'t raining'], correct: 0 },
+    { type: 'tf', q: 'في تصحيح القوس نضيف (ing) للفعل دائماً في المضارع المستمر.\nWhen correcting brackets, we always add (ing) to the verb in Present Continuous.', answer: true },
+    { type: 'tf', q: 'الفعل (try) في جملة I (try) to do my homework يصحح إلى (am trying).\nThe verb (try) in I (try) to do my homework is corrected to (am trying).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'She (cook)', right: 'is cooking' }, { left: 'They (travel)', right: 'are travelling' }, { left: 'I (try)', right: 'am trying' }] },
+    { type: 'essay', q: 'صحح القوس: Waleed and Yousif (study) in England at the moment.\nCorrect the bracket: Waleed and Yousif (study) in England at the moment.', modelAnswer: 'are studying' }
+  ]
+},
+  {
+  id: 15,
+  name: 'Unit 1: Correcting Brackets (Questions & More Negatives)',
+  icon: '❓',
+  color: '#008080',
+  questions: [
+    { type: 'mcq', q: 'ما تصحيح القوس في: I\'m cold. That\'s why I (put) on my jacket?\nCorrect the bracket in: I\'m cold. That\'s why I (put) on my jacket?', options: ['am putting', 'is putting', 'putting', 'put'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس في: Be quiet. I (listen) to something interesting?\nCorrect the bracket in: Be quiet. I (listen) to something interesting?', options: ['am listening', 'listen', 'is listening', 'listening'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح القوس في: I can\'t go for a run. I (not wear) the right shoes?\nCorrect the bracket in: I can\'t go for a run. I (not wear) the right shoes?', options: ['am not wearing', 'don\'t wear', 'isn\'t wearing', 'not wearing'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح السؤال في: You (enjoy) your course?\nCorrect the question: You (enjoy) your course?', options: ['Are you enjoying your course?', 'Do you enjoy your course?', 'You are enjoying your course?', 'Is you enjoying your course?'], correct: 0 },
+    { type: 'mcq', q: 'ما تصحيح السؤال في: Who she (speak) to on her mobile?\nCorrect the question: Who she (speak) to on her mobile?', options: ['Who is she speaking to on her mobile?', 'Who does she speak to on her mobile?', 'Who she is speaking to on her mobile?', 'Who are she speaking to on her mobile?'], correct: 0 },
+    { type: 'tf', q: 'في السؤال نضع (Is/Are/Am) قبل الفاعل مباشرة.\nIn questions, we put (Is/Are/Am) directly before the subject.', answer: true },
+    { type: 'tf', q: 'عند تصحيح السؤال بـ (Who) نضع الفعل المساعد بعد (Who) وقبل الفاعل.\nWhen correcting a question with (Who), we put the helping verb after (Who) and before the subject.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'I (put)', right: 'am putting' }, { left: 'I (not wear)', right: 'am not wearing' }, { left: 'You (enjoy)?', right: 'Are you enjoying?' }] },
+    { type: 'essay', q: 'صحح السؤال: Your mobile (ring) at the moment?\nCorrect the question: Your mobile (ring) at the moment?', modelAnswer: 'Is your mobile ringing at the moment?' }
+  ]
+},
+  {
+  id: 16,
+  name: 'Unit 1: More Corrections & Choices',
+  icon: '✅',
+  color: '#1E90FF',
+  questions: [
+    { type: 'mcq', q: 'صحح السؤال: Why you (take) a photo of me?\nCorrect the question: Why you (take) a photo of me?', options: ['Why are you taking a photo of me?', 'Why do you take a photo of me?', 'Why you are taking a photo of me?', 'Why is you taking a photo of me?'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: Who (knock) at the door?\nCorrect the question: Who (knock) at the door?', options: ['Who is knocking at the door?', 'Who does knocking at the door?', 'Who knock at the door?', 'Who are knocking at the door?'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Who (she speaks / is she speaking / does she speak) to on her mobile? She is getting very angry!\nChoose: Who (she speaks / is she speaking / does she speak) to on her mobile?', options: ['is she speaking', 'she speaks', 'does she speak', 'she is speaking'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: We often (seeing / are seeing / see) Fuad in the park.\nChoose: We often (seeing / are seeing / see) Fuad in the park.', options: ['see', 'seeing', 'are seeing', 'sees'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: When I read, I (don\'t wear / not wearing / am never wearing) my glasses.\nChoose: When I read, I (don\'t wear / not wearing / am never wearing) my glasses.', options: ['don\'t wear', 'not wearing', 'am never wearing', 'doesn\'t wear'], correct: 0 },
+    { type: 'tf', q: 'عند وجود كلمة (often) نختار المضارع البسيط.\nWhen the word (often) is present, we choose Present Simple.', answer: true },
+    { type: 'tf', q: 'في السؤال الذي يبدأ بـ (Why) نضع الفعل المساعد بعد (Why) مباشرة.\nIn questions starting with (Why), we put the helping verb directly after (Why).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن الصحيح:\nMatch the sentence with the correct tense:', pairs: [{ left: 'She (cook) food now.', right: 'Present Continuous' }, { left: 'She often (cook) food.', right: 'Present Simple' }, { left: 'I (not wear) glasses when I read.', right: 'Present Simple' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: My parents are away. They (don\'t travel / travel / are traveling) around the Middle East at the moment.\nChoose: They (don\'t travel / travel / are traveling) around the Middle East at the moment.', modelAnswer: 'are traveling' }
+  ]
+},
+  {
+  id: 17,
+  name: 'Unit 1: Exercise D (Correcting Sentences)',
+  icon: '📝',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: look at this picture of Ameera. She (wear) a crazy hat!\nCorrect the bracket: look at this picture of Ameera. She (wear) a crazy hat!', options: ['is wearing', 'wears', 'are wearing', 'wearing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Please, be quiet. I (try) to do my maths home work.\nCorrect the bracket: Please, be quiet. I (try) to do my maths home work.', options: ['am trying', 'try', 'is trying', 'trying'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: What time (he usually) get home from work?\nCorrect the question: What time (he usually) get home from work?', options: ['does he usually', 'he usually does', 'is he usually', 'do he usually'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: We (not usually go out) in the middle of the day, because it\'s too hot.\nCorrect the bracket: We (not usually go out) in the middle of the day, because it\'s too hot.', options: ['do not usually go out', 'are not usually going out', 'does not usually go out', 'not usually go out'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Huda can\'t see the board because she (not wear) her glasses today.\nCorrect the bracket: Huda can\'t see the board because she (not wear) her glasses today.', options: ['is not wearing', 'does not wear', 'not wearing', 'are not wearing'], correct: 0 },
+    { type: 'tf', q: 'في السؤال مع (he usually) نستخدم (does) قبل الفاعل.\nIn questions with (he usually), we use (does) before the subject.', answer: true },
+    { type: 'tf', q: 'عند التصحيح مع الفاعل (Children) نستخدم (Do) وليس (Does).\nWhen correcting with the subject (Children), we use (Do) and not (Does).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'I (try)', right: 'am trying' }, { left: 'She (not wear)', right: 'is not wearing' }, { left: 'Waleed and Yousif (study)', right: 'are studying' }] },
+    { type: 'essay', q: 'صحح السؤال: (Children wear) a school uniform in Iraq?\nCorrect the question: (Children wear) a school uniform in Iraq?', modelAnswer: 'Do children wear a school uniform in Iraq?' }
+  ]
+},
+  {
+  id: 18,
+  name: 'Unit 1: True or False (Short Answers)',
+  icon: '🎯',
+  color: '#8FBC8F',
+  questions: [
+    { type: 'mcq', q: 'أي جواب قصير صحيح لسؤال: Do you know Bilal?\nWhich short answer is correct for: Do you know Bilal?', options: ['No, I don\'t', 'No, I am not', 'No, I doesn\'t', 'No, I do'], correct: 0 },
+    { type: 'mcq', q: 'أي جواب قصير صحيح لسؤال: Are you eating at the moment? (No)\nWhich short answer is correct for: Are you eating at the moment? (No)', options: ['No, we aren\'t', 'No, I don\'t', 'No, we don\'t', 'No, we isn\'t'], correct: 0 },
+    { type: 'mcq', q: 'أي جواب قصير صحيح لسؤال: Is your mobile ringing? (Yes)\nWhich short answer is correct for: Is your mobile ringing? (Yes)', options: ['Yes, it is', 'Yes, it does', 'Yes, I am', 'Yes, it was'], correct: 0 },
+    { type: 'mcq', q: 'أي جواب قصير صحيح لسؤال: Do they work in Basra? (Yes)\nWhich short answer is correct for: Do they work in Basra? (Yes)', options: ['Yes, they do', 'Yes, they are', 'Yes, they does', 'Yes, we do'], correct: 0 },
+    { type: 'mcq', q: 'أي جواب قصير صحيح لسؤال: Does the DVD player work? (No)\nWhich short answer is correct for: Does the DVD player work? (No)', options: ['No, it doesn\'t', 'No, it isn\'t', 'No, it don\'t', 'No, he doesn\'t'], correct: 0 },
+    { type: 'tf', q: 'الجواب القصير لـ (Do you remember me?) هو (Yes, of course I do).\nThe short answer for (Do you remember me?) is (Yes, of course I do).', answer: true },
+    { type: 'tf', q: 'إذا بدأ السؤال بـ (Are you)، يكون الجواب (Yes, I am) أو (No, I am not).\nIf the question starts with (Are you), the answer is (Yes, I am) or (No, I am not).', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Are you enjoying your course?', right: 'Yes, I am' }, { left: 'Do they work in Basra?', right: 'Yes, they do' }, { left: 'Does the DVD player work?', right: 'No, it doesn\'t' }] },
+    { type: 'essay', q: 'أجب بجواب قصير: Do you know Bilal? (No)\nAnswer with a short answer (No):', modelAnswer: 'No, I don\'t' }
+  ]
+},
+  {
+  id: 19,
+  name: 'Unit 1: Exercise C (Correcting Sentences)',
+  icon: '💡',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: the police (often / stop) cars on that road.\nCorrect the bracket: the police (often / stop) cars on that road.', options: ['often stop', 'often stops', 'is often stopping', 'are often stopping'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I don\'t need an umbrella. it (not rain) at the moment.\nCorrect the bracket: I don\'t need an umbrella. it (not rain) at the moment.', options: ['is not raining', 'does not rain', 'not raining', 'are not raining'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Mariam isn\'t eating anything. she never (have) breakfast.\nCorrect the bracket: Mariam isn\'t eating anything. she never (have) breakfast.', options: ['has', 'have', 'is having', 'having'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I am cold. that\'s why I (put) on my jacket.\nCorrect the bracket: I am cold. that\'s why I (put) on my jacket.', options: ['am putting', 'put', 'is putting', 'putting'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Dan\'s at the shop. He always (work) there on Saturday.\nCorrect the bracket: Dan\'s at the shop. He always (work) there on Saturday.', options: ['works', 'work', 'is working', 'working'], correct: 0 },
+    { type: 'tf', q: 'الفعل (stop) مع (police) يبقى مجرد لأنه فاعل جمع.\nThe verb (stop) with (police) stays bare because it is a plural subject.', answer: true },
+    { type: 'tf', q: 'في جملة (she never have)، نصحح الفعل إلى (has).\nIn the sentence (she never have), we correct the verb to (has).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'She never (have)', right: 'has' }, { left: 'I (put) on my jacket', right: 'am putting' }, { left: 'He always (work)', right: 'works' }] },
+    { type: 'essay', q: 'صحح القوس: I can\'t see the board. I (not wear) my glasses today.\nCorrect the bracket: I can\'t see the board. I (not wear) my glasses today.', modelAnswer: 'am not wearing' }
+  ]
+},
+  {
+  id: 20,
+  name: 'Unit 1: Exercise A (Multiple Choice)',
+  icon: '🔀',
+  color: '#DA70D6',
+  questions: [
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Does (it ever rain / it ever raining) in Bagdad in the summer?\nChoose: Does (it ever rain / it ever raining) in Bagdad in the summer?', options: ['it ever rain', 'it ever raining', 'it ever rains', 'it rains ever'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Be quite. I (am listening / listen) to something interesting on the radio.\nChoose: Be quite. I (am listening / listen) to something interesting on the radio.', options: ['am listening', 'listen', 'listening', 'is listening'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Why (do you take / Are you taking) photo of me? Please don\'t.\nChoose: Why (do you take / Are you taking) photo of me? Please don\'t.', options: ['Are you taking', 'do you take', 'you are taking', 'you take'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: My sister always (goes / is going) to bed late.\nChoose: My sister always (goes / is going) to bed late.', options: ['goes', 'is going', 'go', 'going'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Who (is knocking / knocks) at the door? Can you go and see?\nChoose: Who (is knocking / knocks) at the door? Can you go and see?', options: ['is knocking', 'knocks', 'knock', 'are knocking'], correct: 0 },
+    { type: 'tf', q: 'كلمة (always) تدل على المضارع البسيط.\nThe word (always) indicates the Present Simple tense.', answer: true },
+    { type: 'tf', q: 'كلمة (Be quiet) تدل على حدث يحدث الآن، لذلك نستخدم المضارع المستمر.\nThe phrase (Be quiet) indicates an action happening now, so we use Present Continuous.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن المناسب:\nMatch the sentence with the correct tense:', pairs: [{ left: 'My sister always goes to bed late.', right: 'Present Simple' }, { left: 'I am listening to the radio.', right: 'Present Continuous' }, { left: 'Does it ever rain in summer?', right: 'Present Simple' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: Why (do you take / Are you taking) a photo of me?\nChoose: Why (do you take / Are you taking) a photo of me?', modelAnswer: 'Are you taking' }
+  ]
+},
+  {
+  id: 21,
+  name: 'Unit 1: Past Simple Tense (الماضي البسيط)',
+  icon: '⏪',
+  color: '#D2691E',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن الماضي البسيط؟\nWhen do we use the Past Simple tense?', options: ['للأحداث التي حدثت في الماضي وانتهت', 'للأحداث التي تحدث الآن', 'للأحداث التي ستحدث في المستقبل', 'للأحداث المتكررة دائماً'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة الماضي البسيط؟\nWhat is the form of the Past Simple?', options: ['تكملة + فعل ماضي + فاعل', 'فاعل + فعل ماضي + تكملة', 'فاعل + فعل مضارع + تكملة', 'فاعل + فعل مساعد + فعل'], correct: 0 },
+    { type: 'mcq', q: 'إلى كم قسم ينقسم الفعل الماضي؟\nInto how many parts is the past verb divided?', options: ['قسمين: قياسي وشاذ', 'ثلاثة أقسام', 'قسم واحد', 'أربعة أقسام'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الفعل الماضي القياسي؟\nWhat is a regular past verb?', options: ['هو الفعل الذي يقبل إضافة (ed)', 'هو الفعل الذي لا يقبل إضافة (ed)', 'هو الفعل الذي ينتهي بـ (ing)', 'هو الفعل الذي يبدأ بحرف (s)'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (Watch)؟\nWhat is the past simple of the verb (Watch)?', options: ['watched', 'watchd', 'watching', 'watches'], correct: 0 },
+    { type: 'tf', q: 'الفعل (Play) يصبح في الماضي (played).\nThe verb (Play) becomes (played) in the past.', answer: true },
+    { type: 'tf', q: 'الأفعال الشاذة هي التي نضيف لها (ed) في الماضي.\nIrregular verbs are those that take (ed) in the past.', answer: false },
+    { type: 'match', q: 'طابق الفعل مع نوعه:\nMatch the verb with its type:', pairs: [{ left: 'Play', right: 'فعل قياسي' }, { left: 'Watch', right: 'فعل قياسي' }, { left: 'Go', right: 'فعل شاذ' }] },
+    { type: 'essay', q: 'اكتب الفعل (Watch) في الماضي البسيط.\nWrite the verb (Watch) in the Past Simple.', modelAnswer: 'watched' }
+  ]
+},
+  {
+  id: 22,
+  name: 'Unit 1: Irregular Verbs (الأفعال الشاذة)',
+  icon: '📜',
+  color: '#696969',
+  questions: [
+    { type: 'mcq', q: 'ما هو الفعل الشاذ؟\nWhat is an irregular verb?', options: ['هو الفعل الذي لا يقبل إضافة (ed) ويجب تحويله إلى الماضي بأعادة صياغته', 'هو الفعل الذي نقبل إضافة (ed)', 'هو الفعل الذي ينتهي بـ (ing)', 'هو الفعل الذي يبدأ بحرف (s)'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (Break)؟\nWhat is the past simple of the verb (Break)?', options: ['Broke', 'Breaked', 'Broken', 'Breaking'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (Write)؟\nWhat is the past simple of the verb (Write)?', options: ['Wrote', 'Writed', 'Written', 'Writing'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (Go)؟\nWhat is the past simple of the verb (Go)?', options: ['Went', 'Goed', 'Gone', 'Going'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (Take)؟\nWhat is the past simple of the verb (Take)?', options: ['Took', 'Taked', 'Taken', 'Taking'], correct: 0 },
+    { type: 'tf', q: 'الفعل (See) ماضيه هو (Saw).\nThe past of the verb (See) is (Saw).', answer: true },
+    { type: 'tf', q: 'الفعل (Eat) ماضيه هو (Eated).\nThe past of the verb (Eat) is (Eated).', answer: false },
+    { type: 'match', q: 'طابق الفعل مع ماضيه:\nMatch the verb with its past simple:', pairs: [{ left: 'Have', right: 'Had' }, { left: 'Make', right: 'Made' }, { left: 'Leave', right: 'Left' }] },
+    { type: 'essay', q: 'ما هو الماضي البسيط للفعل (Find)؟\nWhat is the past simple of the verb (Find)?', modelAnswer: 'Found' }
+  ]
+},
+  {
+  id: 23,
+  name: 'Unit 1: Past Simple (Time Expressions & Negatives)',
+  icon: '🗓️',
+  color: '#008080',
+  questions: [
+    { type: 'mcq', q: 'أي من التعبيرات التالية تدل على زمن الماضي البسيط؟\nWhich of the following expressions indicates the Past Simple tense?', options: ['Yesterday', 'Now', 'Tomorrow', 'At the moment'], correct: 0 },
+    { type: 'mcq', q: 'كيف نكوّن النفي في زمن الماضي البسيط؟\nHow do we form a negative sentence in the Past Simple?', options: ['نضع didn\'t أو did not بعد الفاعل ونرجع الفعل للمضارع المجرد', 'نضع don\'t بعد الفاعل', 'نضع not بعد الفعل الماضي', 'نضع doesn\'t قبل الفاعل'], correct: 0 },
+    { type: 'mcq', q: 'ما هو نفي الجملة: Ali went to London last summer?\nWhat is the negative of: Ali went to London last summer?', options: ['Ali didn\'t go to London last summer.', 'Ali didn\'t went to London last summer.', 'Ali not went to London last summer.', 'Ali don\'t go to London last summer.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو نفي الجملة: I met her six months ago?\nWhat is the negative of: I met her six months ago?', options: ['I didn\'t meet her six months ago.', 'I didn\'t met her six months ago.', 'I not meet her six months ago.', 'I don\'t met her six months ago.'], correct: 0 },
+    { type: 'mcq', q: 'أي جملة تحتوي على ظرف زمان ماضي؟\nWhich sentence contains a past time expression?', options: ['The revolution started in 1920.', 'She is cooking now.', 'They are travelling at the moment.', 'I usually go to bed late.'], correct: 0 },
+    { type: 'tf', q: 'كلمة (Yesterday) تستخدم مع الماضي البسيط.\nThe word (Yesterday) is used with Past Simple.', answer: true },
+    { type: 'tf', q: 'عند النفي في الماضي البسيط نستخدم (didn\'t) ونبقي الفعل في صيغة الماضي.\nIn negative past simple, we use (didn\'t) and keep the verb in past form.', answer: false },
+    { type: 'match', q: 'طابق ظرف الزمن مع معناه:\nMatch the time expression with its meaning:', pairs: [{ left: 'Yesterday', right: 'الأمس' }, { left: 'Last year', right: 'السنة الماضية' }, { left: 'Two years ago', right: 'قبل سنتين' }] },
+    { type: 'essay', q: 'انف الجملة: She (play) football yesterday.\nMake negative: She (play) football yesterday.', modelAnswer: 'She didn\'t play football yesterday.' }
+  ]
+},
+  {
+  id: 24,
+  name: 'Unit 1: Past Simple (Questions & Short Answers)',
+  icon: '❓',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن السؤال في زمن الماضي البسيط؟\nHow do we form a question in the Past Simple?', options: ['نضع Did قبل الفاعل ونرجع الفعل إلى أصله', 'نضع Did بعد الفاعل', 'نستخدم Do أو Does', 'نضع Was أو Were فقط'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الصحيح:\nChoose the correct question:', options: ['Did Ali go to London last summer?', 'Did Ali went to London last summer?', 'Do Ali go to London last summer?', 'Ali did go to London last summer?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Did you meet her six months ago? (Yes)\nWhat is the short answer for: Did you meet her six months ago? (Yes)', options: ['Yes, I did.', 'Yes, I do.', 'Yes, you did.', 'Yes, I am.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Did the revolution start in 1920? (No)\nWhat is the short answer for: Did the revolution start in 1920? (No)', options: ['No, it didn\'t.', 'No, it doesn\'t.', 'No, it wasn\'t.', 'No, they didn\'t.'], correct: 0 },
+    { type: 'mcq', q: 'إلى ماذا يتحول ضمير (You) في السؤال عند الإجابة عليه؟\nWhat does the pronoun (You) change to in the short answer?', options: ['I', 'You', 'We', 'They'], correct: 0 },
+    { type: 'tf', q: 'في السؤال نضع Did ونرجع الفعل إلى المضارع المجرد (أصله).\nIn questions, we put Did and return the verb to its base form.', answer: true },
+    { type: 'tf', q: 'الجواب القصير المثبت يكون: Yes + ضمير الفاعل + did.\nThe affirmative short answer is: Yes + subject pronoun + did.', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Did he play?', right: 'Yes, he did.' }, { left: 'Did they travel?', right: 'No, they didn\'t.' }, { left: 'Did you eat?', right: 'Yes, I did.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير: Did she cook food? (Yes)\nAnswer with a short answer (Yes):', modelAnswer: 'Yes, she did.' }
+  ]
+},
+  {
+  id: 25,
+  name: 'Unit 1: Past Simple (Negative Short Answers)',
+  icon: '🙅‍♂️',
+  color: '#CD5C5C',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن الجواب القصير المنفي (No) في الماضي البسيط؟\nHow do we form a negative (No) short answer in Past Simple?', options: ['No + ضمير الفاعل + didn\'t', 'No + ضمير الفاعل + don\'t', 'No + didn\'t + ضمير الفاعل', 'No + ضمير الفاعل + not'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Did Ali go to London last summer? (No)\nWhat is the short answer for: Did Ali go to London last summer? (No)', options: ['No, he didn\'t.', 'No, he doesn\'t.', 'No, he wasn\'t.', 'No, he not.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Did Sally play tennis for an hour? (No)\nWhat is the short answer for: Did Sally play tennis for an hour? (No)', options: ['No, she didn\'t.', 'No, she doesn\'t.', 'No, she isn\'t.', 'No, she not.'], correct: 0 },
+    { type: 'mcq', q: 'إلى ماذا يعود الضمير (it) في سؤال Did the revolution start in 1920?\nWhat does the pronoun (it) refer to in: Did the revolution start in 1920?', options: ['إلى الثورة (The revolution)', 'إلى عام 1920', 'إلى البداية (start)', 'إلى الشخص المتحدث'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Did the revolution start in 1920? (Yes)\nWhat is the short answer for: Did the revolution start in 1920? (Yes)', options: ['Yes, it did.', 'Yes, it was.', 'Yes, they did.', 'Yes, he did.'], correct: 0 },
+    { type: 'tf', q: 'في الجواب القصير المنفي نستخدم (didn\'t) لكل الضمائر.\nIn negative short answers, we use (didn\'t) for all pronouns.', answer: true },
+    { type: 'tf', q: 'الجواب القصير لـ (Did you meet her?) هو (No, I don\'t).\nThe short answer for (Did you meet her?) is (No, I don\'t).', answer: false },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المنفي:\nMatch the question with the negative short answer:', pairs: [{ left: 'Did Ali go?', right: 'No, he didn\'t.' }, { left: 'Did Sally play?', right: 'No, she didn\'t.' }, { left: 'Did you meet her?', right: 'No, I didn\'t.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير منفي: Did they travel to London? (No)\nAnswer with a negative short answer (No):', modelAnswer: 'No, they didn\'t.' }
+  ]
+},
+  {
+  id: 26,
+  name: 'Unit 1: Correcting Verbs (Past Simple)',
+  icon: '📝',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: last year my sister (break) her arm in a car accident.\nCorrect the bracket: last year my sister (break) her arm in a car accident.', options: ['broke', 'breaked', 'broken', 'breaks'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (write) to him last week.\nCorrect the bracket: I (write) to him last week.', options: ['wrote', 'writed', 'written', 'writes'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (eat) cheese for breakfast.\nCorrect the bracket: I (eat) cheese for breakfast.', options: ['ate', 'eated', 'eaten', 'eats'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (stay) in a castle in Scotland.\nCorrect the bracket: He (stay) in a castle in Scotland.', options: ['stayed', 'staied', 'stays', 'staying'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (see) a ghost in the kitchen of the castle.\nCorrect the bracket: He (see) a ghost in the kitchen of the castle.', options: ['saw', 'seed', 'seen', 'sees'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Waleed (go) swimming in a lake in Scotland.\nCorrect the bracket: Waleed (go) swimming in a lake in Scotland.', options: ['went', 'goed', 'gone', 'goes'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (listen) to Scottish music.\nCorrect the bracket: He (listen) to Scottish music.', options: ['listened', 'listened', 'listens', 'listening'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (take) my English book to school yesterday.\nCorrect the bracket: I (take) my English book to school yesterday.', options: ['took', 'taked', 'taken', 'takes'], correct: 0 },
+    { type: 'essay', q: 'صحح القوس: I (hear) a funny noise on my home.\nCorrect the bracket: I (hear) a funny noise on my home.', modelAnswer: 'heard' }
+  ]
+},
+  {
+  id: 27,
+  name: 'Unit 1: Correcting Negative Verbs (Past Simple)',
+  icon: '🚫',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: He (not like) the Scottish countryside.\nCorrect the bracket: He (not like) the Scottish countryside.', options: ['didn\'t like', 'doesn\'t like', 'not liked', 'wasn\'t like'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Most people (not have) mobile phones twenty years ago.\nCorrect the bracket: Most people (not have) mobile phones twenty years ago.', options: ['didn\'t have', 'doesn\'t have', 'not had', 'weren\'t have'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (not liked) the Scottish countryside.\nCorrect the bracket: He (not liked) the Scottish countryside.', options: ['didn\'t like', 'doesn\'t like', 'not liked', 'wasn\'t like'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Most people (not had) mobile phones twenty years ago.\nCorrect the bracket: Most people (not had) mobile phones twenty years ago.', options: ['didn\'t have', 'doesn\'t have', 'not had', 'weren\'t have'], correct: 0 },
+    { type: 'mcq', q: 'ماذا نفعل بالفعل عند النفي باستخدام (didn\'t) في الماضي البسيط؟\nWhat do we do to the verb when negating with (didn\'t) in Past Simple?', options: ['نرجعه إلى أصله (المضارع المجرد)', 'نبقيه في صيغة الماضي', 'نضيف له (ing)', 'نضيف له (s)'], correct: 0 },
+    { type: 'tf', q: 'عند النفي في الماضي البسيط نضع (didn\'t) ونحذف (not) من داخل القوس.\nWhen negating in Past Simple, we put (didn\'t) and remove (not) from the bracket.', answer: true },
+    { type: 'tf', q: 'تصحيح جملة (He not liked) هو (He didn\'t like).\nThe correction of (He not liked) is (He didn\'t like).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: '(not like)', right: 'didn\'t like' }, { left: '(not have)', right: 'didn\'t have' }, { left: '(not liked)', right: 'didn\'t like' }] },
+    { type: 'essay', q: 'صحح القوس: They (not play) football yesterday.\nCorrect the bracket: They (not play) football yesterday.', modelAnswer: 'didn\'t play' }
+  ]
+},
+  {
+  id: 28,
+  name: 'Unit 1: Correcting Questions (Past Simple)',
+  icon: '❓',
+  color: '#008B8B',
+  questions: [
+    { type: 'mcq', q: 'صحح السؤال: you (make) cake last night?\nCorrect the question: you (make) cake last night?', options: ['Did you make cake last night?', 'Do you make cake last night?', 'Did you made cake last night?', 'You did make cake last night?'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: What time you (have) it?\nCorrect the question: What time you (have) it?', options: ['What time did you have it?', 'What time do you have it?', 'What time you had it?', 'What time did you had it?'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: you (made) cake last night?\nCorrect the question: you (made) cake last night?', options: ['Did you make cake last night?', 'Did you made cake last night?', 'Do you make cake last night?', 'You made cake last night?'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: what time you (had) it?\nCorrect the question: what time you (had) it?', options: ['What time did you have it?', 'What time you had it?', 'What time did you had it?', 'What time do you have it?'], correct: 0 },
+    { type: 'mcq', q: 'أين نضع (Did) عند تصحيح سؤال في الماضي البسيط؟\nWhere do we put (Did) when correcting a Past Simple question?', options: ['قبل الفاعل', 'بعد الفاعل', 'قبل الفعل الرئيسي فقط', 'في نهاية الجملة'], correct: 0 },
+    { type: 'tf', q: 'عند تصحيح السؤال نفتح القوس ونرجع الفعل لأصله.\nWhen correcting the question, we open the bracket and return the verb to its base form.', answer: true },
+    { type: 'tf', q: 'تصحيح (you made) هو (Did you made).\nThe correction of (you made) is (Did you made).', answer: false },
+    { type: 'match', q: 'طابق السؤال مع تصحيحه:\nMatch the question with its correction:', pairs: [{ left: 'you (make)', right: 'Did you make' }, { left: 'you (made)', right: 'Did you make' }, { left: 'you (had)', right: 'did you have' }] },
+    { type: 'essay', q: 'صحح السؤال: they (play) football yesterday?\nCorrect the question: they (play) football yesterday?', modelAnswer: 'Did they play football yesterday?' }
+  ]
+},
+  {
+  id: 29,
+  name: 'Unit 1: Past Simple of (Be)',
+  icon: '🔤',
+  color: '#DAA520',
+  questions: [
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (be) مع الضمير (He)؟\nWhat is the past simple of (be) with the pronoun (He)?', options: ['was', 'were', 'is', 'am'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الماضي البسيط للفعل (be) مع الضمير (We)؟\nWhat is the past simple of (be) with the pronoun (We)?', options: ['were', 'was', 'are', 'is'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (be) sick last week.\nCorrect the bracket: He (be) sick last week.', options: ['was', 'were', 'is', 'been'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: We (be) late yesterday.\nCorrect the bracket: We (be) late yesterday.', options: ['were', 'was', 'are', 'been'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (not be) sick last week.\nCorrect the bracket: He (not be) sick last week.', options: ['wasn\'t', 'weren\'t', 'isn\'t', 'didn\'t be'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (was) مع الضمائر (I, He, She, It) والأسماء المفردة.\nWe use (was) with (I, He, She, It) and singular nouns.', answer: true },
+    { type: 'tf', q: 'في السؤال، نضع (Was/Were) قبل الفاعل مباشرة.\nIn questions, we put (Was/Were) directly before the subject.', answer: true },
+    { type: 'match', q: 'طابق الضمير مع فعل الكينونة الماضي المناسب:\nMatch the pronoun with the correct past (be):', pairs: [{ left: 'They', right: 'were' }, { left: 'She', right: 'was' }, { left: 'You', right: 'were' }] },
+    { type: 'essay', q: 'صحح القوس: We (not be) late yesterday.\nCorrect the bracket: We (not be) late yesterday.', modelAnswer: 'weren\'t' }
+  ]
+},
+  {
+  id: 30,
+  name: 'Unit 1: Past Simple (Be) in Questions',
+  icon: '❔',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'صحح السؤال: He (be) sick last night?\nCorrect the question: He (be) sick last night?', options: ['Was he sick last night?', 'Did he be sick last night?', 'Is he sick last night?', 'Were he sick last night?'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: we (be) late last week?\nCorrect the question: we (be) late last week?', options: ['Were we late last week?', 'Was we late last week?', 'Did we be late last week?', 'Are we late last week?'], correct: 0 },
+    { type: 'mcq', q: 'أين نضع (Was/Were) في السؤال؟\nWhere do we put (Was/Were) in the question?', options: ['قبل الفاعل', 'بعد الفاعل', 'بعد الفعل الرئيسي', 'في نهاية الجملة'], correct: 0 },
+    { type: 'mcq', q: 'ما هو نفي الجملة: We were late yesterday?\nWhat is the negative of: We were late yesterday?', options: ['We weren\'t late yesterday.', 'We wasn\'t late yesterday.', 'We didn\'t be late yesterday.', 'We not were late yesterday.'], correct: 0 },
+    { type: 'mcq', q: 'أي ضمير يأخذ الفعل المساعد (was) في الماضي البسيط؟\nWhich pronoun takes the helping verb (was) in Past Simple?', options: ['He / She / It', 'They / We / You', 'I / We', 'They / He'], correct: 0 },
+    { type: 'tf', q: 'في السؤال المنفي بـ (be) نستخدم (Was/Were) ونضعها قبل الفاعل.\nIn negative questions with (be), we use (Was/Were) and place them before the subject.', answer: false },
+    { type: 'tf', q: 'تصحيح (we be late?) هو (Were we late?).\nThe correction of (we be late?) is (Were we late?).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'He (be) sick?', right: 'Was he sick?' }, { left: 'We (be) late?', right: 'Were we late?' }, { left: 'We (not be)', right: 'weren\'t' }] },
+    { type: 'essay', q: 'صحح السؤال: They (be) happy yesterday?\nCorrect the question: They (be) happy yesterday?', modelAnswer: 'Were they happy yesterday?' }
+  ]
+},
+  
+    ] },
     math:    { name: 'الرياضيات',         icon: '📐', chapters: [] }
   }
 };
