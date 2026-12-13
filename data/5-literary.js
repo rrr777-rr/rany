@@ -2351,6 +2351,638 @@ window.DATA_5_LITERARY = {
     { type: 'essay', q: 'صحح السؤال: They (be) happy yesterday?\nCorrect the question: They (be) happy yesterday?', modelAnswer: 'Were they happy yesterday?' }
   ]
 },
+{
+  id: 31,
+  name: 'Unit 1: Present Perfect Tense (المضارع التام)',
+  icon: '⏱️',
+  color: '#6A5ACD',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن المضارع التام؟\nWhen do we use the Present Perfect tense?', options: ['للحدث الذي بدأ في الماضي وانتهى للتو', 'للحدث الذي يحدث الآن', 'للحدث الذي سيحدث غداً', 'للحدث المتكرر دائماً'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة المضارع التام؟\nWhat is the form of Present Perfect?', options: ['فاعل + have/has + فعل تصريف ثالث + تكملة', 'فاعل + فعل ماضي + تكملة', 'فاعل + am/is/are + فعل ing', 'فاعل + do/does + فعل'], correct: 0 },
+    { type: 'mcq', q: 'أي فعل مساعد نستخدمه مع الضمير (She) في المضارع التام؟\nWhich helping verb do we use with (She) in Present Perfect?', options: ['has', 'have', 'is', 'was'], correct: 0 },
+    { type: 'mcq', q: 'أي ظرف يستخدم للتعبير عن حدث انتهى للتو؟\nWhich adverb is used to express an action that just finished?', options: ['Just', 'Already', 'Yet', 'Ever'], correct: 0 },
+    { type: 'mcq', q: 'أي ظرف يستخدم مع الجمل المثبتة ويعني (مسبقاً)؟\nWhich adverb is used with affirmative sentences meaning (before now)?', options: ['Already', 'Just', 'Yet', 'Never'], correct: 0 },
+    { type: 'tf', q: 'كلمة (Never) تستخدم مع الجمل المثبتة وقد تبدأ جملها بـ (no).\nThe word (Never) is used with affirmative sentences and may start with (no).', answer: true },
+    { type: 'tf', q: 'كلمة (Yet) تستخدم مع الجمل المثبتة فقط.\nThe word (Yet) is used only with affirmative sentences.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Just', right: 'لتو' }, { left: 'Already', right: 'مسبقاً' }, { left: 'Never', right: 'أبداً' }] },
+    { type: 'essay', q: 'ما الظرف الذي يعني (حتى الآن) ويستخدم مع النفي والاستفهام؟\nWhich adverb means (up to now) and is used with negatives and questions?', modelAnswer: 'Yet' }
+  ]
+},
+  {
+  id: 32,
+  name: 'Unit 1: Present Perfect (For & Since)',
+  icon: '⏳',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم (for) في المضارع التام؟\nWhen do we use (for) in Present Perfect?', options: ['مع فترة زمنية (لمدة)', 'مع نقطة زمنية محددة', 'مع الأيام والأشهر', 'مع التواريخ'], correct: 0 },
+    { type: 'mcq', q: 'متى نستخدم (since) في المضارع التام؟\nWhen do we use (since) in Present Perfect?', options: ['مع نقطة بداية زمنية محددة (منذ)', 'مع فترة زمنية', 'مع عدد السنوات', 'مع كلمة ages'], correct: 0 },
+    { type: 'mcq', q: 'أي من التعبيرات التالية يأتي بعد (for)؟\nWhich of the following expressions comes after (for)?', options: ['three days', '2002', 'yesterday', 'Sunday'], correct: 0 },
+    { type: 'mcq', q: 'أي من التعبيرات التالية يأتي بعد (since)؟\nWhich of the following expressions comes after (since)?', options: ['January', 'a long time', 'ages', 'three days'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة الصحيحة:\nChoose the correct sentence:', options: ['She has lived there since 2003.', 'She has lived there for 2003.', 'She lived there since 2003.', 'She is living there since 2003.'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (for) مع فترة زمنية مثل (five years).\nWe use (for) with a period of time like (five years).', answer: true },
+    { type: 'tf', q: 'نستخدم (since) مع كلمة (ages).\nWe use (since) with the word (ages).', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع التعبير المناسب لها:\nMatch the word with the suitable expression:', pairs: [{ left: 'for', right: 'a long time' }, { left: 'since', right: 'nine o\'clock' }, { left: 'since', right: 'I was six' }] },
+    { type: 'essay', q: 'اختر الكلمة الصحيحة: I have known him (for / since) five years.\nChoose: I have known him (for / since) five years.', modelAnswer: 'for' }
+  ]
+},
+  {
+  id: 33,
+  name: 'Unit 1: Present Perfect (Negative, Questions & Short Answers)',
+  icon: '❓',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن النفي في المضارع التام؟\nHow do we form a negative sentence in Present Perfect?', options: ['نضع haven\'t أو hasn\'t بعد الفاعل مباشرة', 'نضع didn\'t قبل الفاعل', 'نضع not بعد الفعل الرئيسي', 'نستخدم don\'t أو doesn\'t'], correct: 0 },
+    { type: 'mcq', q: 'كيف نكوّن السؤال في المضارع التام؟\nHow do we form a question in Present Perfect?', options: ['نضع Have أو Has قبل الفاعل مباشرة', 'نضع Do أو Does قبل الفاعل', 'نضع Did قبل الفاعل', 'نضع الفاعل قبل Have/Has'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Have you known him for five years? (Yes)\nWhat is the short answer for: Have you known him for five years? (Yes)', options: ['Yes, I have.', 'Yes, I do.', 'Yes, you have.', 'Yes, I am.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير لسؤال: Has she lived there since 2003? (No)\nWhat is the short answer for: Has she lived there since 2003? (No)', options: ['No, she hasn\'t.', 'No, she doesn\'t.', 'No, she isn\'t.', 'No, she not.'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة المنفية الصحيحة:\nChoose the correct negative sentence:', options: ['The police haven\'t found the gold.', 'The police didn\'t found the gold.', 'The police not found the gold.', 'The police doesn\'t found the gold.'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (haven\'t) مع الضمائر (I, You, We, They).\nWe use (haven\'t) with the pronouns (I, You, We, They).', answer: true },
+    { type: 'tf', q: 'في الجواب القصير المنفي نستخدم (hasn\'t) مع الضمير (She).\nIn negative short answers, we use (hasn\'t) with the pronoun (She).', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Have they arrived?', right: 'Yes, they have.' }, { left: 'Has he finished?', right: 'No, he hasn\'t.' }, { left: 'Have you eaten?', right: 'Yes, I have.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير: Have the police found the gold? (No)\nAnswer with a short answer (No):', modelAnswer: 'No, they haven\'t.' }
+  ]
+},
+  {
+  id: 34,
+  name: 'Unit 1: Present Perfect (Short Answers - Full Practice)',
+  icon: '💬',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'ما هو الجواب القصير المثبت لسؤال: Have the police found the gold?\nWhat is the affirmative short answer for: Have the police found the gold?', options: ['Yes, they have.', 'Yes, they do.', 'Yes, it has.', 'Yes, we have.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير المنفي لسؤال: Has she lived there since 2003?\nWhat is the negative short answer for: Has she lived there since 2003?', options: ['No, she hasn\'t.', 'No, she haven\'t.', 'No, she isn\'t.', 'No, she doesn\'t.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير المنفي لسؤال: Have we finished our lessons?\nWhat is the negative short answer for: Have we finished our lessons?', options: ['No, we haven\'t.', 'No, we hasn\'t.', 'No, we don\'t.', 'No, we aren\'t.'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الجواب القصير المثبت لسؤال: Have you met many people?\nWhat is the affirmative short answer for: Have you met many people?', options: ['Yes, I have.', 'Yes, you have.', 'Yes, I do.', 'Yes, we have.'], correct: 0 },
+    { type: 'mcq', q: 'عند الإجابة على سؤال يبدأ بـ (Have you)، إلى ماذا يتحول الضمير؟\nWhen answering a question starting with (Have you), what does the pronoun change to?', options: ['I', 'You', 'We', 'They'], correct: 0 },
+    { type: 'tf', q: 'الجواب القصير المنفي يكون: No + ضمير الفاعل + haven\'t/hasn\'t.\nThe negative short answer is: No + subject pronoun + haven\'t/hasn\'t.', answer: true },
+    { type: 'tf', q: 'الجواب القصير لـ (Has he arrived?) هو (Yes, he has).\nThe short answer for (Has he arrived?) is (Yes, he has).', answer: true },
+    { type: 'match', q: 'طابق السؤال مع الجواب القصير المناسب:\nMatch the question with the correct short answer:', pairs: [{ left: 'Have they eaten?', right: 'Yes, they have.' }, { left: 'Has she gone?', right: 'No, she hasn\'t.' }, { left: 'Have you seen it?', right: 'Yes, I have.' }] },
+    { type: 'essay', q: 'أجب بجواب قصير منفي: Have you known him for five years? (No)\nAnswer with a negative short answer (No):', modelAnswer: 'No, I haven\'t.' }
+  ]
+},
+  {
+  id: 35,
+  name: 'Unit 1: Present Perfect (Adverbs: Just, Already, Yet, Ever, Never, For, Since)',
+  icon: '🎯',
+  color: '#CD5C5C',
+  questions: [
+    { type: 'mcq', q: 'اختر الظرف الصحيح: Hadi has (just / yet) an accident.\nChoose the correct adverb: Hadi has (just / yet) an accident.', options: ['just', 'yet', 'already', 'ever'], correct: 0 },
+    { type: 'mcq', q: 'اختر الظرف الصحيح: Have you written to Hassan (yet / already)?\nChoose the correct adverb: Have you written to Hassan (yet / already)?', options: ['yet', 'already', 'just', 'never'], correct: 0 },
+    { type: 'mcq', q: 'اختر الظرف الصحيح: I have (never / ever) tried Chinese food.\nChoose the correct adverb: I have (never / ever) tried Chinese food.', options: ['never', 'ever', 'just', 'yet'], correct: 0 },
+    { type: 'mcq', q: 'اختر الظرف الصحيح: Have you (ever / never) camped in desert?\nChoose the correct adverb: Have you (ever / never) camped in desert?', options: ['ever', 'never', 'just', 'yet'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: Waleed has been in Britain (for / since) three weeks.\nChoose the correct word: Waleed has been in Britain (for / since) three weeks.', options: ['for', 'since', 'just', 'yet'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: I have had this car (since / for) November.\nChoose the correct word: I have had this car (since / for) November.', options: ['since', 'for', 'just', 'yet'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: My family has lived in the same house (since / for) 15 years.\nChoose the correct word: My family has lived in the same house (since / for) 15 years.', options: ['for', 'since', 'just', 'yet'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (for) مع فترة زمنية مثل (three weeks).\nWe use (for) with a period of time like (three weeks).', answer: true },
+    { type: 'essay', q: 'اختر الكلمة الصحيحة: She has been talking on the phone (since / for) the last 20 minutes.\nChoose the correct word: She has been talking on the phone (since / for) the last 20 minutes.', modelAnswer: 'for' }
+  ]
+},
+  {
+  id: 36,
+  name: 'Unit 1: Present Perfect vs Past Simple (Choices)',
+  icon: '⚖️',
+  color: '#9370DB',
+  questions: [
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Hadi (has just had / has just have) an accident.\nChoose: Hadi (has just had / has just have) an accident.', options: ['has just had', 'has just have', 'have just had', 'just had'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: He (has fallen / have fallen) off his bicycle.\nChoose: He (has fallen / have fallen) off his bicycle.', options: ['has fallen', 'have fallen', 'fell', 'is falling'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Hadi (has broken / has break) his glasses already.\nChoose: Hadi (has broken / has break) his glasses already.', options: ['has broken', 'has break', 'broke', 'breaks'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: (Have you written / Did you write) to Hassan yet?\nChoose: (Have you written / Did you write) to Hassan yet?', options: ['Have you written', 'Did you write', 'Do you write', 'Are you writing'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Waleed (has been / was) in Britain for three weeks.\nChoose: Waleed (has been / was) in Britain for three weeks.', options: ['has been', 'was', 'is', 'were'], correct: 0 },
+    { type: 'tf', q: 'إذا وجدنا في الجملة أحد الظروف مثل (just, yet, already) نختار المضارع التام.\nIf we find an adverb like (just, yet, already) in the sentence, we choose Present Perfect.', answer: true },
+    { type: 'tf', q: 'إذا وجدنا في الجملة أحد الأفعال (been, seen, gone) نختار المضارع التام.\nIf we find a verb like (been, seen, gone) in the sentence, we choose Present Perfect.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن المناسب:\nMatch the sentence with the correct tense:', pairs: [{ left: 'I have not (found) yet.', right: 'Present Perfect' }, { left: 'I never (tried) Chinese.', right: 'Present Perfect' }, { left: 'I (have) never been to China.', right: 'Present Perfect' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: I have not (found / find) my English book yet.\nChoose: I have not (found / find) my English book yet.', modelAnswer: 'found' }
+  ]
+},
+  {
+  id: 37,
+  name: 'Unit 1: Correcting Brackets (Present Perfect)',
+  icon: '🔧',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: Hadi (just / have) an accident.\nCorrect the bracket: Hadi (just / have) an accident.', options: ['Has just had', 'Have just had', 'Has just have', 'Is just having'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (fall) off his bicycle.\nCorrect the bracket: He (fall) off his bicycle.', options: ['Has fallen', 'Have fallen', 'Fell', 'Is falling'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Hadi (cut) his leg.\nCorrect the bracket: Hadi (cut) his leg.', options: ['Has cut', 'Have cut', 'Cut', 'Is cutting'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: He (break) his glasses.\nCorrect the bracket: He (break) his glasses.', options: ['Has broken', 'Have broken', 'Broke', 'Is breaking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Help! I think I (break) my leg.\nCorrect the bracket: Help! I think I (break) my leg.', options: ['Have broken', 'Has broken', 'Broke', 'Am breaking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (make) a delicious cake.\nCorrect the bracket: I (make) a delicious cake.', options: ['Have made', 'Has made', 'Made', 'Am making'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: No, I think I (have) my supper.\nCorrect the bracket: No, I think I (have) my supper.', options: ['Have had', 'Has had', 'Had', 'Am having'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Somebody (eat) it all.\nCorrect the bracket: Somebody (eat) it all.', options: ['Has eaten', 'Have eaten', 'Ate', 'Is eating'], correct: 0 },
+    { type: 'essay', q: 'صحح القوس: She (not finish) her homework yet.\nCorrect the bracket: She (not finish) her homework yet.', modelAnswer: 'hasn\'t finished' }
+  ]
+},
+  {
+  id: 38,
+  name: 'Unit 1: Present Perfect (More Corrections)',
+  icon: '📝',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: Woleed (be) in Britain for three weeks.\nCorrect the bracket: Woleed (be) in Britain for three weeks.', options: ['Has been', 'Have been', 'Was', 'Is'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (never / try) Chinese food.\nCorrect the bracket: I (never / try) Chinese food.', options: ['Have never tried', 'Has never tried', 'Never tried', 'Am never trying'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (never / be) to China but I\'d like to go there one day.\nCorrect the bracket: I (never / be) to China but I\'d like to go there one day.', options: ['Have never been', 'Has never been', 'Never was', 'Am never being'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (not see) your notice yet.\nCorrect the bracket: I (not see) your notice yet.', options: ['Haven\'t seen', 'Hasn\'t seen', 'Didn\'t see', 'Not saw'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (not find) my English book yet.\nCorrect the bracket: I (not find) my English book yet.', options: ['Haven\'t found', 'Hasn\'t found', 'Didn\'t find', 'Not found'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: How many letters (you / write) today?\nCorrect the question: How many letters (you / write) today?', options: ['How many letters have you written today?', 'How many letters did you write today?', 'How many letters you have written today?', 'How many letters has you written today?'], correct: 0 },
+    { type: 'tf', q: 'كلمة (yet) تدل على استخدام المضارع التام في الجمل المنفية والاستفهامية.\nThe word (yet) indicates using Present Perfect in negatives and questions.', answer: true },
+    { type: 'tf', q: 'الفعل (be) في المضارع التام يتحول إلى (been) مع جميع الضمائر.\nThe verb (be) in Present Perfect becomes (been) with all pronouns.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'I (never/try)', right: 'Have never tried' }, { left: 'I (not see) yet', right: 'Haven\'t seen' }, { left: 'Woleed (be) in Britain', right: 'Has been' }] },
+    { type: 'essay', q: 'صحح القوس: They (not arrive) yet.\nCorrect the bracket: They (not arrive) yet.', modelAnswer: 'haven\'t arrived' }
+  ]
+},
+  {
+  id: 39,
+  name: 'Unit 1: Exercise C p.6 (Present Perfect Conversation)',
+  icon: '💬',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: B: (you / lose) your glasses again?\nCorrect the bracket: B: (you / lose) your glasses again?', options: ['Have you lost', 'Did you lose', 'Are you losing', 'Do you lose'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: A: yes, I have. (you / see) them anywhere?\nCorrect the bracket: A: yes, I have. (you / see) them anywhere?', options: ['Have you seen', 'Did you see', 'Do you see', 'Are you seeing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: B: No, I haven\'t. (you / tell) the teacher?\nCorrect the bracket: B: No, I haven\'t. (you / tell) the teacher?', options: ['Have you told', 'Did you tell', 'Do you tell', 'Are you telling'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: A: yes, I have and I (write) a notice.\nCorrect the bracket: A: yes, I have and I (write) a notice.', options: ['have written', 'wrote', 'write', 'am writing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: B: Really? I (not see) your notice.\nCorrect the bracket: B: Really? I (not see) your notice.', options: ['haven\'t seen', 'didn\'t see', 'don\'t see', 'am not seeing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: (the secretary / put) it on the school notice board yet?\nCorrect the bracket: (the secretary / put) it on the school notice board yet?', options: ['Has the secretary put', 'Did the secretary put', 'Does the secretary put', 'Is the secretary putting'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: A: yes, she has. But nobody (find) my glasses.\nCorrect the bracket: A: yes, she has. But nobody (find) my glasses.', options: ['has found', 'have found', 'found', 'is finding'], correct: 0 },
+    { type: 'tf', q: 'في المحادثة، استخدمنا المضارع التام لأن الأحداث مرتبطة بالحاضر.\nIn the conversation, we used Present Perfect because the events are connected to the present.', answer: true },
+    { type: 'essay', q: 'صحح القوس: A: I can\'t find my pen. B: (you / see) it?\nCorrect the bracket: A: I can\'t find my pen. B: (you / see) it?', modelAnswer: 'Have you seen' }
+  ]
+},
+  {
+  id: 40,
+  name: 'Unit 1: Exercise D p.6 (Present Perfect vs Past Simple)',
+  icon: '🔀',
+  color: '#8B008B',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: Come to my house for a coffee. I (make) a delicious cake.\nCorrect the bracket: Come to my house for a coffee. I (make) a delicious cake.', options: ['have made', 'made', 'make', 'am making'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: (you make) it last night?\nCorrect the bracket: (you make) it last night?', options: ['Did you make', 'Have you made', 'Do you make', 'Are you making'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: (you / write) to Hassan yet?\nCorrect the bracket: (you / write) to Hassan yet?', options: ['Have you written', 'Did you write', 'Do you write', 'Are you writing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Yes, I (write) to him last week.\nCorrect the bracket: Yes, I (write) to him last week.', options: ['wrote', 'have written', 'write', 'am writing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Would you like some chicken and rice? No, thanks. I (have) my supper.\nCorrect the bracket: Would you like some chicken and rice? No, thanks. I (have) my supper.', options: ['have had', 'had', 'have', 'am having'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Really? What time (you / have) it?\nCorrect the bracket: Really? What time (you / have) it?', options: ['did you have', 'have you had', 'do you have', 'are you having'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: There\'s no cheese in the fridge. Somebody (eat) it all.\nCorrect the bracket: There\'s no cheese in the fridge. Somebody (eat) it all.', options: ['has eaten', 'ate', 'eats', 'is eating'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Sorry, that was me. I (eat) it for breakfast.\nCorrect the bracket: Sorry, that was me. I (eat) it for breakfast.', options: ['ate', 'have eaten', 'eat', 'am eating'], correct: 0 },
+    { type: 'essay', q: 'اختر الزمن الصحيح: I (have lost / lost) my keys yesterday.\nChoose the correct tense: I (have lost / lost) my keys yesterday.', modelAnswer: 'lost' }
+  ]
+},
+  {
+  id: 41,
+  name: 'Unit 1: Review (Past Simple vs Present Perfect)',
+  icon: '📚',
+  color: '#DAA520',
+  questions: [
+    { type: 'mcq', q: 'أي زمن نستخدم مع كلمة (yesterday)؟\nWhich tense do we use with (yesterday)?', options: ['Past Simple', 'Present Perfect', 'Present Continuous', 'Present Simple'], correct: 0 },
+    { type: 'mcq', q: 'أي زمن نستخدم للتعبير عن حدث بدأ في الماضي وما زال مستمراً؟\nWhich tense do we use for an action that started in the past and continues?', options: ['Present Perfect', 'Past Simple', 'Past Continuous', 'Future Simple'], correct: 0 },
+    { type: 'mcq', q: 'ما تصريف الفعل الثالث (Past Participle) للفعل (lose)؟\nWhat is the past participle of the verb (lose)?', options: ['lost', 'losed', 'lose', 'losing'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: I (take) my English book to school yesterday.\nChoose the correct answer: I (take) my English book to school yesterday.', options: ['took', 'have taken', 'taken', 'takes'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: I (leave) my keys at home, so I can\'t open the door now.\nChoose the correct answer: I (leave) my keys at home, so I can\'t open the door now.', options: ['have left', 'left', 'leave', 'am leaving'], correct: 0 },
+    { type: 'tf', q: 'الفعل (hear) ماضيه (heard) وتصريفه الثالث (heard).\nThe past and past participle of (hear) is (heard).', answer: true },
+    { type: 'tf', q: 'عند وجود كلمة (yet) نستخدم الماضي البسيط.\nWhen the word (yet) is present, we use Past Simple.', answer: false },
+    { type: 'match', q: 'طابق الفعل مع ماضيه:\nMatch the verb with its past form:', pairs: [{ left: 'fall', right: 'fell' }, { left: 'find', right: 'found' }, { left: 'do', right: 'did' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: I (lose / lost) my pen yesterday, so I can\'t write now.\nChoose the correct answer: I (lose / lost) my pen yesterday, so I can\'t write now.', modelAnswer: 'lost' }
+  ]
+},
+  {
+  id: 42,
+  name: 'Unit 1: Present Perfect (Have Been vs Have Gone)',
+  icon: '✈️',
+  color: '#008B8B',
+  questions: [
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: They (have gone / have been) to Dubai. They\'ll be back in Iraq in five days.\nChoose: They (have gone / have been) to Dubai. They\'ll be back in Iraq in five days.', options: ['have gone', 'have been', 'has gone', 'has been'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: I don\'t know what Casablanca is like. I (haven\'t gone / haven\'t been) there.\nChoose: I don\'t know what Casablanca is like. I (haven\'t gone / haven\'t been) there.', options: ['haven\'t been', 'haven\'t gone', 'hasn\'t been', 'hasn\'t gone'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: I (haven\'t been / haven\'t gone) to china yet, but I would like to go there one day.\nChoose: I (haven\'t been / haven\'t gone) to china yet, but I would like to go there one day.', options: ['haven\'t been', 'haven\'t gone', 'hasn\'t been', 'hasn\'t gone'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: My sister isn\'t at home at the moment. She has (been / gone) shopping.\nChoose: My sister isn\'t at home at the moment. She has (been / gone) shopping.', options: ['gone', 'been', 'go', 'went'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: The Al Badri family isn\'t here at the moment. They have (gone / been) on holiday.\nChoose: The Al Badri family isn\'t here at the moment. They have (gone / been) on holiday.', options: ['gone', 'been', 'go', 'went'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (have/has been) للتعبير عن شخص ذهب إلى مكان وعاد منه.\nWe use (have/has been) to express that someone went to a place and came back.', answer: true },
+    { type: 'tf', q: 'نستخدم (have/has gone) للتعبير عن شخص ذهب إلى مكان ولم يعد منه بعد.\nWe use (have/has gone) to express that someone went to a place and hasn\'t returned yet.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع المعنى الصحيح:\nMatch the sentence with the correct meaning:', pairs: [{ left: 'She has been to London.', right: 'ذهبت وعادت' }, { left: 'She has gone to London.', right: 'ذهبت ولم تعد' }, { left: 'They have gone shopping.', right: 'هم في السوق الآن' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: Is Adam here or (has he gone / has he been) to football practice?\nChoose: Is Adam here or (has he gone / has he been) to football practice?', modelAnswer: 'has he gone' }
+  ]
+},
+  {
+  id: 43,
+  name: 'Unit 1: Exercise C p.7 (Fill in the Blanks)',
+  icon: '✍️',
+  color: '#9370DB',
+  questions: [
+    { type: 'mcq', q: 'أكمل الفراغ: They ____ to Dubai. They\'ll be back in Iraq in five days.\nFill in the blank: They ____ to Dubai. They\'ll be back in Iraq in five days.', options: ['have gone', 'have been', 'has gone', 'has been'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: What\'s Casablanca like? I don\'t know. I ____ there.\nFill in the blank: What\'s Casablanca like? I don\'t know. I ____ there.', options: ['haven\'t been', 'haven\'t gone', 'hasn\'t been', 'hasn\'t gone'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: The Al Badri family isn\'t here at the moment. They ____ on holiday.\nFill in the blank: The Al Badri family isn\'t here at the moment. They ____ on holiday.', options: ['have gone', 'have been', 'has gone', 'has been'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: Is Adam here or ____ to football practice?\nFill in the blank: Is Adam here or ____ to football practice?', options: ['has he gone', 'has he been', 'have he gone', 'have he been'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: I want to go to Scotland. I ____ there twice. It\'s a nice place.\nFill in the blank: I want to go to Scotland. I ____ there twice. It\'s a nice place.', options: ['have been', 'have gone', 'has been', 'has gone'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: I\'ll show you around Baghdad. ____ to the museum?\nFill in the blank: I\'ll show you around Baghdad. ____ to the museum?', options: ['Have you been', 'Have you gone', 'Has you been', 'Has you gone'], correct: 0 },
+    { type: 'tf', q: 'في جملة (I have been there twice)، نستخدم (been) لأن الشخص ذهب وعاد.\nIn (I have been there twice), we use (been) because the person went and returned.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع المعنى الصحيح:\nMatch the sentence with the correct meaning:', pairs: [{ left: 'They have gone to Dubai.', right: 'هم في دبي الآن' }, { left: 'I haven\'t been there.', right: 'لم أذهب إلى هناك من قبل' }, { left: 'Have you been to the museum?', right: 'هل زرت المتحف من قبل؟' }] },
+    { type: 'essay', q: 'أكمل الفراغ: She ____ (be) to Paris three times.\nFill in the blank: She ____ (be) to Paris three times.', modelAnswer: 'has been' }
+  ]
+},
+  {
+  id: 44,
+  name: 'Unit 1: Question Tags (الأسئلة الذيلية)',
+  icon: '🏷️',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم الأسئلة الذيلية (Question tags)؟\nWhen do we use Question tags?', options: ['للتأكد من معلومة، فنستخدم جملة مثبتة وسؤال ذيلي منفي، أو جملة منفية وسؤال ذيلي مثبت', 'لطرح سؤال جديد', 'للأمر والنهي', 'للتعجب'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة السؤال الذيلية إذا كانت الجملة الأساسية مثبتة؟\nWhat is the form of the question tag if the main sentence is affirmative?', options: ['ضمير الفاعل + فعل مساعد + n\'t', 'ضمير الفاعل + فعل مساعد', 'فعل مساعد + ضمير الفاعل', 'فعل مساعد + n\'t + ضمير الفاعل'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة السؤال الذيلية إذا كانت الجملة الأساسية منفية؟\nWhat is the form of the question tag if the main sentence is negative?', options: ['فعل مساعد + ضمير الفاعل', 'ضمير الفاعل + فعل مساعد + n\'t', 'فعل مساعد + n\'t + ضمير الفاعل', 'ضمير الفاعل + فعل مساعد'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان الفاعل في الجملة اسماً مذكراً (مثل Ali)، ماذا نستخدم في السؤال الذيلي؟\nIf the subject is a masculine name (like Ali), what do we use in the tag?', options: ['he', 'she', 'it', 'they'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان الفاعل في الجملة اسماً غير عاقل (مثل The book)، ماذا نستخدم في السؤال الذيلي؟\nIf the subject is a non-living thing (like The book), what do we use in the tag?', options: ['it', 'he', 'she', 'they'], correct: 0 },
+    { type: 'tf', q: 'إذا كانت الجملة مثبتة، يكون السؤال الذيلي منفي.\nIf the sentence is affirmative, the question tag is negative.', answer: true },
+    { type: 'tf', q: 'إذا كان الفاعل جمعاً (مثل Children)، نستخدم (they) في السؤال الذيلي.\nIf the subject is plural (like Children), we use (they) in the tag.', answer: true },
+    { type: 'match', q: 'طابق الفاعل مع الضمير المناسب له في السؤال الذيلي:\nMatch the subject with the correct pronoun in the tag:', pairs: [{ left: 'Sara', right: 'she' }, { left: 'The car', right: 'it' }, { left: 'The boys', right: 'they' }] },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: He is a doctor, ____?\nComplete the tag: He is a doctor, ____?', modelAnswer: 'isn\'t he' }
+  ]
+},
+  {
+  id: 45,
+  name: 'Unit 1: Question Tags (Helping Verbs)',
+  icon: '🔗',
+  color: '#DB7093',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: It\'s Ramadan, ____?\nComplete the tag: It\'s Ramadan, ____?', options: ['isn\'t it', 'aren\'t it', 'is it', 'doesn\'t it'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: You are fasting, ____?\nComplete the tag: You are fasting, ____?', options: ['aren\'t you', 'isn\'t you', 'are you', 'don\'t you'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: It\'s called IF TAR, ____?\nComplete the tag: It\'s called IF TAR, ____?', options: ['isn\'t it', 'aren\'t it', 'is it', 'doesn\'t it'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: You are busy, ____?\nComplete the tag: You are busy, ____?', options: ['aren\'t you', 'isn\'t you', 'are you', 'don\'t you'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Layla is sixteen, ____?\nComplete the tag: Layla is sixteen, ____?', options: ['isn\'t she', 'isn\'t it', 'aren\'t she', 'doesn\'t she'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Hashim isn\'t sixteen, ____?\nComplete the tag: Hashim isn\'t sixteen, ____?', options: ['is he', 'isn\'t he', 'does he', 'isn\'t it'], correct: 0 },
+    { type: 'tf', q: 'إذا كانت الجملة منفية (isn\'t)، يكون السؤال الذيلي مثبت (is).\nIf the sentence is negative (isn\'t), the tag is affirmative (is).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع السؤال الذيلي المناسب:\nMatch the sentence with the correct tag:', pairs: [{ left: 'It\'s Ramadan', right: 'isn\'t it?' }, { left: 'You are fasting', right: 'aren\'t you?' }, { left: 'Hashim isn\'t sixteen', right: 'is he?' }] },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: She is a doctor, ____?\nComplete the tag: She is a doctor, ____?', modelAnswer: 'isn\'t she' }
+  ]
+},
+  {
+  id: 46,
+  name: 'Unit 1: Question Tags (Past Simple with Did)',
+  icon: '⏪',
+  color: '#DC143C',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: He worked in the factory, ____?\nComplete the tag: He worked in the factory, ____?', options: ['didn\'t he', 'doesn\'t he', 'did he', 'wasn\'t he'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you went shopping on Thursday, ____?\nComplete the tag: you went shopping on Thursday, ____?', options: ['didn\'t you', 'don\'t you', 'did you', 'weren\'t you'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Samir saw this film, ____?\nComplete the tag: Samir saw this film, ____?', options: ['didn\'t he', 'doesn\'t he', 'did he', 'wasn\'t he'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Samir didn\'t see this film, ____?\nComplete the tag: Samir didn\'t see this film, ____?', options: ['did he', 'didn\'t he', 'does he', 'was he'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: they said sorry, ____?\nComplete the tag: they said sorry, ____?', options: ['didn\'t they', 'don\'t they', 'did they', 'weren\'t they'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: they didn\'t expect to see us, ____?\nComplete the tag: they didn\'t expect to see us, ____?', options: ['did they', 'didn\'t they', 'do they', 'were they'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: we met in Beirut last year, ____?\nComplete the tag: we met in Beirut last year, ____?', options: ['didn\'t we', 'don\'t we', 'did we', 'weren\'t we'], correct: 0 },
+    { type: 'tf', q: 'عندما يكون الفعل في الماضي البسيط (مثل worked)، نستخدم في السؤال الذيلي (did) أو (didn\'t).\nWhen the verb is in Past Simple (like worked), we use (did) or (didn\'t) in the tag.', answer: true },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: She played tennis yesterday, ____?\nComplete the tag: She played tennis yesterday, ____?', modelAnswer: 'didn\'t she' }
+  ]
+},
+  {
+  id: 47,
+  name: 'Unit 1: Question Tags (Present Simple)',
+  icon: '📌',
+  color: '#2F4F4F',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: He works hard, ____?\nComplete the tag: He works hard, ____?', options: ['Doesn\'t he?', 'Don\'t he?', 'Does he?', 'Isn\'t he?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you work in factory, ____?\nComplete the tag: you work in factory, ____?', options: ['Don\'t you', 'Doesn\'t you', 'Do you', 'Aren\'t you'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Ali studies English in Baghdad University, ____?\nComplete the tag: Ali studies English in Baghdad University, ____?', options: ['Doesn\'t he', 'Don\'t he', 'Does he', 'Isn\'t he'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Layla doesn\'t like eating fish, ____?\nComplete the tag: Layla doesn\'t like eating fish, ____?', options: ['Does she?', 'Doesn\'t she?', 'Is she?', 'Don\'t she?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: she lives in Basra, ____?\nComplete the tag: she lives in Basra, ____?', options: ['Doesn\'t she?', 'Don\'t she?', 'Does she?', 'Isn\'t she?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you like Lebanese food, ____?\nComplete the tag: you like Lebanese food, ____?', options: ['Don\'t you?', 'Doesn\'t you?', 'Do you?', 'Aren\'t you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you live in Kirkuk, ____?\nComplete the tag: you live in Kirkuk, ____?', options: ['Don\'t you?', 'Doesn\'t you?', 'Do you?', 'Aren\'t you?'], correct: 0 },
+    { type: 'tf', q: 'في المضارع البسيط، نستخدم (do/don\'t) مع الضمائر (I, you, we, they).\nIn Present Simple, we use (do/don\'t) with (I, you, we, they).', answer: true },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: He works hard, ____?\nComplete the tag: He works hard, ____?', modelAnswer: 'doesn\'t he' }
+  ]
+},
+  {
+  id: 48,
+  name: 'Unit 1: Question Tags (Have/Has/Had)',
+  icon: '🧩',
+  color: '#8FBC8F',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you haven\'t met him, ____?\nComplete the tag: you haven\'t met him, ____?', options: ['Have you', 'Haven\'t you', 'Do you', 'Did you'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: She has a new camera, ____?\nComplete the tag: She has a new camera, ____?', options: ['Doesn\'t she?', 'Hasn\'t she?', 'Isn\'t she?', 'Don\'t she?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: He has a flat in Beirut, ____?\nComplete the tag: He has a flat in Beirut, ____?', options: ['Doesn\'t he?', 'Hasn\'t he?', 'Isn\'t he?', 'Don\'t he?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: She has finished her homework, ____?\nComplete the tag: She has finished her homework, ____?', options: ['Hasn\'t she', 'Doesn\'t she', 'Isn\'t she', 'Didn\'t she'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you have got four brothers, ____?\nComplete the tag: you have got four brothers, ____?', options: ['Haven\'t you?', 'Don\'t you?', 'Isn\'t you?', 'Hasn\'t you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: you haven\'t met Jameel, ____?\nComplete the tag: you haven\'t met Jameel, ____?', options: ['Have you?', 'Haven\'t you?', 'Do you?', 'Did you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: it\'s been raining, ____?\nComplete the tag: it\'s been raining, ____?', options: ['Hasn\'t it?', 'Isn\'t it?', 'Doesn\'t it?', 'Didn\'t it?'], correct: 0 },
+    { type: 'tf', q: 'إذا كان الفعل (has/have) بمعنى (يملك)، نحوله في السؤال الذيلي إلى (does/doesn\'t).\nIf (has/have) means (possess), we change it to (does/doesn\'t) in the tag.', answer: true },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: She has a car, ____?\nComplete the tag: She has a car, ____?', modelAnswer: 'doesn\'t she' }
+  ]
+},
+  {
+  id: 49,
+  name: 'Unit 1: Question Tags (Exercise B p.8)',
+  icon: '🏷️',
+  color: '#DA70D6',
+  questions: [
+    { type: 'mcq', q: 'اختر السؤال الذيلي الصحيح: She lives in Basra, ____?\nChoose the correct tag: She lives in Basra, ____?', options: ['doesn\'t she?', 'isn\'t she?', 'don\'t she?', 'hasn\'t she?'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الذيلي الصحيح: He has a flat in Beirut, ____?\nChoose the correct tag: He has a flat in Beirut, ____?', options: ['doesn\'t he?', 'hasn\'t he?', 'isn\'t he?', 'don\'t he?'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الذيلي الصحيح: You like Lebanese food, ____?\nChoose the correct tag: You like Lebanese food, ____?', options: ['don\'t you?', 'do you?', 'aren\'t you?', 'doesn\'t you?'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الذيلي الصحيح: You haven\'t met Jameel, ____?\nChoose the correct tag: You haven\'t met Jameel, ____?', options: ['have you?', 'haven\'t you?', 'do you?', 'did you?'], correct: 0 },
+    { type: 'mcq', q: 'اختر السؤال الذيلي الصحيح: They didn\'t expect to see us, ____?\nChoose the correct tag: They didn\'t expect to see us, ____?', options: ['did they?', 'didn\'t they?', 'do they?', 'were they?'], correct: 0 },
+    { type: 'tf', q: 'إذا كانت الجملة الأساسية منفية، يكون السؤال الذيلي مثبتاً.\nIf the main sentence is negative, the question tag is affirmative.', answer: true },
+    { type: 'tf', q: 'إذا كان الفاعل (We)، نستخدم (we) في السؤال الذيلي.\nIf the subject is (We), we use (we) in the question tag.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع السؤال الذيلي المناسب:\nMatch the sentence with the correct tag:', pairs: [{ left: 'She lives in Basra', right: 'doesn\'t she?' }, { left: 'You haven\'t met Jameel', right: 'have you?' }, { left: 'They didn\'t expect us', right: 'did they?' }] },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: We aren\'t making too much noise, ____?\nComplete the tag: We aren\'t making too much noise, ____?', modelAnswer: 'are we?' }
+  ]
+},
+  {
+  id: 50,
+  name: 'Unit 1: Exercise A p.9 (Question Tags in Conversation)',
+  icon: '🗣️',
+  color: '#FF69B4',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Rana: you\'re Liz pitt, ____?\nComplete the tag: Rana: you\'re Liz pitt, ____?', options: ['aren\'t you?', 'don\'t you?', 'isn\'t it?', 'are you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Rana: We met in Beirut last year, ____?\nComplete the tag: Rana: We met in Beirut last year, ____?', options: ['didn\'t we?', 'don\'t we?', 'weren\'t we?', 'did we?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Rana: you were studying there, ____?\nComplete the tag: Rana: you were studying there, ____?', options: ['weren\'t you?', 'didn\'t you?', 'aren\'t you?', 'were you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Rana: you still don\'t remember me, ____?\nComplete the tag: Rana: you still don\'t remember me, ____?', options: ['do you?', 'don\'t you?', 'are you?', 'did you?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Liz: But you weren\'t wearing glasses in Beirut, ____?\nComplete the tag: Liz: But you weren\'t wearing glasses in Beirut, ____?', options: ['were you?', 'weren\'t you?', 'did you?', 'are you?'], correct: 0 },
+    { type: 'tf', q: 'في الجملة (you\'re Liz pitt)، نستخدم في السؤال الذيلي (aren\'t you).\nIn the sentence (you\'re Liz pitt), we use (aren\'t you) in the tag.', answer: true },
+    { type: 'tf', q: 'في الجملة (you weren\'t wearing glasses)، نستخدم في السؤال الذيلي (weren\'t you).\nIn the sentence (you weren\'t wearing glasses), we use (weren\'t you) in the tag.', answer: false },
+    { type: 'match', q: 'طابق الجملة مع السؤال الذيلي المناسب:\nMatch the sentence with the correct tag:', pairs: [{ left: 'We met in Beirut', right: 'didn\'t we?' }, { left: 'You don\'t remember me', right: 'do you?' }, { left: 'You weren\'t wearing glasses', right: 'were you?' }] },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: You are Liz Pitt, ____?\nComplete the tag: You are Liz Pitt, ____?', modelAnswer: 'aren\'t you?' }
+  ]
+},
+  {
+  id: 51,
+  name: 'Unit 1: Exercise D p.20 (Question Tags Practice)',
+  icon: '📝',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Mark hasn\'t gone home yet, ____?\nComplete the tag: Mark hasn\'t gone home yet, ____?', options: ['has he?', 'hasn\'t he?', 'does he?', 'did he?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: there weren\'t many people at the park, ____?\nComplete the tag: there weren\'t many people at the park, ____?', options: ['were there?', 'weren\'t there?', 'are there?', 'did there?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: it\'s been raining, ____?\nComplete the tag: it\'s been raining, ____?', options: ['hasn\'t it?', 'isn\'t it?', 'doesn\'t it?', 'wasn\'t it?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: I\'m not making too much noise, ____?\nComplete the tag: I\'m not making too much noise, ____?', options: ['am I?', 'aren\'t I?', 'do I?', 'don\'t I?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Ahmed doesn\'t wear glasses, ____?\nComplete the tag: Ahmed doesn\'t wear glasses, ____?', options: ['does he?', 'doesn\'t he?', 'is he?', 'did he?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: Halah has been ill for a week, ____?\nComplete the tag: Halah has been ill for a week, ____?', options: ['hasn\'t she?', 'isn\'t she?', 'doesn\'t she?', 'wasn\'t she?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: They\'re coming to stay next month, ____?\nComplete the tag: They\'re coming to stay next month, ____?', options: ['aren\'t they?', 'don\'t they?', 'isn\'t they?', 'won\'t they?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل السؤال الذيلي: It was terrible hot yesterday, ____?\nComplete the tag: It was terrible hot yesterday, ____?', options: ['wasn\'t it?', 'isn\'t it?', 'didn\'t it?', 'weren\'t it?'], correct: 0 },
+    { type: 'essay', q: 'أكمل السؤال الذيلي: you\'ve been swimming, ____?\nComplete the tag: you\'ve been swimming, ____?', modelAnswer: 'haven\'t you?' }
+  ]
+},
+  {
+  id: 52,
+  name: 'Unit 1: Past Continuous Tense (الماضي المستمر)',
+  icon: '⏳',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن الماضي المستمر؟\nWhen do we use the Past Continuous tense?', options: ['للحدث الذي حصل في الزمن الماضي واستمر لفترة معينة', 'للحدث الذي يحدث الآن', 'للحدث الذي سيحدث غداً', 'للحدث المتكرر دائماً'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة الماضي المستمر؟\nWhat is the form of Past Continuous?', options: ['فاعل + was/were + فعل ينتهي بـ ing', 'فاعل + am/is/are + فعل ing', 'فاعل + have/has + فعل ثالث', 'فاعل + فعل ماضي'], correct: 0 },
+    { type: 'mcq', q: 'أي فعل مساعد نستخدمه مع الضمير (I) في الماضي المستمر؟\nWhich helping verb do we use with (I) in Past Continuous?', options: ['was', 'were', 'am', 'is'], correct: 0 },
+    { type: 'mcq', q: 'كيف نضيف (ing) للفعل (Write)؟\nHow do we add (ing) to the verb (Write)?', options: ['writing (نحذف حرف e)', 'writeing', 'writting', 'writeng'], correct: 0 },
+    { type: 'mcq', q: 'كيف نضيف (ing) للفعل (Put)؟\nHow do we add (ing) to the verb (Put)?', options: ['putting (نضاعف الحرف الأخير)', 'puting', 'puteing', 'puttinge'], correct: 0 },
+    { type: 'tf', q: 'إذا انتهى الفعل بحرف (y)، نضيف (ing) فقط دون تغيير.\nIf the verb ends with (y), we just add (ing) without changing.', answer: true },
+    { type: 'tf', q: 'نستخدم (were) مع الضمير (She).\nWe use (were) with the pronoun (She).', answer: false },
+    { type: 'match', q: 'طابق الفعل مع تصريفه الصحيح مع ing:\nMatch the verb with its correct ing form:', pairs: [{ left: 'Study', right: 'studying' }, { left: 'Cut', right: 'cutting' }, { left: 'Write', right: 'writing' }] },
+    { type: 'essay', q: 'اكتب الفعل (Play) مع إضافة ing.\nWrite the verb (Play) with ing.', modelAnswer: 'playing' }
+  ]
+},
+  {
+  id: 53,
+  name: 'Unit 1: Past Continuous (Affirmative, Negative & Questions)',
+  icon: '⏪',
+  color: '#2E8B57',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: She (study) yesterday.\nCorrect the bracket: She (study) yesterday.', options: ['Was studying', 'Were studying', 'Is studying', 'Studied'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: you (wear) glasses in Beirut.\nCorrect the bracket: you (wear) glasses in Beirut.', options: ['Were wearing', 'Was wearing', 'Are wearing', 'Wore'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She (not study) yesterday.\nCorrect the bracket: She (not study) yesterday.', options: ['Wasn\'t studying', 'Weren\'t studying', 'Isn\'t studying', 'Didn\'t study'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: you (not wear) glasses in Beirut.\nCorrect the bracket: you (not wear) glasses in Beirut.', options: ['Weren\'t wearing', 'Wasn\'t wearing', 'Aren\'t wearing', 'Didn\'t wear'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: (she / study) yesterday?\nCorrect the question: (she / study) yesterday?', options: ['Was she studying', 'Were she studying', 'Did she study', 'Is she studying'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: (you / wear) glasses in Beirut?\nCorrect the question: (you / wear) glasses in Beirut?', options: ['Were you wearing', 'Was you wearing', 'Did you wear', 'Are you wearing'], correct: 0 },
+    { type: 'tf', q: 'في حالة النفي نضع (not) بعد (was/were).\nIn negative, we put (not) after (was/were).', answer: true },
+    { type: 'tf', q: 'في حالة السؤال نضع (was/were) قبل الفاعل.\nIn questions, we put (was/were) before the subject.', answer: true },
+    { type: 'essay', q: 'صحح السؤال: (they / play) football yesterday?\nCorrect the question: (they / play) football yesterday?', modelAnswer: 'Were they playing' }
+  ]
+},
+  {
+  id: 54,
+  name: 'Unit 1: Past Continuous vs Past Simple (When & While)',
+  icon: '🔗',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'ما الزمن الذي يأتي دائماً بعد (as / while)؟\nWhich tense always comes after (as / while)?', options: ['الماضي المستمر', 'الماضي البسيط', 'المضارع البسيط', 'المضارع التام'], correct: 0 },
+    { type: 'mcq', q: 'ما الزمن الذي يأتي دائماً بعد (when / and) في هذه القاعدة؟\nWhich tense always comes after (when / and) in this rule?', options: ['الماضي البسيط', 'الماضي المستمر', 'المضارع البسيط', 'المضارع التام'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: khaled (go) to school when he (find) 5,000 Iraqi dinars in the street.\nCorrect the bracket: khaled (go) to school when he (find) 5,000 Iraqi dinars in the street.', options: ['Was going / found', 'Went / was finding', 'Is going / found', 'Was going / was finding'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She (stand) at the bus stop when she (see) a strange women in a big red hat.\nCorrect the bracket: She (stand) at the bus stop when she (see) a strange women in a big red hat.', options: ['Was standing / saw', 'Stood / was seeing', 'Is standing / saw', 'Was standing / was seeing'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I was walking in the park ____ I saw a bird.\nComplete the sentence: I was walking in the park ____ I saw a bird.', options: ['when', 'while', 'as', 'and'], correct: 0 },
+    { type: 'tf', q: 'إذا بدأت الجملة بالماضي المستمر، فعادة يتبعه الماضي البسيط ليقطع الحدث.\nIf the sentence starts with Past Continuous, it is usually followed by Past Simple to interrupt the action.', answer: true },
+    { type: 'tf', q: 'كلمة (while) تعني (بينما) وتأتي مع الماضي المستمر.\nThe word (while) means (between) and is used with Past Continuous.', answer: true },
+    { type: 'match', q: 'طابق الكلمة مع الزمن الذي يليها:\nMatch the word with the tense that follows it:', pairs: [{ left: 'While', right: 'الماضي المستمر' }, { left: 'When', right: 'الماضي البسيط' }, { left: 'As', right: 'الماضي المستمر' }] },
+    { type: 'essay', q: 'صحح القوس: While I (walk), I saw a friend.\nCorrect the bracket: While I (walk), I saw a friend.', modelAnswer: 'was walking' }
+  ]
+},
+  {
+  id: 55,
+  name: 'Unit 1: Past Continuous & Past Simple Practice',
+  icon: '🏃',
+  color: '#B8860B',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: we (talk) about khaled when he suddenly (walk) into the room.\nCorrect the bracket: we (talk) about khaled when he suddenly (walk) into the room.', options: ['Were talking / walked', 'Talked / was walking', 'Are talking / walked', 'Were talking / was walking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (read) my magazine when the phone (ring).\nCorrect the bracket: I (read) my magazine when the phone (ring).', options: ['Was reading / rang', 'Read / was ringing', 'Am reading / rang', 'Was reading / was ringing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: while you (sleep), I (make) a chocolate cake.\nCorrect the bracket: while you (sleep), I (make) a chocolate cake.', options: ['Were sleeping / made', 'Slept / was making', 'Were sleeping / was making', 'Are sleeping / made'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: while I (work) in my room, a green bird (fly) through the window.\nCorrect the bracket: while I (work) in my room, a green bird (fly) through the window.', options: ['Was working / flew', 'Worked / was flying', 'Was working / was flying', 'Am working / flew'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: A thief (take) our clothes while we (swim).\nCorrect the bracket: A thief (take) our clothes while we (swim).', options: ['Took / were swimming', 'Was taking / swam', 'Took / swam', 'Takes / were swimming'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (think) about you and then you (ring) me.\nCorrect the bracket: I (think) about you and then you (ring) me.', options: ['Was thinking / rang', 'Thought / was ringing', 'Was thinking / was ringing', 'Think / rang'], correct: 0 },
+    { type: 'tf', q: 'في جملة (we were talking when he walked)، الحدث الطويل هو (were talking).\nIn (we were talking when he walked), the long action is (were talking).', answer: true },
+    { type: 'tf', q: 'الفعل (fly) في الماضي البسيط يصبح (flew).\nThe verb (fly) in Past Simple becomes (flew).', answer: true },
+    { type: 'essay', q: 'صحح القوس: While they (play), it started to rain.\nCorrect the bracket: While they (play), it started to rain.', modelAnswer: 'were playing' }
+  ]
+},
+  {
+  id: 56,
+  name: 'Unit 1: Past Continuous vs Past Simple (More Practice)',
+  icon: '⏳',
+  color: '#CD853F',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: while Ali (have) a shower, some body (knock) the front door.\nCorrect the bracket: while Ali (have) a shower, some body (knock) the front door.', options: ['Was having / knocked', 'Had / was knocking', 'Was having / was knocking', 'Has / knocked'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (clean) my room and I (find) £30 under my bed.\nCorrect the bracket: I (clean) my room and I (find) £30 under my bed.', options: ['Was cleaning / found', 'Cleaned / was finding', 'Was cleaning / was finding', 'Am cleaning / found'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Luckily, sharifa (not drive) very fast when the child (run) into road.\nCorrect the bracket: Luckily, sharifa (not drive) very fast when the child (run) into road.', options: ['Wasn\'t driving / ran', 'Didn\'t drive / was running', 'Wasn\'t driving / was running', 'Not driving / ran'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She (tell) us to be quiet as we (make) too much noise.\nCorrect the bracket: She (tell) us to be quiet as we (make) too much noise.', options: ['Told / were making', 'Was telling / made', 'Told / made', 'Tells / were making'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: my sister (hide) my purse under the bed while I (not look).\nCorrect the bracket: my sister (hide) my purse under the bed while I (not look).', options: ['Hid / was not looking', 'Was hiding / didn\'t look', 'Hid / didn\'t look', 'Hides / was not looking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: As she (carry) the shopping from the car, my grandmother (slip) and (break) her ankle.\nCorrect the bracket: As she (carry) the shopping from the car, my grandmother (slip) and (break) her ankle.', options: ['Was carrying / slipped / broke', 'Carried / was slipping / broke', 'Was carrying / was slipping / was breaking', 'Carries / slipped / broke'], correct: 0 },
+    { type: 'tf', q: 'في الجملة التي تبدأ بـ (While)، نستخدم الماضي المستمر للحدث الطويل.\nIn a sentence starting with (While), we use Past Continuous for the long action.', answer: true },
+    { type: 'tf', q: 'الفعل (run) في الماضي البسيط يُكتب (runned).\nThe verb (run) in Past Simple is written as (runned).', answer: false },
+    { type: 'essay', q: 'صحح القوس: While I (watch) TV, the light (go) out.\nCorrect the bracket: While I (watch) TV, the light (go) out.', modelAnswer: 'was watching / went' }
+  ]
+},
+  {
+  id: 57,
+  name: 'Unit 1: Past Continuous vs Past Simple (Final Practice)',
+  icon: '🏁',
+  color: '#B22222',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: I (sit) in the park when somebody (kick) a ball at me.\nCorrect the bracket: I (sit) in the park when somebody (kick) a ball at me.', options: ['Was sitting / kicked', 'Sat / was kicking', 'Was sitting / was kicking', 'Am sitting / kicked'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: we (drive) to the beach when we (hear) a loud crash.\nCorrect the bracket: we (drive) to the beach when we (hear) a loud crash.', options: ['Were driving / heard', 'Drove / were hearing', 'Were driving / were hearing', 'Are driving / heard'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: They (camp) in the desert when they (see) a large snake.\nCorrect the bracket: They (camp) in the desert when they (see) a large snake.', options: ['Were camping / saw', 'Camped / were seeing', 'Were camping / were seeing', 'Are camping / saw'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: when I (meet) her at the airport, Muna (wear) a long blue dress.\nCorrect the bracket: when I (meet) her at the airport, Muna (wear) a long blue dress.', options: ['Met / was wearing', 'Was meeting / wore', 'Met / wore', 'Meet / was wearing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Khaled (play) football when he (break) his ankle.\nCorrect the bracket: Khaled (play) football when he (break) his ankle.', options: ['Was playing / broke', 'Played / was breaking', 'Was playing / was breaking', 'Is playing / broke'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: how fast (you / drive) when (you / hit) the tree?\nCorrect the question: how fast (you / drive) when (you / hit) the tree?', options: ['Were you driving / you hit', 'Did you drive / you were hitting', 'Were you driving / were you hitting', 'You were driving / you hit'], correct: 0 },
+    { type: 'tf', q: 'في جملة (I was sitting when somebody kicked)، الحدث الطويل هو (was sitting).\nIn (I was sitting when somebody kicked), the long action is (was sitting).', answer: true },
+    { type: 'tf', q: 'عندما نبدأ الجملة بـ (When)، نستخدم الماضي البسيط أولاً.\nWhen starting a sentence with (When), we use Past Simple first.', answer: true },
+    { type: 'essay', q: 'صحح القوس: While she (read), the phone (ring).\nCorrect the bracket: While she (read), the phone (ring).', modelAnswer: 'was reading / rang' }
+  ]
+},
+  {
+  id: 58,
+  name: 'Unit 1: Past Continuous vs Past Simple (Choices)',
+  icon: '⚖️',
+  color: '#9370DB',
+  questions: [
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: How fast (you / drive) when (you / hit) the tree?\nChoose: How fast (you / drive) when (you / hit) the tree?', options: ['Were you driving / you hit', 'Did you drive / you were hitting', 'Were you driving / were you hitting', 'You were driving / you hit'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: where (the little girl / play) when (the wave / pull) her into water?\nChoose: where (the little girl / play) when (the wave / pull) her into water?', options: ['Was the little girl playing / the wave pulled', 'Did the little girl play / the wave was pulling', 'Was the little girl playing / was the wave pulling', 'The little girl was playing / the wave pulled'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: (they / stand) at the bus stop when (they /see) a strange bird.\nChoose: (they / stand) at the bus stop when (they /see) a strange bird.', options: ['They were standing / they saw', 'They stood / they were seeing', 'They were standing / they were seeing', 'They are standing / they saw'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: (somebody / take) my wallet while (I / not look).\nChoose: (somebody / take) my wallet while (I / not look).', options: ['Somebody took / I was not looking', 'Somebody was taking / I didn\'t look', 'Somebody took / I didn\'t look', 'Somebody takes / I was not looking'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: She (see / stand) at the bus stop when she (see / stand) a strange woman in a big red hat.\nChoose: She (see / stand) at the bus stop when she (see / stand) a strange woman in a big red hat.', options: ['Was standing / saw', 'Stood / was seeing', 'Was standing / was seeing', 'Saw / stood'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: while I (fly / work) in my room, a green bird (fly / work) through the window.\nChoose: while I (fly / work) in my room, a green bird (fly / work) through the window.', options: ['Was working / flew', 'Worked / was flying', 'Was working / was flying', 'Flew / worked'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: we (walk / talk) about khaled when he suddenly (walk / talk) into the room.\nChoose: we (walk / talk) about khaled when he suddenly (walk / talk) into the room.', options: ['Were talking / walked', 'Talked / was walking', 'Were walking / talked', 'Were talking / was walking'], correct: 0 },
+    { type: 'tf', q: 'في السؤال (How fast were you driving)، نستخدم الماضي المستمر للحدث الطويل.\nIn the question (How fast were you driving), we use Past Continuous for the long action.', answer: true },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: I (read / ring) my magazine when the phone (read / ring).\nChoose: I (read / ring) my magazine when the phone (read / ring).', modelAnswer: 'Was reading / rang' }
+  ]
+},
+  {
+  id: 59,
+  name: 'Unit 1: Present Perfect Continuous (المضارع التام المستمر)',
+  icon: '⏱️',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم زمن المضارع التام المستمر؟\nWhen do we use the Present Perfect Continuous tense?', options: ['للحدث الذي بدأ في الماضي ومستمر بالحدوث وقت التكلم', 'للحدث الذي حدث وانتهى في الماضي', 'للحدث الذي سيحدث في المستقبل', 'للحدث الذي يحدث الآن فقط'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة المضارع التام المستمر؟\nWhat is the form of Present Perfect Continuous?', options: ['فاعل + has/have + been + فعل ing', 'فاعل + was/were + فعل ing', 'فاعل + has/have + فعل ثالث', 'فاعل + am/is/are + فعل ing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: you look hat, you (work) in the garden.\nCorrect the bracket: you look hat, you (work) in the garden.', options: ['Have been working', 'Has been working', 'Are working', 'Were working'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She (cook) for three hours.\nCorrect the bracket: She (cook) for three hours.', options: ['Has been cooking', 'Have been cooking', 'Is cooking', 'Was cooking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She (not sleep) well recently.\nCorrect the bracket: She (not sleep) well recently.', options: ['Hasn\'t been sleeping', 'Haven\'t been sleeping', 'Isn\'t sleeping', 'Wasn\'t sleeping'], correct: 0 },
+    { type: 'tf', q: 'نستخدم (for) و (since) مع المضارع التام المستمر.\nWe use (for) and (since) with Present Perfect Continuous.', answer: true },
+    { type: 'tf', q: 'في حالة النفي، نضع (not) بين (have/has) و (been).\nIn negative, we put (not) between (have/has) and (been).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن الصحيح:\nMatch the sentence with the correct tense:', pairs: [{ left: 'She has been cooking.', right: 'المضارع التام المستمر' }, { left: 'She cooked.', right: 'الماضي البسيط' }, { left: 'She is cooking.', right: 'المضارع المستمر' }] },
+    { type: 'essay', q: 'صحح القوس: They (play) football for two hours.\nCorrect the bracket: They (play) football for two hours.', modelAnswer: 'have been playing' }
+  ]
+},
+  {
+  id: 60,
+  name: 'Unit 1: Present Perfect Continuous (Questions & Rewriting)',
+  icon: '❓',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'كيف نكوّن السؤال في المضارع التام المستمر؟\nHow do we form a question in Present Perfect Continuous?', options: ['Has/Have + فاعل + been + فعل ing', 'Has/Have + فاعل + فعل ثالث', 'Was/Were + فاعل + فعل ing', 'Do/Does + فاعل + فعل ing'], correct: 0 },
+    { type: 'mcq', q: 'صحح السؤال: (you / work) in the garden?\nCorrect the question: (you / work) in the garden?', options: ['Have you been working in the garden?', 'Has you been working in the garden?', 'Are you working in the garden?', 'Did you work in the garden?'], correct: 0 },
+    { type: 'mcq', q: 'عند تحويل جملة بها (is) إلى المضارع التام المستمر، ماذا تصبح؟\nWhen changing a sentence with (is) to Present Perfect Continuous, what does it become?', options: ['has been', 'have been', 'was being', 'is being'], correct: 0 },
+    { type: 'mcq', q: 'عند تحويل جملة بها (are) إلى المضارع التام المستمر، ماذا تصبح؟\nWhen changing a sentence with (are) to Present Perfect Continuous, what does it become?', options: ['have been', 'has been', 'were being', 'are being'], correct: 0 },
+    { type: 'mcq', q: 'عند تحويل جملة من الماضي البسيط إلى المضارع التام المستمر باستخدام (for/since)، ماذا نفعل بكلمة (ago)؟\nWhen changing a Past Simple sentence to Present Perfect Continuous using (for/since), what do we do with the word (ago)?', options: ['نحذفها ونستخدم for أو since بدلاً منها', 'نتركها كما هي', 'نغيرها إلى yet', 'نغيرها إلى already'], correct: 0 },
+    { type: 'tf', q: 'عند تحويل جملة إلى المضارع التام المستمر باستخدام (since/for)، نحذف الفاعل والفعل وحرف الجر من الجملة الثانية.\nWhen converting to Present Perfect Continuous using (since/for), we delete the subject, verb, and preposition from the second sentence.', answer: true },
+    { type: 'tf', q: 'نستخدم (has been) مع الضمير (They).\nWe use (has been) with the pronoun (They).', answer: false },
+    { type: 'match', q: 'طابق التحويل مع صيغته الصحيحة:\nMatch the conversion with its correct form:', pairs: [{ left: 'is', right: 'has been' }, { left: 'are', right: 'have been' }, { left: 'ago', right: 'for / since' }] },
+    { type: 'essay', q: 'حول الجملة: She is cooking. (for three hours)\nRewrite: She is cooking. (for three hours)', modelAnswer: 'She has been cooking for three hours.' }
+  ]
+},
+  {
+  id: 61,
+  name: 'Unit 1: Rewriting Sentences (Present Perfect Continuous)',
+  icon: '✍️',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة باستخدام since/for: I\'m writing a poem. I started on Tuesday.\nRewrite: I\'m writing a poem. I started on Tuesday.', options: ['I have been writing a poem since Tuesday.', 'I have been writing a poem for Tuesday.', 'I am writing a poem since Tuesday.', 'I was writing a poem for Tuesday.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة باستخدام since/for: they are playing football. they started twenty minutes ago.\nRewrite: they are playing football. they started twenty minutes ago.', options: ['They have been playing football for twenty minutes.', 'They have been playing football since twenty minutes.', 'They are playing football for twenty minutes.', 'They were playing football since twenty minutes.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة باستخدام since/for: She\'s writing letters. she started at two o\'clock.\nRewrite: She\'s writing letters. she started at two o\'clock.', options: ['She has been writing letters since two o\'clock.', 'She has been writing letters for two o\'clock.', 'She is writing letters since two o\'clock.', 'She was writing letters for two o\'clock.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة باستخدام since/for: you\'re watching TV. you started an hour ago.\nRewrite: you\'re watching TV. you started an hour ago.', options: ['You have been watching TV for an hour.', 'You have been watching TV since an hour.', 'You are watching TV for an hour.', 'You were watching TV since an hour.'], correct: 0 },
+    { type: 'mcq', q: 'إذا كانت الجملة الثانية تنتهي بـ (ago)، نستخدم في التحويل:\nIf the second sentence ends with (ago), we use in the conversion:', options: ['for', 'since', 'yet', 'already'], correct: 0 },
+    { type: 'tf', q: 'عند وجود نقطة زمنية محددة مثل (Tuesday) نستخدم (since).\nWhen there is a specific point in time like (Tuesday), we use (since).', answer: true },
+    { type: 'tf', q: 'عند وجود فترة زمنية مثل (twenty minutes) نستخدم (since).\nWhen there is a period of time like (twenty minutes), we use (since).', answer: false },
+    { type: 'match', q: 'طابق الجملة مع الكلمة المناسبة (for/since):\nMatch the sentence with the correct word (for/since):', pairs: [{ left: 'I have been writing ... Tuesday.', right: 'since' }, { left: 'They have been playing ... twenty minutes.', right: 'for' }, { left: 'She has been writing ... two o\'clock.', right: 'since' }] },
+    { type: 'essay', q: 'حول الجملتين: He is sleeping. He started at 10 o\'clock.\nRewrite: He is sleeping. He started at 10 o\'clock.', modelAnswer: 'He has been sleeping since 10 o\'clock.' }
+  ]
+},
+  {
+  id: 62,
+  name: 'Unit 1: Present Perfect Continuous (Exercises A & B p.11)',
+  icon: '📝',
+  color: '#D2691E',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: How long (you / work) in the garden?\nCorrect the bracket: How long (you / work) in the garden?', options: ['have you been working', 'has you been working', 'are you working', 'did you work'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: She\'s tired because she (not sleep) well recently.\nCorrect the bracket: She\'s tired because she (not sleep) well recently.', options: ['hasn\'t been sleeping', 'haven\'t been sleeping', 'isn\'t sleeping', 'wasn\'t sleeping'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Salwa\'s in kitchen. she (cook) for three hours.\nCorrect the bracket: Salwa\'s in kitchen. she (cook) for three hours.', options: ['has been cooking', 'have been cooking', 'is cooking', 'was cooking'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: we\'re bored. we (play) computer games all afternoon.\nCorrect the bracket: we\'re bored. we (play) computer games all afternoon.', options: ['have been playing', 'has been playing', 'are playing', 'were playing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I can\'t find my glasses. I (look for) them all day.\nCorrect the bracket: I can\'t find my glasses. I (look for) them all day.', options: ['have been looking for', 'has been looking for', 'am looking for', 'was looking for'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين: We\'re waiting for a bus. we started at ten o\'clock.\nRewrite: We\'re waiting for a bus. we started at ten o\'clock.', options: ['We have been waiting for a bus since ten o\'clock.', 'We have been waiting for a bus for ten o\'clock.', 'We are waiting for a bus since ten o\'clock.', 'We were waiting for a bus for ten o\'clock.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين: They\'re making Eid cakes. they started two days ago.\nRewrite: They\'re making Eid cakes. they started two days ago.', options: ['They have been making Eid cakes for two days.', 'They have been making Eid cakes since two days.', 'They are making Eid cakes for two days.', 'They were making Eid cakes since two days.'], correct: 0 },
+    { type: 'tf', q: 'في الجملة (he\'s going to fail his exam)، التصحيح هو (hasn\'t been working) لأنه لم يعمل بجد.\nIn (he\'s going to fail his exam), the correction is (hasn\'t been working) because he hasn\'t worked hard.', answer: true },
+    { type: 'essay', q: 'حول الجملتين: it\'s raining. it started two hours ago.\nRewrite: it\'s raining. it started two hours ago.', modelAnswer: 'It has been raining for two hours.' }
+  ]
+},
+  {
+  id: 63,
+  name: 'Unit 1: Adjectives with Prepositions (الصفة + حرف الجر)',
+  icon: '🔗',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفات (Excited, sure, worried, sorry)؟\nWhich preposition comes after the adjectives (Excited, sure, worried, sorry)?', options: ['about', 'with', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفات (bored, disappointed, pleased, honest)؟\nWhich preposition comes after the adjectives (bored, disappointed, pleased, honest)?', options: ['with', 'about', 'of', 'at'], correct: 0 },
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفات (afraid, frightened, jealous, proud)؟\nWhich preposition comes after the adjectives (afraid, frightened, jealous, proud)?', options: ['of', 'about', 'with', 'in'], correct: 0 },
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفة (interested)؟\nWhich preposition comes after the adjective (interested)?', options: ['in', 'on', 'at', 'from'], correct: 0 },
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفة (keen)؟\nWhich preposition comes after the adjective (keen)?', options: ['on', 'in', 'about', 'with'], correct: 0 },
+    { type: 'mcq', q: 'ما حرف الجر الذي يأتي بعد الصفة (good / bad)؟\nWhich preposition comes after the adjective (good / bad)?', options: ['at', 'in', 'on', 'of'], correct: 0 },
+    { type: 'tf', q: 'نستخدم حرف الجر (with) مع كلمة (angry) عندما تكون الغضب من شخص.\nWe use the preposition (with) with (angry) when angry at a person.', answer: true },
+    { type: 'tf', q: 'نستخدم حرف الجر (about) مع كلمة (annoyed) عندما يكون الانزعاج من شيء جامد.\nWe use the preposition (about) with (annoyed) when annoyed about a non-living thing.', answer: true },
+    { type: 'match', q: 'طابق الصفة مع حرف الجر المناسب:\nMatch the adjective with the correct preposition:', pairs: [{ left: 'Interested', right: 'in' }, { left: 'Good', right: 'at' }, { left: 'Afraid', right: 'of' }] },
+    { type: 'essay', q: 'ما الفرق في استخدام (Angry with) و (Angry about)؟\nWhat is the difference between (Angry with) and (Angry about)?', modelAnswer: 'نستخدم (with) مع الشخص، و(about) مع الشيء الجامد.' }
+  ]
+},
+  {
+  id: 64,
+  name: 'Unit 1: Adjectives with Prepositions (Practice)',
+  icon: '✏️',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: which sports are you good ____?\nComplete with the correct preposition: which sports are you good ____?', options: ['at', 'in', 'about', 'of'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: which school subjects are you most interested ____?\nComplete with the correct preposition: which school subjects are you most interested ____?', options: ['in', 'at', 'with', 'on'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: what do you get angry ____?\nComplete with the correct preposition: what do you get angry ____?', options: ['about', 'with', 'at', 'of'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: what do you get worried ____?\nComplete with the correct preposition: what do you get worried ____?', options: ['about', 'with', 'at', 'of'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: what do you get annoyed ____ at home? at school?\nComplete with the correct preposition: what do you get annoyed ____ at home? at school?', options: ['about', 'with', 'at', 'of'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: what are you most afraid ____?\nComplete with the correct preposition: what are you most afraid ____?', options: ['of', 'about', 'with', 'at'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: are you ever disappointed ____ your marks at school?\nComplete with the correct preposition: are you ever disappointed ____ your marks at school?', options: ['with', 'at', 'of', 'about'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: Do you ever feel jealous ____ your friend?\nComplete with the correct preposition: Do you ever feel jealous ____ your friend?', options: ['of', 'with', 'about', 'at'], correct: 0 },
+    { type: 'essay', q: 'أكمل بحرف الجر المناسب: Do you ever get bored or annoyed ____ your family?\nComplete with the correct preposition: Do you ever get bored or annoyed ____ your family?', modelAnswer: 'with' }
+  ]
+},
+  {
+  id: 65,
+  name: 'Unit 1: Adjectives with Prepositions (Fill in the Blanks)',
+  icon: '🖊️',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: Are you excited ____ the holiday?\nComplete with the correct preposition: Are you excited ____ the holiday?', options: ['about', 'from', 'with', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: I was really ____ my presents. (ناقص حرف الجر)\nComplete with the correct preposition: I was really ____ my presents.', options: ['with', 'about', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: I\'m sorry about the mess ____ this room.\nComplete with the correct preposition: I\'m sorry about the mess ____ this room.', options: ['in', 'with', 'about', 'of'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: Layla looks ill. I\'m worried ____ her.\nComplete with the correct preposition: Layla looks ill. I\'m worried ____ her.', options: ['about', 'with', 'of', 'from'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: we\'re been watching TV for an hour. I\'m bored ____ it.\nComplete with the correct preposition: we\'re been watching TV for an hour. I\'m bored ____ it.', options: ['with', 'about', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: Are you fried (afraid) ____ snakes?\nComplete with the correct preposition: Are you fried (afraid) ____ snakes?', options: ['of', 'about', 'with', 'from'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: was she angry ____ the litter?\nComplete with the correct preposition: was she angry ____ the litter?', options: ['about', 'with', 'of', 'at'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: you shouldn\'t be jealous ____ Ammar. He has problems too.\nComplete with the correct preposition: you shouldn\'t be jealous ____ Ammar. He has problems too.', options: ['of', 'with', 'about', 'from'], correct: 0 },
+    { type: 'essay', q: 'أكمل بحرف الجر المناسب: I\'m not interested ____ history but I like George play.\nComplete with the correct preposition: I\'m not interested ____ history but I like George play.', modelAnswer: 'in' }
+  ]
+},
+  {
+  id: 66,
+  name: 'Unit 1: Vocabulary (Describing People)',
+  icon: '🧑‍🤝‍🧑',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: my uncle always gives me expensive present. he is very ____.\nComplete: my uncle always gives me expensive present. he is very ____.', options: ['generous', 'sociable', 'kind', 'calm'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Rashid loves meeting new people. He is a very ____ person.\nComplete: Rashid loves meeting new people. He is a very ____ person.', options: ['sociable', 'generous', 'kind', 'calm'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Hasan helped the old woman to cross the road. He is a ____ boy.\nComplete: Hasan helped the old woman to cross the road. He is a ____ boy.', options: ['kind', 'sociable', 'generous', 'calm'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: There is a fire in the building. We have to immediately. Please be ____ and don\'t run.\nComplete: There is a fire in the building. We have to immediately. Please be ____ and don\'t run.', options: ['calm', 'generous', 'sociable', 'fortunate'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: you are very ____. You have a lovely family and a good job.\nComplete: you are very ____. You have a lovely family and a good job.', options: ['fortunate', 'calm', 'kind', 'easy-going'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I was singing and sultan shouted at me and told me to be quiet. Why is he so ____ today?\nComplete: I was singing and sultan shouted at me and told me to be quiet. Why is he so ____ today?', options: ['bad tempered', 'easy-going', 'calm', 'generous'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: my father is always relaxed and he never gets angry. he is usually very ____.\nComplete: my father is always relaxed and he never gets angry. he is usually very ____.', options: ['easy-going', 'bad tempered', 'sociable', 'fortunate'], correct: 0 },
+    { type: 'tf', q: 'كلمة (Generous) تعني كريم.\nThe word (Generous) means kind and giving.', answer: true },
+    { type: 'essay', q: 'من هو الشخص الاجتماعي (Sociable)؟\nWho is a sociable person?', modelAnswer: 'هو الشخص الذي يحب مقابلة الأشخاص الجدد.' }
+  ]
+},
+  {
+  id: 67,
+  name: 'Unit 1: Phone Conversation (Vocabulary)',
+  icon: '📞',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'أكمل المحادثة: Hadi: I\'ve had a scooter ____.\nComplete the conversation: Hadi: I\'ve had a scooter ____.', options: ['accident', 'problem', 'crash', 'tree'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Hadi: I\'ve only broken my glasses and cut my ____.\nComplete the conversation: Hadi: I\'ve only broken my glasses and cut my ____.', options: ['hand', 'leg', 'arm', 'head'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Mum: oh, Hadi, I really ____ that scooter of yours.\nComplete the conversation: Mum: oh, Hadi, I really ____ that scooter of yours.', options: ['hate', 'love', 'like', 'miss'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Hadi: Mum, please calm down. It\'s not very ____.\nComplete the conversation: Hadi: Mum, please calm down. It\'s not very ____.', options: ['serious', 'bad', 'dangerous', 'fast'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Hadi: A ____ ran in front of the scooter.\nComplete the conversation: Hadi: A ____ ran in front of the scooter.', options: ['cat', 'dog', 'bird', 'child'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Hadi: I tried to stop but the road was wet and I crashed into a ____.\nComplete the conversation: Hadi: I tried to stop but the road was wet and I crashed into a ____.', options: ['tree', 'car', 'wall', 'house'], correct: 0 },
+    { type: 'mcq', q: 'أكمل المحادثة: Mum: I\'m coming to ____ you now. Where exactly are you?\nComplete the conversation: Mum: I\'m coming to ____ you now. Where exactly are you?', options: ['help', 'see', 'meet', 'visit'], correct: 0 },
+    { type: 'tf', q: 'هادي تعرض لحادث سكوتر ولكنه لم يصب بأذى شديد.\nHadi had a scooter accident but wasn\'t badly hurt.', answer: true },
+    { type: 'essay', q: 'لماذا تعرض هادي للحادث؟\nWhy did Hadi have the accident?', modelAnswer: 'لأن قطاً ركض أمام السكوتر وكان الطريق مبللاً.' }
+  ]
+},
+  
   
     ] },
     math:    { name: 'الرياضيات',         icon: '📐', chapters: [] }
