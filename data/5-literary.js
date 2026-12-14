@@ -2982,7 +2982,483 @@ window.DATA_5_LITERARY = {
     { type: 'essay', q: 'لماذا تعرض هادي للحادث؟\nWhy did Hadi have the accident?', modelAnswer: 'لأن قطاً ركض أمام السكوتر وكان الطريق مبللاً.' }
   ]
 },
-  
+  {
+  id: 68,
+  name: 'Unit 1: Babylon International Festival (Reading)',
+  icon: '🎭',
+  color: '#D2691E',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: there are ____ main theatres used for the festival.\nComplete: there are ____ main theatres used for the festival.', options: ['three', 'two', 'four', 'five'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: the Babylonian theatre is the largest ____ is the city.\nComplete: the Babylonian theatre is the largest ____ is the city.', options: ['Amphitheatre', 'building', 'hall', 'stage'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: the festival is a popular ____ event and is attended by newspaper, internet and television journalists.\nComplete: the festival is a popular ____ event and is attended by newspaper, internet and television journalists.', options: ['media', 'music', 'sports', 'cultural'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Ninimach temple hall is used for some of the smaller ____ in the festival.\nComplete: Ninimach temple hall is used for some of the smaller ____ in the festival.', options: ['performances', 'meetings', 'exhibitions', 'concerts'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: poets, novelists and short - story writers come to ____ their work aloud and discuss it together.\nComplete: poets, novelists and short - story writers come to ____ their work aloud and discuss it together.', options: ['read', 'write', 'sing', 'draw'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: there are lots of music performances, including folk music, musical theatre, ____ and ballet.\nComplete: there are lots of music performances, including folk music, musical theatre, ____ and ballet.', options: ['opera', 'cinema', 'painting', 'sculpture'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: the theaters are all equipped with excellent ____ and sound equipment.\nComplete: the theaters are all equipped with excellent ____ and sound equipment.', options: ['lighting', 'seating', 'air conditioning', 'decoration'], correct: 0 },
+    { type: 'tf', q: 'أقيم مهرجان بابل الدولي الأول في عام 1987.\nThe first Babylon international festival was held in 1987.', answer: true },
+    { type: 'essay', q: 'ما هو الحدث الإعلامي الشعبي المذكور في النص؟\nWhat is the popular media event mentioned in the text?', modelAnswer: 'مهرجان بابل الدولي (Babylon international festival).' }
+  ]
+},
+{
+  id: 69,
+  name: 'Unit 1: Prepositions Practice',
+  icon: '🧩',
+  color: '#9370DB',
+  questions: [
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: are you excited ____ the holidays?\nComplete with the correct preposition: are you excited ____ the holidays?', options: ['about', 'from', 'with', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: I was really pleased ____ my presents.\nComplete with the correct preposition: I was really pleased ____ my presents.', options: ['with', 'about', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: I\'m sorry ____ the mess in this room.\nComplete with the correct preposition: I\'m sorry ____ the mess in this room.', options: ['about', 'with', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: Layla look ill. I\'m worried ____ her.\nComplete with the correct preposition: Layla look ill. I\'m worried ____ her.', options: ['about', 'with', 'of', 'from'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: We\'ve been watching TV for an hour. I\'m bored ____ it.\nComplete with the correct preposition: We\'ve been watching TV for an hour. I\'m bored ____ it.', options: ['with', 'about', 'of', 'in'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: are you a fraid (afraid) ____ snakes?\nComplete with the correct preposition: are you a fraid (afraid) ____ snakes?', options: ['of', 'about', 'with', 'from'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: was she angry ____ the letter?\nComplete with the correct preposition: was she angry ____ the letter?', options: ['about', 'with', 'of', 'at'], correct: 0 },
+    { type: 'mcq', q: 'أكمل بحرف الجر المناسب: you shouldn\'t be jealous ____ Ammar. He has problems too.\nComplete with the correct preposition: you shouldn\'t be jealous ____ Ammar. He has problems too.', options: ['of', 'with', 'about', 'from'], correct: 0 },
+    { type: 'essay', q: 'أكمل بحرف الجر المناسب: I\'m not interested ____ history but I like geography.\nComplete with the correct preposition: I\'m not interested ____ history but I like geography.', modelAnswer: 'in' }
+  ]
+},
+{
+  id: 70,
+  name: 'Unit 1: Vocabulary Practice (Describing People)',
+  icon: '🧑‍🤝‍🧑',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: I\'m ____. Let\'s go to the cinema.\nComplete: I\'m ____. Let\'s go to the cinema.', options: ['bored', 'worried', 'jealous', 'lazy'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: don\'t buy those pastries. Everything in that shop is too ____.\nComplete: don\'t buy those pastries. Everything in that shop is too ____.', options: ['expensive', 'popular', 'generous', 'easy-going'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: my sister is very ____. She never gets angry.\nComplete: my sister is very ____. She never gets angry.', options: ['easy-going', 'bad-tempered', 'jealous', 'worried'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: we were very ____ when my grandfather was in hospital last month.\nComplete: we were very ____ when my grandfather was in hospital last month.', options: ['worried', 'bored', 'lazy', 'sociable'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: calm down and stop shouting. There\'s no need to be ____.\nComplete: calm down and stop shouting. There\'s no need to be ____.', options: ['bad-tempered', 'easy-going', 'generous', 'popular'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Adel always helps people and gives to charity. He is a very ____ person.\nComplete: Adel always helps people and gives to charity. He is a very ____ person.', options: ['generous', 'bored', 'worried', 'lazy'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Everybody wants to be Karim\'s friend. He is one of the most ____ boys in my school.\nComplete: Everybody wants to be Karim\'s friend. He is one of the most ____ boys in my school.', options: ['popular', 'jealous', 'lazy', 'bad-tempered'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: my aunt farida invites her friends round all the time. She also loves meeting new people. She is very ____.\nComplete: my aunt farida invites her friends round all the time. She also loves meeting new people. She is very ____.', options: ['sociable', 'worried', 'expensive', 'bored'], correct: 0 },
+    { type: 'essay', q: 'ما معنى كلمة (lazy)؟\nWhat is the meaning of (lazy)?', modelAnswer: 'كسول' }
+  ]
+},
+{
+  id: 71,
+  name: 'Unit 1: Vocabulary & Sentences (Meanings)',
+  icon: '📚',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: Faris doesn\'t like you. I think it\'s because you always get better marks than him. He is ____ jealous.\nComplete: Faris doesn\'t like you. I think it\'s because you always get better marks than him. He is ____ jealous.', options: ['probably', 'always', 'never', 'rarely'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: it\'s eleven o\'clock in the morning and you\'re still in bed. Get up and stop being so ____.\nComplete: it\'s eleven o\'clock in the morning and you\'re still in bed. Get up and stop being so ____.', options: ['lazy', 'bored', 'sociable', 'worried'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: the actors were brilliant and the music was excellent. It was a ____ Show.\nComplete: the actors were brilliant and the music was excellent. It was a ____ Show.', options: ['great', 'bad', 'boring', 'expensive'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Muslim women often wear one outside their home. ____\nComplete: Muslim women often wear one outside their home. ____', options: ['Veil', 'Hat', 'Scarf', 'Gloves'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: The opposite of interesting. ____\nComplete: The opposite of interesting. ____', options: ['Boring', 'Exciting', 'Funny', 'Great'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: There were horses, cars and musicians in the ____.\nComplete: There were horses, cars and musicians in the ____.', options: ['procession', 'festival', 'park', 'theatre'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: If everybody likes you, you are ____.\nComplete: If everybody likes you, you are ____.', options: ['popular', 'sociable', 'generous', 'easy-going'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: if you like meeting new people. You are ____.\nComplete: if you like meeting new people. You are ____.', options: ['sociable', 'popular', 'lazy', 'boring'], correct: 0 },
+    { type: 'essay', q: 'أكمل الجملة: this person writes poetry. ____\nComplete: this person writes poetry. ____', modelAnswer: 'Poet' }
+  ]
+},
+{
+  id: 72,
+  name: 'Unit 1: Vocabulary (Jobs & Definitions)',
+  icon: '🧑‍🎨',
+  color: '#DAA520',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: this person\'s job is drawing or painting. ____\nComplete: this person\'s job is drawing or painting. ____', options: ['Artist', 'Writer', 'Poet', 'Actor'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: people who don\'t like working are ____.\nComplete: people who don\'t like working are ____.', options: ['lazy', 'bored', 'sociable', 'worried'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: you see films in a cinema and plays in a ____.\nComplete: you see films in a cinema and plays in a ____.', options: ['theatre', 'museum', 'park', 'exhibition'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: some people give their mother one of these on mother\'s day. ____\nComplete: some people give their mother one of these on mother\'s day. ____', options: ['Present', 'Fireworks', 'Veil', 'Procession'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: artists show their work at an ____.\nComplete: artists show their work at an ____.', options: ['exhibition', 'theatre', 'procession', 'present'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: another word for frightened. ____\nComplete: another word for frightened. ____', options: ['Scared', 'Jealous', 'Bored', 'Lazy'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: did you watch the ____ last night? the sky was beautiful.\nComplete: did you watch the ____ last night? the sky was beautiful.', options: ['fireworks', 'procession', 'exhibition', 'show'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: A person whose job is writing books. ____\nComplete: A person whose job is writing books. ____', options: ['Writer', 'Artist', 'Poet', 'Actor'], correct: 0 },
+    { type: 'essay', q: 'أكمل الجملة: My cousin is rich, beautiful and famous. I sometimes feel a bit of ____ her.\nComplete: My cousin is rich, beautiful and famous. I sometimes feel a bit of ____ her.', modelAnswer: 'jealous' }
+  ]
+},
+{
+  id: 73,
+  name: 'Unit 1: Vocabulary (More Sentences)',
+  icon: '📖',
+  color: '#CD5C5C',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: Fairouz is famous Lebanese ____.\nComplete: Fairouz is famous Lebanese ____.', options: ['singer', 'writer', 'artist', 'musician'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: How much money have you got in the bank? " I\'m not telling you. Don\'t be ____"\nComplete: How much money have you got in the bank? " I\'m not telling you. Don\'t be ____"', options: ['nosy', 'lazy', 'jealous', 'bored'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: My uncle is very ____. He gave my brother a car for his twentieth birthday.\nComplete: My uncle is very ____. He gave my brother a car for his twentieth birthday.', options: ['generous', 'sociable', 'easy-going', 'popular'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: She can play the guitar, the piano and the oud. She is a great ____.\nComplete: She can play the guitar, the piano and the oud. She is a great ____.', options: ['musician', 'singer', 'writer', 'artist'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I\'m happy to wait as long as you like. I am very ____.\nComplete: I\'m happy to wait as long as you like. I am very ____.', options: ['patient', 'bad-tempered', 'worried', 'nosy'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I don\'t have enough money to buy clothes in that shop. ____ is too expensive.\nComplete: I don\'t have enough money to buy clothes in that shop. ____ is too expensive.', options: ['Everything', 'Nothing', 'Something', 'Anything'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: He\'s angry about something again. He is always very ____.\nComplete: He\'s angry about something again. He is always very ____.', options: ['bad-tempered', 'easy-going', 'patient', 'sociable'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: The actors were very good. At the end of the ____ we all stood up and clapped.\nComplete: The actors were very good. At the end of the ____ we all stood up and clapped.', options: ['play', 'exhibition', 'procession', 'fireworks'], correct: 0 },
+    { type: 'essay', q: 'أكمل الجملة: Fairouz is famous Lebanese ____.\nComplete: Fairouz is famous Lebanese ____.', modelAnswer: 'singer' }
+  ]
+},
+{
+  id: 74,
+  name: 'Unit 2: Zero Conditional (الحالة الشرطية الصفرية)',
+  icon: '0️⃣',
+  color: '#2E8B57',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم الحالة الشرطية الصفرية (Zero Conditional)؟\nWhen do we use the Zero Conditional?', options: ['للتعبير عن حقيقة أو حدث متكرر الحدوث', 'للتعبير عن حدث في الماضي', 'للتعبير عن حدث سيحدث في المستقبل', 'للتعبير عن أمنية'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة الحالة الشرطية الصفرية؟\nWhat is the form of the Zero Conditional?', options: ['If + مضارع بسيط , مضارع بسيط', 'If + ماضي بسيط , ماضي بسيط', 'If + مضارع بسيط , مستقبل بسيط', 'If + ماضي تام , مضارع تام'], correct: 0 },
+    { type: 'mcq', q: 'أي من الأفعال التالية يعتبر مضارعاً بسيطاً؟\nWhich of the following verbs is in the Present Simple?', options: ['plays', 'played', 'playing', 'will play'], correct: 0 },
+    { type: 'mcq', q: 'اختر الجملة الصحيحة للحالة الشرطية الصفرية:\nChoose the correct Zero Conditional sentence:', options: ['If you heat ice, it melts.', 'If you heated ice, it melted.', 'If you heat ice, it will melt.', 'If you heat ice, it is melting.'], correct: 0 },
+    { type: 'mcq', q: 'أي من الأفعال المساعدة التالية تعتبر من الأفعال البسيطة؟\nWhich of the following helping verbs is considered Present Simple?', options: ['do/does', 'did', 'will', 'would'], correct: 0 },
+    { type: 'tf', q: 'الحالة الشرطية الصفرية تستخدم للتعبير عن حقائق علمية.\nThe Zero Conditional is used to express scientific facts.', answer: true },
+    { type: 'tf', q: 'في الحالة الشرطية الصفرية نستخدم (will) في جواب الشرط.\nIn the Zero Conditional, we use (will) in the result clause.', answer: false },
+    { type: 'match', q: 'طابق الجزء الأول مع الجزء الثاني (Zero Conditional):\nMatch the first part with the second part (Zero Conditional):', pairs: [{ left: 'If you mix red and yellow', right: 'you get orange' }, { left: 'If it rains', right: 'the grass gets wet' }, { left: 'If you don\'t water plants', right: 'they die' }] },
+    { type: 'essay', q: 'أكمل الجملة: If you heat water to 100 degrees, it ____.\nComplete: If you heat water to 100 degrees, it ____.', modelAnswer: 'boils' }
+  ]
+},
+{
+  id: 75,
+  name: 'Unit 2: Zero Conditional (Correcting Brackets)',
+  icon: '🔧',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: if he (drink) coffee at night, he doesn\'t sleep.\nCorrect the bracket: if he (drink) coffee at night, he doesn\'t sleep.', options: ['drinks', 'drink', 'is drinking', 'drank'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: my mother gets angry if I (be) late.\nCorrect the bracket: my mother gets angry if I (be) late.', options: ['am', 'is', 'are', 'was'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: she gets worried if I (not phone) her.\nCorrect the bracket: she gets worried if I (not phone) her.', options: ['do not phone', 'does not phone', 'am not phoning', 'did not phone'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if I (use) an air dryer, my hair looks beautiful.\nCorrect the bracket: if I (use) an air dryer, my hair looks beautiful.', options: ['use', 'uses', 'am using', 'used'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان الفاعل في القوس اسماً مفرداً، ماذا نفعل بالفعل؟\nIf the subject in the bracket is a singular noun, what do we do to the verb?', options: ['نضيف (s أو es) للفعل', 'نتركه مجرد', 'نستخدم (do)', 'نضيف (ing)'], correct: 0 },
+    { type: 'tf', q: 'في الحالة الشرطية الصفرية، نستخدم المضارع البسيط في كلا الجملتين.\nIn the Zero Conditional, we use Present Simple in both sentences.', answer: true },
+    { type: 'tf', q: 'إذا وجدنا (not) داخل القوس، نستخدم (do/does) قبل الفاعل.\nIf we find (not) inside the bracket, we use (do/does) before the subject.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'he (drink)', right: 'drinks' }, { left: 'I (be)', right: 'am' }, { left: 'I (not phone)', right: 'do not phone' }] },
+    { type: 'essay', q: 'صحح القوس: She (not study) if she is tired.\nCorrect the bracket: She (not study) if she is tired.', modelAnswer: 'does not study' }
+  ]
+},
+{
+  id: 76,
+  name: 'Unit 2: Zero Conditional (More Corrections)',
+  icon: '🛠️',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: who (you/ talk) to if you have problem?\nCorrect the bracket: who (you/ talk) to if you have problem?', options: ['do you talk', 'does you talk', 'are you talking', 'did you talk'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if the water in the engine oils, (stop) he car.\nCorrect the bracket: if the water in the engine oils, (stop) he car.', options: ['stop', 'stops', 'stopped', 'is stopping'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if you have time, (do) some search on the internet.\nCorrect the bracket: if you have time, (do) some search on the internet.', options: ['do', 'does', 'did', 'are doing'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if the phone ring, please (not answer).\nCorrect the bracket: if the phone ring, please (not answer).', options: ['do not answer', 'does not answer', 'not answer', 'are not answering'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if you press the button, nothing (happen).\nCorrect the bracket: if you press the button, nothing (happen).', options: ['happens', 'happen', 'happened', 'is happening'], correct: 0 },
+    { type: 'tf', q: 'إذا كان القوس في جملة استفهامية، نستخدم (do/does) قبل الفاعل.\nIf the bracket is in a question, we use (do/does) before the subject.', answer: true },
+    { type: 'tf', q: 'إذا كان الفاعل غير موجود بعد القوس، نعتبره اسم مفرد ونضيف (s).\nIf the subject is not found after the bracket, we consider it singular and add (s).', answer: true },
+    { type: 'match', q: 'طابق الجملة مع تصحيحها:\nMatch the sentence with its correction:', pairs: [{ left: 'who (you/ talk)', right: 'do you talk' }, { left: 'nothing (happen)', right: 'happens' }, { left: '(not answer)', right: 'do not answer' }] },
+    { type: 'essay', q: 'صحح القوس: What (she / do) if she loses her keys?\nCorrect the bracket: What (she / do) if she loses her keys?', modelAnswer: 'does she do' }
+  ]
+},
+{
+  id: 77,
+  name: 'Unit 2: Using (So) and (Such)',
+  icon: '⚖️',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'ماذا يتبع (So) حسب القاعدة؟\nWhat follows (So) according to the rule?', options: ['صفة أو ظرف', 'اسم موصوف', 'فعل مساعد', 'حرف جر'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يتبع (Such) حسب القاعدة؟\nWhat follows (Such) according to the rule?', options: ['اسم موصوف', 'ظرف فقط', 'فعل ماضٍ', 'ضمير'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: the beach was (so / such) crowded.\nChoose the correct word: the beach was (so / such) crowded.', options: ['so', 'such', 'such a', 'so a'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: it is (so / such) a lovely day.\nChoose the correct word: it is (so / such) a lovely day.', options: ['such', 'so', 'such an', 'so an'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: I had (so / such) strange dreams.\nChoose the correct word: I had (so / such) strange dreams.', options: ['such', 'so', 'such a', 'so a'], correct: 0 },
+    { type: 'mcq', q: 'اختر الكلمة الصحيحة: she drives (so / such) slowly.\nChoose the correct word: she drives (so / such) slowly.', options: ['so', 'such', 'such a', 'so a'], correct: 0 },
+    { type: 'tf', q: 'إذا وجدنا (a/an) بعد الفراغ، نختار (such).\nIf we find (a/an) after the blank, we choose (such).', answer: true },
+    { type: 'tf', q: 'إذا لم نجد (a/an) أو كلمة تنتهي بـ (s)، نختار (so).\nIf we don\'t find (a/an) or a word ending in (s), we choose (so).', answer: true },
+    { type: 'match', q: 'طابق الكلمة مع ما يتبعها:\nMatch the word with what follows it:', pairs: [{ left: 'So', right: 'صفة أو ظرف' }, { left: 'Such', right: 'اسم موصوف' }, { left: 'Such a', right: 'اسم مفرد' }] },
+    { type: 'essay', q: 'اختر الكلمة الصحيحة: It was (so / such) a hot day.\nChoose: It was (so / such) a hot day.', modelAnswer: 'such' }
+  ]
+},
+{
+  id: 78,
+  name: 'Unit 2: Combining Sentences with (So/ Such ... That)',
+  icon: '🔗',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة باستخدام so/such...that: the bed was hard. I couldn\'t sleep.\nRewrite: the bed was hard. I couldn\'t sleep.', options: ['The bed was so hard that I couldn\'t sleep.', 'The bed was such hard that I couldn\'t sleep.', 'The bed was so a hard bed that I couldn\'t sleep.', 'The bed was such so hard that I couldn\'t sleep.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة: it was a hard bed. he couldn\'t sleep.\nRewrite: it was a hard bed. he couldn\'t sleep.', options: ['It was such a hard bed that he couldn\'t sleep.', 'It was so a hard bed that he couldn\'t sleep.', 'It was such hard bed that he couldn\'t sleep.', 'It was so hard bed that he couldn\'t sleep.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة: the weather was bad. We decided to stay at home.\nRewrite: the weather was bad. We decided to stay at home.', options: ['The weather was so bad that we decided to stay at home.', 'The weather was such bad that we decided to stay at home.', 'The weather was so a bad that we decided to stay at home.', 'The weather was such so bad that we decided to stay at home.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملتين إلى جملة واحدة: she worked fast. She finished in one hour.\nRewrite: she worked fast. She finished in one hour.', options: ['She worked so fast that she finished in one hour.', 'She worked such fast that she finished in one hour.', 'She worked so a fast that she finished in one hour.', 'She worked such so fast that she finished in one hour.'], correct: 0 },
+    { type: 'mcq', q: 'ما الذي نضعه بين الجملتين عند دمجهما بـ (so/such)؟\nWhat do we put between the two sentences when combining them with (so/such)?', options: ['that', 'which', 'because', 'who'], correct: 0 },
+    { type: 'tf', q: 'عندما تحتوي جملة السبب على (a/an)، نستخدم (such).\nWhen the reason sentence contains (a/an), we use (such).', answer: true },
+    { type: 'tf', q: 'عندما تنتهي كلمة في جملة السبب بـ (s)، نستخدم (so).\nWhen a word in the reason sentence ends with (s), we use (so).', answer: false },
+    { type: 'match', q: 'طابق الجملة مع الكلمة المناسبة لها:\nMatch the sentence with the suitable word:', pairs: [{ left: 'a hard bed', right: 'such' }, { left: 'hard', right: 'so' }, { left: 'fast', right: 'so' }] },
+    { type: 'essay', q: 'ادمج الجملتين: It was a cold day. We stayed inside.\nCombine: It was a cold day. We stayed inside.', modelAnswer: 'It was such a cold day that we stayed inside.' }
+  ]
+},
+{
+  id: 79,
+  name: 'Unit 2: Exercise F p.47 (So/Such...That)',
+  icon: '✏️',
+  color: '#DC143C',
+  questions: [
+    { type: 'mcq', q: 'ادمج الجملتين: the test was easy. everyone got 100%.\nCombine: the test was easy. everyone got 100%.', options: ['The test was so easy that everyone got 100%', 'The test was such easy that everyone got 100%', 'The test was so an easy that everyone got 100%', 'The test was such so easy that everyone got 100%'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: it was a windy day. we decided not to go out in the boat.\nCombine: it was a windy day. we decided not to go out in the boat.', options: ['It was such a windy day that we decided not to go out in the boat.', 'It was so a windy day that we decided not to go out in the boat.', 'It was such windy day that we decided not to go out in the boat.', 'It was so windy day that we decided not to go out in the boat.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: she has a lot of problems. she doesn\'t know what to do.\nCombine: she has a lot of problems. she doesn\'t know what to do.', options: ['She has such a lot of problems that she doesn\'t know what to do.', 'She has so a lot of problems that she doesn\'t know what to do.', 'She has such lot of problems that she doesn\'t know what to do.', 'She has so lot of problems that she doesn\'t know what to do.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: it was an expensive restaurant. we decided to eat somewhere else.\nCombine: it was an expensive restaurant. we decided to eat somewhere else.', options: ['It was such an expensive restaurant that we decided to eat somewhere else.', 'It was so an expensive restaurant that we decided to eat somewhere else.', 'It was such expensive restaurant that we decided to eat somewhere else.', 'It was so expensive restaurant that we decided to eat somewhere else.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: he woke up late. he missed the first lesson.\nCombine: he woke up late. he missed the first lesson.', options: ['He woke up so late that he missed the first lesson.', 'He woke up such late that he missed the first lesson.', 'He woke up so a late that he missed the first lesson.', 'He woke up such so late that he missed the first lesson.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: they were difficult questions. we couldn\'t answer them.\nCombine: they were difficult questions. we couldn\'t answer them.', options: ['They were such difficult questions that we couldn\'t answer them.', 'They were so difficult questions that we couldn\'t answer them.', 'They were such a difficult questions that we couldn\'t answer them.', 'They were so a difficult questions that we couldn\'t answer them.'], correct: 0 },
+    { type: 'tf', q: 'في جملة (The test was so easy)، نستخدم (so) لأن (easy) صفة.\nIn (The test was so easy), we use (so) because (easy) is an adjective.', answer: true },
+    { type: 'tf', q: 'في جملة (It was such a windy day)، نستخدم (such) لأن الاسم (day) مفرد ويسبقه (a).\nIn (It was such a windy day), we use (such) because the noun (day) is singular and preceded by (a).', answer: true },
+    { type: 'essay', q: 'ادمج الجملتين: It was a lovely day. We went to the beach.\nCombine: It was a lovely day. We went to the beach.', modelAnswer: 'It was such a lovely day that we went to the beach.' }
+  ]
+},
+{
+  id: 80,
+  name: 'Unit 2: Exercise A p.87 (Joining Sentences with So/Such)',
+  icon: '🧩',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'ادمج الجملتين: she\'s worried. she can\'t sleep.\nCombine: she\'s worried. she can\'t sleep.', options: ['She\'s so worried that she can\'t sleep.', 'She\'s such worried that she can\'t sleep.', 'She\'s so a worried that she can\'t sleep.', 'She\'s such so worried that she can\'t sleep.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: we\'re hungry. we could eat a whole sheep.\nCombine: we\'re hungry. we could eat a whole sheep.', options: ['We\'re so hungry that we could eat a whole sheep.', 'We\'re such hungry that we could eat a whole sheep.', 'We\'re so a hungry that we could eat a whole sheep.', 'We\'re such so hungry that we could eat a whole sheep.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: he was thirsty. he drank four glasses of water.\nCombine: he was thirsty. he drank four glasses of water.', options: ['He was so thirsty that he drank four glasses of water.', 'He was such thirsty that he drank four glasses of water.', 'He was so a thirsty that he drank four glasses of water.', 'He was such so thirsty that he drank four glasses of water.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: I had a wonderful dream. I was disappointed when I woke.\nCombine: I had a wonderful dream. I was disappointed when I woke.', options: ['I had such a wonderful dream that I was disappointed when I woke.', 'I had so a wonderful dream that I was disappointed when I woke.', 'I had such wonderful dream that I was disappointed when I woke.', 'I had so wonderful dream that I was disappointed when I woke.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: I\'ve been busy. I haven\'t had time for lunch.\nCombine: I\'ve been busy. I haven\'t had time for lunch.', options: ['I\'ve been so busy that I haven\'t had time for lunch.', 'I\'ve been such busy that I haven\'t had time for lunch.', 'I\'ve been so a busy that I haven\'t had time for lunch.', 'I\'ve been such so busy that I haven\'t had time for lunch.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: they had a nice time in Beirut. they\'ve planning to go there again.\nCombine: they had a nice time in Beirut. they\'ve planning to go there again.', options: ['They had such a nice time in Beirut that they\'re planning to go there again.', 'They had so a nice time in Beirut that they\'re planning to go there again.', 'They had such nice time in Beirut that they\'re planning to go there again.', 'They had so nice time in Beirut that they\'re planning to go there again.'], correct: 0 },
+    { type: 'mcq', q: 'ادمج الجملتين: those cars are expensive. few people can afford them.\nCombine: those cars are expensive. few people can afford them.', options: ['Those cars are so expensive that few people can afford them.', 'Those cars are such expensive that few people can afford them.', 'Those cars are so a expensive that few people can afford them.', 'Those cars are such so expensive that few people can afford them.'], correct: 0 },
+    { type: 'tf', q: 'في جملة (She is worried)، نستخدم (so) لأن (worried) صفة.\nIn (She is worried), we use (so) because (worried) is an adjective.', answer: true },
+    { type: 'essay', q: 'ادمج الجملتين: they made a terrible noise. nobody could sleep.\nCombine: they made a terrible noise. nobody could sleep.', modelAnswer: 'They made such a terrible noise that nobody could sleep.' }
+  ]
+},
+{
+  id: 81,
+  name: 'Unit 2: Making Suggestions (الاقتراح)',
+  icon: '💡',
+  color: '#008080',
+  questions: [
+    { type: 'mcq', q: 'أي من الصيغ التالية تستخدم لتقديم اقتراح؟\nWhich of the following forms is used to make a suggestion?', options: ['Let\'s + فعل مجرد', 'I have + فعل مجرد', 'He does + فعل مجرد', 'They are + فعل مجرد'], correct: 0 },
+    { type: 'mcq', q: 'كيف نكوّن اقتراحاً باستخدام (could)؟\nHow do we make a suggestion using (could)?', options: ['we could + فعل مجرد', 'we could + فعل + ing', 'we could + فعل ثالث', 'we could + s'], correct: 0 },
+    { type: 'mcq', q: 'كيف نسأل عن رأي شخص في اقتراح؟\nHow do we ask someone\'s opinion about a suggestion?', options: ['Why don\'t you/we + فعل مجرد؟', 'Why did you + فعل؟', 'Why you don\'t + فعل؟', 'Why don\'t you + فعل ing؟'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة لتقديم اقتراح:\nChoose the correct form to make a suggestion:', options: ['Shall we visit a museum?', 'Shall we visiting a museum?', 'Shall we visited a museum?', 'Shall we to visit a museum?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الرد المناسب للموافقة على اقتراح؟\nWhat is the suitable response to agree with a suggestion?', options: ['Good idea (فكرة جيدة)', 'I don\'t think so', 'No, thanks', 'Maybe not'], correct: 0 },
+    { type: 'tf', q: 'لرفض اقتراح يمكننا اقتراح شيء بديل.\nTo refuse a suggestion, we can suggest an alternative.', answer: true },
+    { type: 'tf', q: 'عبارة (Would you like to) تستخدم لتقديم اقتراح.\nThe phrase (Would you like to) is used to make a suggestion.', answer: true },
+    { type: 'match', q: 'طابق الصيغة مع وظيفتها:\nMatch the form with its function:', pairs: [{ left: 'Let\'s', right: 'اقتراح' }, { left: 'Good idea', right: 'موافقة' }, { left: 'Shall we', right: 'سؤال عن اقتراح' }] },
+    { type: 'essay', q: 'قدم اقتراحاً لزيارة متحف باستخدام (Let\'s).\nMake a suggestion to visit a museum using (Let\'s).', modelAnswer: 'Let\'s visit a museum.' }
+  ]
+},
+{
+  id: 82,
+  name: 'Unit 2: Suggestions Practice (Exercise C p.37)',
+  icon: '💬',
+  color: '#FF69B4',
+  questions: [
+    { type: 'mcq', q: 'قدم اقتراحاً للذهاب للبولينغ باستخدام (Let\'s):\nMake a suggestion to go bowling using (Let\'s):', options: ['Let\'s go bowling.', 'Let\'s going bowling.', 'Let\'s to go bowling.', 'Let\'s went bowling.'], correct: 0 },
+    { type: 'mcq', q: 'قدم اقتراحاً للذهاب للتزلج باستخدام (We could):\nMake a suggestion to go skating using (We could):', options: ['We could go skating.', 'We could going skating.', 'We could to go skating.', 'We could went skating.'], correct: 0 },
+    { type: 'mcq', q: 'قدم اقتراحاً للذهاب إلى الحديقة باستخدام (Shall we):\nMake a suggestion to go to the park using (Shall we):', options: ['Shall we go to the park?', 'Shall we going to the park?', 'Shall we to go to the park?', 'Shall we went to the park?'], correct: 0 },
+    { type: 'mcq', q: 'قدم اقتراحاً للعب كرة القدم باستخدام (Would you like to):\nMake a suggestion to play football using (Would you like to):', options: ['Would you like to play football?', 'Would you like to playing football?', 'Would you like to played football?', 'Would you like play football?'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الرد المناسب للموافقة على اقتراح (Let\'s go skating)؟\nWhat is the suitable agreement to (Let\'s go skating)?', options: ['Good idea', 'Not really', 'No, thanks', 'I don\'t like it'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الرد المناسب لرفض اقتراح (Why don\'t we go for a walk)؟\nWhat is the suitable refusal to (Why don\'t we go for a walk)?', options: ['Not really, I don\'t like a walk. We could go for swimming.', 'Good idea', 'Yes, let\'s go', 'Sure'], correct: 0 },
+    { type: 'tf', q: 'عبارة (Why don\'t we) تستخدم لتقديم اقتراح.\nThe phrase (Why don\'t we) is used to make a suggestion.', answer: true },
+    { type: 'tf', q: 'لرفض اقتراح، يمكن أن نقول (Good idea).\nTo refuse a suggestion, we can say (Good idea).', answer: false },
+    { type: 'essay', q: 'قدم اقتراحاً لصديقك للذهاب للمشي باستخدام (Why don\'t we).\nMake a suggestion to your friend to go for a walk using (Why don\'t we).', modelAnswer: 'Why don\'t we go for a walk?' }
+  ]
+},
+{
+  id: 83,
+  name: 'Unit 2: Making Deductions (التخمين والتوقع)',
+  icon: '🔍',
+  color: '#8B008B',
+  questions: [
+    { type: 'mcq', q: 'ما الصيغة التي نستخدمها للتخمين عن حدث في الماضي عندما نكون متأكدين؟\nWhich form do we use to make a deduction about the past when we are certain?', options: ['فاعل + must have + p.p', 'فاعل + might have + p.p', 'فاعل + can\'t have + p.p', 'فاعل + should have + p.p'], correct: 0 },
+    { type: 'mcq', q: 'ما الصيغة التي نستخدمها للتخمين عن حدث في الماضي عندما نكون غير متأكدين؟\nWhich form do we use to make a deduction about the past when we are not sure?', options: ['فاعل + might have + p.p', 'فاعل + must have + p.p', 'فاعل + can\'t have + p.p', 'فاعل + will have + p.p'], correct: 0 },
+    { type: 'mcq', q: 'ما الصيغة التي نستخدمها للتخمين عن عدم وقوع حدث في الماضي؟\nWhich form do we use to make a deduction that something didn\'t happen in the past?', options: ['فاعل + can\'t have + p.p', 'فاعل + must have + p.p', 'فاعل + might have + p.p', 'فاعل + could have + p.p'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: she must have (be) sad when her grandmother died.\nCorrect the bracket: she must have (be) sad when her grandmother died.', options: ['been', 'be', 'being', 'was'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: he might have (lose) my number.\nCorrect the bracket: he might have (lose) my number.', options: ['lost', 'lose', 'losing', 'losed'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: they can\'t have (go) out.\nCorrect the bracket: they can\'t have (go) out.', options: ['gone', 'go', 'going', 'went'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Somebody phoned while you were out. I\'m not sure, but it ____ someone from your office.\nComplete: Somebody phoned while you were out. I\'m not sure, but it ____ someone from your office.', options: ['might have been', 'must have been', 'can\'t have been', 'should have been'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I saw all the tourist attractions when I went to America. You ____ everything. You were only there for a week.\nComplete: I saw all the tourist attractions when I went to America. You ____ everything. You were only there for a week.', options: ['can\'t have seen', 'must have seen', 'might have seen', 'should have seen'], correct: 0 },
+    { type: 'essay', q: 'صحح القوس: He must have (forget) his keys.\nCorrect the bracket: He must have (forget) his keys.', modelAnswer: 'forgotten' }
+  ]
+},
+{
+  id: 84,
+  name: 'Unit 2: Making Deductions Practice (Exercise B p.41)',
+  icon: '🕵️',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'حول الجملة للتخمين: this essay is very long. I\'m sure you took days to write it.\nRewrite: this essay is very long. I\'m sure you took days to write it.', options: ['You must have taken days to write it.', 'You might have taken days to write it.', 'You can\'t have taken days to write it.', 'You should have taken days to write it.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملة للتخمين: he hasn\'t called me. perhaps he lost my number.\nRewrite: he hasn\'t called me. perhaps he lost my number.', options: ['He might have lost my number.', 'He must have lost my number.', 'He can\'t have lost my number.', 'He should have lost my number.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملة للتخمين: their car is here, I\'m sure they haven\'t gone out.\nRewrite: their car is here, I\'m sure they haven\'t gone out.', options: ['They can\'t have gone out.', 'They must have gone out.', 'They might have gone out.', 'They should have gone out.'], correct: 0 },
+    { type: 'mcq', q: 'حول الجملة للتخمين: Somebody phoned while you were out. I\'m not sure, but it (be) someone from your office.\nRewrite: Somebody phoned while you were out. I\'m not sure, but it (be) someone from your office.', options: ['might have been', 'must have been', 'can\'t have been', 'should have been'], correct: 0 },
+    { type: 'mcq', q: 'إذا كانت الجملة تعبر عن (I\'m sure) في الماضي، نستخدم:\nIf the sentence expresses (I\'m sure) in the past, we use:', options: ['must have + p.p', 'might have + p.p', 'can\'t have + p.p', 'will have + p.p'], correct: 0 },
+    { type: 'tf', q: 'عندما نكون غير متأكدين من حدث ماضٍ نستخدم (might have + p.p).\nWhen we are not sure about a past event, we use (might have + p.p).', answer: true },
+    { type: 'tf', q: 'عندما نكون متأكدين من عدم حدوث شيء في الماضي، نستخدم (must have + p.p).\nWhen we are sure something didn\'t happen in the past, we use (must have + p.p).', answer: false },
+    { type: 'match', q: 'طابق العبارة مع الأداة المناسبة للتخمين:\nMatch the phrase with the suitable deduction word:', pairs: [{ left: 'I\'m sure', right: 'must have' }, { left: 'perhaps', right: 'might have' }, { left: 'I\'m sure ... haven\'t', right: 'can\'t have' }] },
+    { type: 'essay', q: 'حول الجملة للتخمين: She didn\'t answer the phone. Perhaps she was asleep.\nRewrite: She didn\'t answer the phone. Perhaps she was asleep.', modelAnswer: 'She might have been asleep.' }
+  ]
+},
+{
+  id: 85,
+  name: 'Unit 2: Communication (Past Simple Verbs)',
+  icon: '📱',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'أكمل الفراغ: Yesterday, for example, I ____ to my friend\'s house after school.\nComplete: Yesterday, for example, I ____ to my friend\'s house after school.', options: ['went', 'go', 'going', 'gone'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: I ____ my mother from the bus.\nComplete: I ____ my mother from the bus.', options: ['called', 'call', 'calling', 'calls'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: and ____ her I\'d be late.\nComplete: and ____ her I\'d be late.', options: ['told', 'tell', 'telling', 'tells'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: I ____ a mobile from my father when I started secondary school.\nComplete: I ____ a mobile from my father when I started secondary school.', options: ['got', 'get', 'getting', 'gotten'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: when I ____ secondary school.\nComplete: when I ____ secondary school.', options: ['started', 'start', 'starting', 'starts'], correct: 0 },
+    { type: 'tf', q: 'الفعل (give) في الماضي البسيط يصبح (gave).\nThe verb (give) in Past Simple becomes (gave).', answer: true },
+    { type: 'tf', q: 'الفعل (say) في الماضي البسيط يصبح (said).\nThe verb (say) in Past Simple becomes (said).', answer: true },
+    { type: 'match', q: 'طابق الفعل مع ماضيه:\nMatch the verb with its past form:', pairs: [{ left: 'give', right: 'gave' }, { left: 'tell', right: 'told' }, { left: 'get', right: 'got' }] },
+    { type: 'essay', q: 'أكمل الفراغ: My parents ____ (give) me a mobile phone for my birthday.\nComplete: My parents ____ (give) me a mobile phone for my birthday.', modelAnswer: 'gave' }
+  ]
+},
+{
+  id: 86,
+  name: 'Unit 2: Communication (Past Simple - Part 2)',
+  icon: '📸',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'أكمل الفراغ: Yesterday I ____ this really nice photo of my brother Adel.\nComplete: Yesterday I ____ this really nice photo of my brother Adel.', options: ['took', 'take', 'taken', 'taking'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: He ____ it much.\nComplete: He ____ it much.', options: ['didn\'t like', 'don\'t like', 'doesn\'t like', 'not liked'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: He ____ it was too close.\nComplete: He ____ it was too close.', options: ['said', 'say', 'says', 'saying'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: I ____ my mobile with my own pocket money.\nComplete: I ____ my mobile with my own pocket money.', options: ['bought', 'buy', 'buyed', 'buying'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: They ____ it would be really useful.\nComplete: They ____ it would be really useful.', options: ['thought', 'think', 'thinked', 'thinking'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: And they ____ right.\nComplete: And they ____ right.', options: ['were', 'was', 'are', 'is'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: Some of my friends ____ me birthday cards in the post.\nComplete: Some of my friends ____ me birthday cards in the post.', options: ['sent', 'send', 'sended', 'sending'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الفراغ: but I also ____ a few e-cards.\nComplete: but I also ____ a few e-cards.', options: ['received', 'receive', 'receiving', 'receives'], correct: 0 },
+    { type: 'essay', q: 'أكمل الفراغ: I ____ (buy) my mobile with my own pocket money.\nComplete: I ____ (buy) my mobile with my own pocket money.', modelAnswer: 'bought' }
+  ]
+},
+{
+  id: 87,
+  name: 'Unit 2: Compound Nouns (الأسماء المركبة)',
+  icon: '🧩',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: phone + game\nForm a compound noun: phone + game', options: ['phone game (لعبة الهاتف)', 'game phone', 'phones game', 'phone games'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: laptop + computer\nForm a compound noun: laptop + computer', options: ['laptop computer (كمبيوتر محمول)', 'computer laptop', 'laptop computers', 'computers laptop'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: mobile + phone\nForm a compound noun: mobile + phone', options: ['mobile phone (هاتف محمول)', 'phone mobile', 'mobile phones', 'phones mobile'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: camera + phone\nForm a compound noun: camera + phone', options: ['camera phone (كاميرا هاتف)', 'phone camera', 'camera phones', 'phones camera'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: text + message\nForm a compound noun: text + message', options: ['text message (رسائل نصية)', 'message text', 'text messages', 'messages text'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: pocket + money\nForm a compound noun: pocket + money', options: ['pocket money (مال الجيب)', 'money pocket', 'pockets money', 'money pockets'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: birthday + card\nForm a compound noun: birthday + card', options: ['birthday card (بطاقة عيد ميلاد)', 'card birthday', 'birthday cards', 'cards birthday'], correct: 0 },
+    { type: 'tf', q: 'الاسم المركب (washing machine) يعني غسالة.\nThe compound noun (washing machine) means a machine for washing clothes.', answer: true },
+    { type: 'essay', q: 'كون اسم مركب من الكلمتين: digital + camera\nForm a compound noun: digital + camera', modelAnswer: 'digital camera (كاميرا رقمية)' }
+  ]
+},
+{
+  id: 88,
+  name: 'Unit 2: Compound Nouns & Zero Conditional Practice',
+  icon: '🧩',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: remote + control\nForm a compound noun: remote + control', options: ['remote control (جهاز التحكم)', 'control remote', 'remotes control', 'control remotes'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: radio + alarm\nForm a compound noun: radio + alarm', options: ['radio alarm (تحذير لاسلكي)', 'alarm radio', 'radios alarm', 'alarm radios'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: cash + point\nForm a compound noun: cash + point', options: ['cashpoint (جهاز صرف النقود)', 'point cash', 'cashpoints', 'points cash'], correct: 0 },
+    { type: 'mcq', q: 'كون اسم مركب من الكلمتين: photo + booth\nForm a compound noun: photo + booth', options: ['photo booth (حجرة التصوير)', 'booth photo', 'photos booth', 'booth photos'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: if he drinks coffee at night, ____.\nComplete the conditional: if he drinks coffee at night, ____.', options: ['he doesn\'t sleep', 'he didn\'t sleep', 'he won\'t sleep', 'he is not sleeping'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: my mother gets worried ____.\nComplete the conditional: my mother gets worried ____.', options: ['if I don\'t phone her', 'if I didn\'t phone her', 'if I won\'t phone her', 'if I am not phoning her'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: if I use a hairdryer, ____.\nComplete the conditional: if I use a hairdryer, ____.', options: ['my hair looks nicer', 'my hair looked nicer', 'my hair will look nicer', 'my hair is looking nicer'], correct: 0 },
+    { type: 'tf', q: 'في الحالة الشرطية الصفرية نستخدم المضارع البسيط في كلا الجملتين.\nIn the Zero Conditional, we use Present Simple in both sentences.', answer: true },
+    { type: 'essay', q: 'أكمل الجملة الشرطية: Plants die if they ____ (not get) water.\nComplete: Plants die if they ____ (not get) water.', modelAnswer: 'don\'t get' }
+  ]
+},
+{
+  id: 89,
+  name: 'Unit 2: The Internet (Reading Comprehension)',
+  icon: '🌐',
+  color: '#1E90FF',
+  questions: [
+    { type: 'mcq', q: 'ما هو الإنترنت حسب النص؟\nWhat is the internet according to the text?', options: ['شبكة دولية ضخمة من أجهزة الكمبيوتر', 'برنامج حاسوبي', 'جهاز صغير', 'شركة اتصالات'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يعني اختصار (www)؟\nWhat does (www) mean?', options: ['world wide web (الشبكة العالمية)', 'world web work', 'wide world website', 'web world wide'], correct: 0 },
+    { type: 'mcq', q: 'من اخترع الإنترنت؟\nWho invented the internet?', options: ['تيم بيرنرز-لي وروبرت كايليان', 'ألبرت أينشتاين', 'توماس إديسون', 'غراهام بيل'], correct: 0 },
+    { type: 'mcq', q: 'أين كان العالمان يعملان عندما اخترعا الإنترنت؟\nWhere were the two scientists working when they invented it?', options: ['في سويسرا', 'في أمريكا', 'في بريطانيا', 'في فرنسا'], correct: 0 },
+    { type: 'mcq', q: 'من استخدم الإنترنت في البداية؟\nWho used the internet at first?', options: ['العلماء لتبادل المعلومات', 'الطلاب للدراسة', 'التجار للتسوق', 'الأطباء للعلاج'], correct: 0 },
+    { type: 'tf', q: 'اخترع الإنترنت عالمان يعملان في سويسرا.\nThe internet was invented by two scientists working in Switzerland.', answer: true },
+    { type: 'tf', q: 'استخدم العامة الإنترنت في البداية قبل العلماء.\nThe public used the internet at first before scientists.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Internet', right: 'شبكة دولية من الحواسيب' }, { left: 'Scientists', right: 'العلماء' }, { left: 'Share information', right: 'تبادل المعلومات' }] },
+    { type: 'essay', q: 'لماذا استخدم العلماء الإنترنت في البداية؟\nWhy did scientists use the internet at first?', modelAnswer: 'لتبادل المعلومات (to share information).' }
+  ]
+},
+{
+  id: 90,
+  name: 'Unit 2: The Internet (Reading Comprehension Part 2)',
+  icon: '💻',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'ماذا تحتاج للاتصال بالإنترنت حسب النص؟\nWhat do you need to go online according to the text?', options: ['جهاز كمبيوتر وراوتر أو واي فاي', 'هاتف فقط', 'تلفزيون', 'راديو'], correct: 0 },
+    { type: 'mcq', q: 'بماذا يستخدم المراهقون الأمريكيون الإنترنت؟\nWhat do American teenagers use the internet for?', options: ['إرسال واستقبال البريد الإلكتروني وتصفح الشبكة وتحميل الموسيقى', 'الطبخ فقط', 'مشاهدة التلفزيون', 'اللعب فقط'], correct: 0 },
+    { type: 'mcq', q: 'ما نسبة المراهقين الأمريكيين الذين يستخدمون الإنترنت للبريد الإلكتروني؟\nWhat percentage of American teens use internet for e-mail?', options: ['82%', '50%', '13%', '90%'], correct: 0 },
+    { type: 'mcq', q: 'ما نسبة المراهقين الأمريكيين الذين يستخدمون الإنترنت لتحميل الموسيقى؟\nWhat percentage of American teens use internet to download music?', options: ['50%', '82%', '13%', '75%'], correct: 0 },
+    { type: 'mcq', q: 'ما نسبة المراهقين الأمريكيين الذين لا يستخدمون الإنترنت؟\nWhat percentage of American teens don\'t use the internet?', options: ['13%', '82%', '50%', '20%'], correct: 0 },
+    { type: 'tf', q: 'يحتاج المستخدم إلى جهاز كمبيوتر وراوتر أو واي فاي للاتصال بالإنترنت.\nA user needs a computer and an internet router or wi-fi to go online.', answer: true },
+    { type: 'tf', q: 'كل المراهقين الأمريكيين يستخدمون الإنترنت بنسبة 100%.\nAll American teenagers use the internet at 100%.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Surf the net', right: 'تصفح الشبكة' }, { left: 'Download music', right: 'تحميل الموسيقى' }, { left: 'Instant messaging', right: 'الرسائل الفورية' }] },
+    { type: 'essay', q: 'اذكر استخدامين للمراهقين الأمريكيين للإنترنت.\nMention two uses of the internet by American teenagers.', modelAnswer: 'إرسال واستقبال البريد الإلكتروني، وتصفح الشبكة، وتحميل الموسيقى.' }
+  ]
+},
+{
+  id: 91,
+  name: 'Unit 2: The Internet (Advantages & Disadvantages)',
+  icon: '⚖️',
+  color: '#2E8B57',
+  questions: [
+    { type: 'mcq', q: 'أي مما يلي يعتبر من مزايا الإنترنت؟\nWhich of the following is an advantage of the internet?', options: ['إرسال واستقبال البريد الإلكتروني والبحث', 'إضاعة الوقت', 'خطر على العينين', 'الشعور بالوحدة'], correct: 0 },
+    { type: 'mcq', q: 'أي مما يلي يعتبر من عيوب الإنترنت؟\nWhich of the following is a disadvantage of the internet?', options: ['خطر على العينين وإضاعة الوقت', 'الحصول على المعلومات', 'الرسائل الفورية', 'شراء وبيع الأشياء'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يمكن أن يحدث إذا نظرت إلى شاشة الحاسوب لفترة طويلة؟\nWhat can happen if you look at a computer screen for too long?', options: ['قد تؤذي عينيك', 'تزيد قوتك', 'تصبح سعيداً', 'تزيد معلوماتك'], correct: 0 },
+    { type: 'mcq', q: 'ما هي المشكلة الوحيدة في استخدام الإنترنت حسب النص؟\nWhat is the only trouble with using the internet according to the text?', options: ['الجلوس في نفس المكان لفترة طويلة', 'أنه مكلف', 'أنه صعب', 'أنه غير مفيد'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يسبب تصفح المواقع المختلفة؟\nWhat does browsing different sites cause?', options: ['إضاعة الوقت', 'زيادة التركيز', 'تحسين النظر', 'زيادة الأصدقاء'], correct: 0 },
+    { type: 'tf', q: 'من مزايا الإنترنت شراء وبيع الأشياء.', answer: true },
+    { type: 'tf', q: 'الإنترنت لا يسبب أي مشاكل صحية للعينين.', answer: false },
+    { type: 'match', q: 'طابق الجملة مع التصنيف الصحيح (ميزة/عيب):\nMatch the sentence with its classification:', pairs: [{ left: 'Getting information', right: 'ميزة (Advantage)' }, { left: 'Waste of time', right: 'عيب (Disadvantage)' }, { left: 'Risk to eyes', right: 'عيب (Disadvantage)' }] },
+    { type: 'essay', q: 'اذكر اثنين من عيوب الإنترنت.\nMention two disadvantages of the internet.', modelAnswer: 'خطر على العينين، وإضاعة الوقت، والشعور بالوحدة.' }
+  ]
+},
+{
+  id: 92,
+  name: 'Unit 2: The Mobile Phone (Reading Comprehension)',
+  icon: '📱',
+  color: '#FF69B4',
+  questions: [
+    { type: 'mcq', q: 'أين ومتى تم استخدام أول هاتف محمول؟\nWhere and when was the first mobile phone used?', options: ['في السويد عام 1946', 'في أمريكا عام 1980', 'في اليابان عام 2000', 'في بريطانيا عام 1950'], correct: 0 },
+    { type: 'mcq', q: 'لماذا لم يكن أول هاتف محمول مفيداً جداً؟\nWhy wasn\'t the first mobile phone very useful?', options: ['لأنه استخدم بطارية السيارة وتفرغ بعد ست مكالمات', 'لأنه كان ثقيلاً جداً', 'لأنه كان غالياً', 'لأنه لم يكن يعمل'], correct: 0 },
+    { type: 'mcq', q: 'أي دولة لديها أكبر عدد من الهواتف المحمولة (الصين، الهند، روسيا)؟\nWhich country has the most mobile phones (China, India, Russia)?', options: ['الصين', 'الهند', 'روسيا', 'كلها متساوية'], correct: 0 },
+    { type: 'mcq', q: 'أي دولة من الدول الثلاث لديها أقل عدد من الهواتف المحمولة؟\nWhich of those three countries has the fewest mobile phones?', options: ['الهند', 'الصين', 'روسيا', 'أمريكا'], correct: 0 },
+    { type: 'mcq', q: 'كم مكالمة كان بإمكان أول هاتف محمول إجراؤها قبل أن تفرغ البطارية؟\nHow many calls could the first mobile phone make before the battery ran out?', options: ['ست مكالمات', 'عشر مكالمات', 'مكالمة واحدة', 'ثلاث مكالمات'], correct: 0 },
+    { type: 'tf', q: 'تم استخدام أول هاتف محمول في السويد عام 1946.', answer: true },
+    { type: 'tf', q: 'الصين لديها أقل عدد من الهواتف المحمولة مقارنة بالهند وروسيا.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Battery', right: 'بطارية' }, { left: 'Flat', right: 'فارغة' }, { left: 'Useful', right: 'مفيد' }] },
+    { type: 'essay', q: 'لماذا لم يكن أول هاتف محمول مفيداً؟\nWhy wasn\'t the first mobile phone useful?', modelAnswer: 'لأنه استخدم بطارية السيارة وتفرغت بعد ست مكالمات.' }
+  ]
+},
+{
+  id: 93,
+  name: 'Unit 2: The Mobile Phone (Reading Comprehension Part 2)',
+  icon: '🚗',
+  color: '#FF69B4',
+  questions: [
+    { type: 'mcq', q: 'لماذا كانت الهواتف المحمولة مفيدة بشكل خاص بعد حادثة التسونامي؟\nWhy were mobile phones especially useful after the tsunami?', options: ['لأن عمال الإنقاذ تتبعوا الناس ولتواصل الناس بأحبائهم بعد توقف الخطوط الأرضية', 'لأنها كانت رخيصة', 'لأنها كانت صغيرة الحجم', 'لأنها كانت تعمل بالطاقة الشمسية'], correct: 0 },
+    { type: 'mcq', q: 'لماذا يعتبر استخدام الهاتف المحمول حتى بدون استخدام اليدين خطيراً أثناء القيادة؟\nWhy is using even a hands-free mobile dangerous when driving?', options: ['لأنه يمنع السائق من التركيز على قيادة السيارة', 'لأنه يسبب ضوضاء', 'لأنه يستهلك البطارية', 'لأنه يسبب الحوادث فقط في الليل'], correct: 0 },
+    { type: 'mcq', q: 'من كان قادراً على تتبع الأشخاص الذين لديهم هواتف محمولة بعد التسونامي؟\nWho was able to trace people with mobile phones after the tsunami?', options: ['عمال الإنقاذ', 'المدرسون', 'التجار', 'السياسيون'], correct: 0 },
+    { type: 'mcq', q: 'ما الذي توقف عن العمل بعد حادثة التسونامي؟\nWhat stopped working after the tsunami?', options: ['الخطوط الأرضية (الهواتف الأرضية)', 'الهواتف المحمولة', 'الإنترنت فقط', 'السيارات'], correct: 0 },
+    { type: 'mcq', q: 'ما هو المصطلح الإنجليزي لهاتف "بدون استخدام اليدين"؟\nWhat is the English term for a "hands-free" mobile?', options: ['Hands-free mobile', 'Hand mobile', 'Free phone', 'Wireless'], correct: 0 },
+    { type: 'tf', q: 'الهواتف المحمولة كانت مفيدة بعد التسونامي للتواصل مع الأحباء.', answer: true },
+    { type: 'tf', q: 'الهاتف المحمول بدون يدين آمن تماماً أثناء القيادة.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Rescue workers', right: 'عمال الإنقاذ' }, { left: 'Loved ones', right: 'الأحباء' }, { left: 'Concentrate', right: 'يركز' }] },
+    { type: 'essay', q: 'اذكر سبباً واحداً لخطورة الهاتف أثناء القيادة.\nGive one reason why using a mobile phone is dangerous while driving.', modelAnswer: 'لأنه يمنع السائق من التركيز على قيادة السيارة.' }
+  ]
+},
+{
+  id: 94,
+  name: 'Unit 2: Spelling - Abbreviations (الاختصارات)',
+  icon: '🔤',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'ماذا يعني اختصار (U) في الرسائل النصية؟\nWhat does the abbreviation (U) mean in text messages?', options: ['you', 'are', 'see', 'why'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يعني اختصار (C) في الرسائل النصية؟\nWhat does the abbreviation (C) mean in text messages?', options: ['see', 'you', 'to', 'wait'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يعني اختصار (L8R) في الرسائل النصية؟\nWhat does the abbreviation (L8R) mean in text messages?', options: ['later', 'wait', 'why', 'okay'], correct: 0 },
+    { type: 'mcq', q: 'ماذا يعني اختصار (W8) في الرسائل النصية؟\nWhat does the abbreviation (W8) mean in text messages?', options: ['wait', 'later', 'see', 'are'], correct: 0 },
+    { type: 'mcq', q: 'ما معنى الرسالة: do U want 2 C a film 2night?\nWhat does this text message mean: do U want 2 C a film 2night?', options: ['Do you want to see a film tonight?', 'Do you want to wait for a film tonight?', 'Are you seeing a film tonight?', 'Why do you want a film tonight?'], correct: 0 },
+    { type: 'mcq', q: 'ما معنى الرسالة: Y R U angry 2day?\nWhat does this text message mean: Y R U angry 2day?', options: ['Why are you angry today?', 'Are you angry today?', 'You are angry today?', 'Why are you angry to stay?'], correct: 0 },
+    { type: 'tf', q: 'الاختصار (R) يعني (are).\nThe abbreviation (R) means (are).', answer: true },
+    { type: 'tf', q: 'الاختصار (OK) يعني (okay).\nThe abbreviation (OK) means (okay).', answer: true },
+    { type: 'essay', q: 'اكتب الرسالة بالإنجليزية العادية: talk 2 U L8R!\nWrite in normal English: talk 2 U L8R!', modelAnswer: 'Talk to you later!' }
+  ]
+},
+{
+  id: 95,
+  name: 'Unit 2: Spelling - Missing Vowels (كتابة حروف العلة)',
+  icon: '🔠',
+  color: '#8FBC8F',
+  questions: [
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة (حروف العلة): P_S_T__N (تعني وضع/موقع)\nComplete the word: P_S_T__N (means position)', options: ['Position', 'Postion', 'Posstion', 'Posision'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: PL_G (تعني يوصل)\nComplete the word: PL_G (means plug)', options: ['Plug', 'Pleg', 'Plog', 'Plig'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: PR_SS (تعني يضغط)\nComplete the word: PR_SS (means press)', options: ['Press', 'Prass', 'Priss', 'Pross'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: SL_CT (تعني يختار)\nComplete the word: SL_CT (means select)', options: ['Select', 'Salact', 'Selact', 'Silect'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: _RN (تعني يحول)\nComplete the word: _RN (means turn)', options: ['Turn', 'Torn', 'Tern', 'Tarn'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: _D_N (تعني يصلح)\nComplete the word: _D_N (means fix - wait, check the clue: FX)', options: ['Fix', 'Fax', 'Fox', 'Fex'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: R_GH (عكس كلمة هادئ، تصف البحر)\nComplete the word: R_GH (opposite of calm, describes the sea)', options: ['Rough', 'Rough', 'Raugh', 'Reugh'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الكلمة الناقصة: L_NLY (تشعر بها إذا قضيت وقتاً طويلاً وحدك)\nComplete the word: L_NLY (you feel it if you spend too much time alone)', options: ['Lonely', 'Lanely', 'Linely', 'Lunely'], correct: 0 },
+    { type: 'essay', q: 'أكمل الكلمة الناقصة: _S_F_L (القاموس مفيد جداً عند تعلم اللغة)\nComplete the word: _S_F_L (A dictionary is very ... when you are learning a language)', modelAnswer: 'Useful' }
+  ]
+},
   
     ] },
     math:    { name: 'الرياضيات',         icon: '📐', chapters: [] }
