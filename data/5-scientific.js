@@ -3459,7 +3459,364 @@ window.DATA_5_SCIENTIFIC = {
     { type: 'essay', q: 'أكمل الكلمة الناقصة: _S_F_L (القاموس مفيد جداً عند تعلم اللغة)\nComplete the word: _S_F_L (A dictionary is very ... when you are learning a language)', modelAnswer: 'Useful' }
   ]
 },
-
+{
+  id: 96,
+  name: 'Unit 3: Look vs Look Like (يبدو / يشبه)',
+  icon: '👀',
+  color: '#1E90FF',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم (look / looks) التي تعني (يبدو)؟\nWhen do we use (look / looks) meaning (seems)?', options: ['عندما يأتي بعدها صفة', 'عندما يأتي بعدها اسم', 'عندما يأتي بعدها فعل', 'عندما يأتي بعدها ظرف'], correct: 0 },
+    { type: 'mcq', q: 'متى نستخدم (look like / looks like) التي تعني (يشبه)؟\nWhen do we use (look like / looks like) meaning (resemble)?', options: ['عندما يأتي بعدها اسم', 'عندما يأتي بعدها صفة', 'عندما يأتي بعدها ظرف', 'عندما يأتي بعدها فعل'], correct: 0 },
+    { type: 'mcq', q: 'أي فعل نستخدمه مع الفاعل المفرد (He / She / It)؟\nWhich verb do we use with a singular subject (He / She / It)?', options: ['looks / looks like', 'look / look like', 'do look', 'are look'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: Ahmed (look / looks / looks like / look like) his father.\nChoose: Ahmed (look / looks / looks like / look like) his father.', options: ['looks like', 'looks', 'look', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: she (look / looks / looks like / look like) angry.\nChoose: she (look / looks / looks like / look like) angry.', options: ['looks', 'look', 'looks like', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الإجابة الصحيحة: my cat (look / looks / looks like / look like) a tiger.\nChoose: my cat (look / looks / looks like / look like) a tiger.', options: ['looks like', 'looks', 'look', 'look like'], correct: 0 },
+    { type: 'tf', q: 'في جملة (She looks tired)، نستخدم (looks) لأن بعدها صفة (tired).\nIn (She looks tired), we use (looks) because it is followed by an adjective (tired).', answer: true },
+    { type: 'tf', q: 'في جملة (They look like their mother)، نستخدم (look like) لأن بعدها اسم.\nIn (They look like their mother), we use (look like) because it is followed by a noun.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الكلمة المناسبة:\nMatch the sentence with the suitable word:', pairs: [{ left: 'She ... tired.', right: 'looks' }, { left: 'He ... his father.', right: 'looks like' }, { left: 'They ... happy.', right: 'look' }] },
+    { type: 'essay', q: 'اختر الإجابة الصحيحة: Mona (look / looks / looks like / look like) her mother.\nChoose: Mona (look / looks / looks like / look like) her mother.', modelAnswer: 'looks like' }
+  ]
+},
+{
+  id: 97,
+  name: 'Unit 3: Exercise E p.56 (Look / Look Like Practice)',
+  icon: '🐯',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: my cat (look / looks / looks like / look like) a tiger.\nChoose: my cat (look / looks / looks like / look like) a tiger.', options: ['looks like', 'looks', 'look', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: Fuad (look / looks / looks like / look like) very tired today.\nChoose: Fuad (look / looks / looks like / look like) very tired today.', options: ['looks', 'look', 'looks like', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: Your brother (look / looks / looks like / look like) a business man.\nChoose: Your brother (look / looks / looks like / look like) a business man.', options: ['looks like', 'looks', 'look', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: that book (look / looks / looks like / look like) interesting.\nChoose: that book (look / looks / looks like / look like) interesting.', options: ['looks', 'look', 'looks like', 'look like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: people say that I (look / looks / looks like / look like) my father.\nChoose: people say that I (look / looks / looks like / look like) my father.', options: ['look like', 'look', 'looks', 'looks like'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة: those elephants (look / looks / looks like / look like) ill.\nChoose: those elephants (look / looks / looks like / look like) ill.', options: ['look', 'looks', 'look like', 'looks like'], correct: 0 },
+    { type: 'tf', q: 'في جملة (Fuad looks tired)، نستخدم (looks) لأن بعدها صفة (tired).\nIn (Fuad looks tired), we use (looks) because it is followed by an adjective (tired).', answer: true },
+    { type: 'tf', q: 'في جملة (I look like my father)، نستخدم (look like) لأن بعدها اسم (my father).\nIn (I look like my father), we use (look like) because it is followed by a noun (my father).', answer: true },
+    { type: 'essay', q: 'اكتب جملة تصف فيها شخصاً يشبه شخصاً آخر باستخدام (looks like).\nWrite a sentence describing someone who resembles another person using (looks like).', modelAnswer: 'He looks like his father.' }
+  ]
+},
+{
+  id: 98,
+  name: 'Unit 3: First Conditional (الحالة الشرطية الأولى)',
+  icon: '🔮',
+  color: '#FF4500',
+  questions: [
+    { type: 'mcq', q: 'متى نستخدم الحالة الشرطية الأولى (First Conditional)؟\nWhen do we use the First Conditional?', options: ['للتعبير عن المستقبل', 'للتعبير عن حقائق ثابتة', 'للتعبير عن الماضي', 'للتعبير عن أمنية مستحيلة'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صيغة الحالة الشرطية الأولى؟\nWhat is the form of the First Conditional?', options: ['If + مضارع بسيط , will/can/may + فعل مجرد', 'If + ماضي بسيط , would + فعل مجرد', 'If + مضارع بسيط , مضارع بسيط', 'If + ماضي تام , would have + p.p'], correct: 0 },
+    { type: 'mcq', q: 'أي من الكلمات التالية تدل على وجود الحالة الشرطية الأولى في الجملة؟\nWhich of the following words indicates the First Conditional?', options: ['will / won\'t / can / may', 'did / was / were', 'have / has', 'do / does'], correct: 0 },
+    { type: 'mcq', q: 'ما هو المضارع البسيط الذي يعتبر من الأفعال المساعدة؟\nWhich Present Simple verb is considered a helping verb?', options: ['is/am/are/do/does', 'was/were/did', 'will/would', 'have/had'], correct: 0 },
+    { type: 'mcq', q: 'أي صيغة نستخدم إذا كان الفاعل (He / She / It) في جملة الشرط؟\nWhich form do we use if the subject is (He / She / It) in the if-clause?', options: ['نضيف (s) أو (es) للفعل', 'نترك الفعل مجرد', 'نضيف (ing)', 'نضيف (ed)'], correct: 0 },
+    { type: 'tf', q: 'في الحالة الشرطية الأولى نستخدم المضارع البسيط في جملة (if) ولا نستخدم (will).\nIn the First Conditional, we use Present Simple in the if-clause and we don\'t use (will).', answer: true },
+    { type: 'tf', q: 'إذا وجدنا (not) داخل القوس، نستخدم (do/does) قبل الفاعل.\nIf we find (not) inside the bracket, we use (do/does) before the subject.', answer: true },
+    { type: 'match', q: 'طابق الجملة مع الزمن المناسب:\nMatch the sentence with the correct tense:', pairs: [{ left: 'If it rains, I will stay home.', right: 'First Conditional' }, { left: 'If you heat ice, it melts.', right: 'Zero Conditional' }, { left: 'If I were you, I would go.', right: 'Second Conditional' }] },
+    { type: 'essay', q: 'أكمل الجملة: If I study hard, I ____ (pass) the exam.\nComplete: If I study hard, I ____ (pass) the exam.', modelAnswer: 'will pass' }
+  ]
+},
+{
+  id: 99,
+  name: 'Unit 3: First Conditional (Correcting Brackets)',
+  icon: '🔧',
+  color: '#4169E1',
+  questions: [
+    { type: 'mcq', q: 'صحح القوس: If you (call) Mariam, she will help you with the homework.\nCorrect the bracket: If you (call) Mariam, she will help you with the homework.', options: ['call', 'calls', 'will call', 'called'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if the tickets (be) too expensive, we won\'t go to the concert.\nCorrect the bracket: if the tickets (be) too expensive, we won\'t go to the concert.', options: ['are', 'is', 'will be', 'were'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if the shop (be) shut, I\'ll be annoyed.\nCorrect the bracket: if the shop (be) shut, I\'ll be annoyed.', options: ['is', 'are', 'will be', 'was'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if everybody (come), I will be really disappointed.\nCorrect the bracket: if everybody (come), I will be really disappointed.', options: ['comes', 'come', 'will come', 'came'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if you (not take) drinks with you, you will get very thirsty.\nCorrect the bracket: if you (not take) drinks with you, you will get very thirsty.', options: ['don\'t take', 'doesn\'t take', 'won\'t take', 'not take'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if I become captain, I (give) you a place in the team.\nCorrect the bracket: if I become captain, I (give) you a place in the team.', options: ['will give', 'give', 'gives', 'gave'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: Aziz (not wait) for us if we are late.\nCorrect the bracket: Aziz (not wait) for us if we are late.', options: ['will not wait', 'does not wait', 'not wait', 'did not wait'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (be) annoyed if the shops are shut.\nCorrect the bracket: I (be) annoyed if the shops are shut.', options: ['will be', 'am', 'is', 'was'], correct: 0 },
+    { type: 'essay', q: 'صحح القوس: If she (study) hard, she will pass the exam.\nCorrect the bracket: If she (study) hard, she will pass the exam.', modelAnswer: 'studies' }
+  ]
+},
+{
+  id: 100,
+  name: 'Unit 3: First Conditional Practice (Exercises p.72 & p.85)',
+  icon: '📝',
+  color: '#2E8B57',
+  questions: [
+    { type: 'mcq', q: 'صحح الفراغ: if we ____ stay in a hotel, it will cost a lot.\nCorrect the blank: if we ____ stay in a hotel, it will cost a lot.', options: ['- (بدون شيء)', 'will', 'are', 'did'], correct: 0 },
+    { type: 'mcq', q: 'صحح الفراغ: my uncle will let you stay at his house if you ____ go to London.\nCorrect the blank: my uncle will let you stay at his house if you ____ go to London.', options: ['- (بدون شيء)', 'will', 'are', 'did'], correct: 0 },
+    { type: 'mcq', q: 'صحح الفراغ: if your friends ____ make a lot of noise, your mother will get angry.\nCorrect the blank: if your friends ____ make a lot of noise, your mother will get angry.', options: ['- (بدون شيء)', 'will', 'is', 'does'], correct: 0 },
+    { type: 'mcq', q: 'صحح الفراغ: if you don\'t ____ do something, the drought will become worse.\nCorrect the blank: if you don\'t ____ do something, the drought will become worse.', options: ['- (بدون شيء)', 'will', 'did', 'are'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: I (write) to you if you (give) me your address.\nCorrect the bracket: I (write) to you if you (give) me your address.', options: ['will write / give', 'write / will give', 'will write / will give', 'write / give'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: you (not know) for sure if you (not ask).\nCorrect the bracket: you (not know) for sure if you (not ask).', options: ['will not know / don\'t ask', 'don\'t know / will not ask', 'will not know / will not ask', 'not know / don\'t ask'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if you (not go) to bed now you (feel) very tired in the morning.\nCorrect the bracket: if you (not go) to bed now you (feel) very tired in the morning.', options: ['don\'t go / will feel', 'will not go / feel', 'don\'t go / feel', 'will not go / will feel'], correct: 0 },
+    { type: 'mcq', q: 'صحح القوس: if your brother (phone) I (tell) him you\'re out and I (take) a message.\nCorrect the bracket: if your brother (phone) I (tell) him you\'re out and I (take) a message.', options: ['phones / will tell / will take', 'will phone / tell / take', 'phones / tell / take', 'will phone / will tell / will take'], correct: 0 },
+    { type: 'essay', q: 'صحح القوس: we (not be) able to play tennis if it (start) raining again.\nCorrect the bracket: we (not be) able to play tennis if it (start) raining again.', modelAnswer: 'will not be / starts' }
+  ]
+},
+{
+  id: 101,
+  name: 'Unit 3: Offers and Responses (العروض والرد عليها)',
+  icon: '🤝',
+  color: '#DB7093',
+  questions: [
+    { type: 'mcq', q: 'أي من الصيغ التالية تستخدم لتقديم عرض (Offer)؟\nWhich of the following forms is used to make an offer?', options: ['Shall I + فعل مجرد', 'I will + فعل ماضٍ', 'You should + فعل مجرد', 'They are + فعل'], correct: 0 },
+    { type: 'mcq', q: 'ما الصيغة الصحيحة للعرض على شخص آخر؟\nWhat is the correct form to offer to someone else?', options: ['Would you like me to + فعل مجرد؟', 'Would you like me + فعل؟', 'Are you like to + فعل؟', 'Do you like me + فعل؟'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الرد المناسب للموافقة على عرض؟\nWhat is the suitable response to accept an offer?', options: ['Yes, please (نعم، من فضلك)', 'No, thanks', 'I\'ll do it myself', 'Not really'], correct: 0 },
+    { type: 'mcq', q: 'ما هو الرد المناسب لرفض عرض؟\nWhat is the suitable response to refuse an offer?', options: ['No, thanks (لا شكراً)', 'Yes, please', 'Good idea', 'Sure'], correct: 0 },
+    { type: 'mcq', q: 'اختر الصيغة الصحيحة لتقديم عرض:\nChoose the correct form to make an offer:', options: ['Shall we + فعل مجرد؟', 'Shall we + فعل + ing؟', 'Shall we + فعل ماضٍ؟', 'Shall we + to + فعل؟'], correct: 0 },
+    { type: 'tf', q: 'عبارة (Good idea) تستخدم للموافقة على العرض.\nThe phrase (Good idea) is used to accept an offer.', answer: true },
+    { type: 'tf', q: 'عبارة (I\'ll do it myself, thanks) تستخدم للموافقة على العرض.\nThe phrase (I\'ll do it myself, thanks) is used to accept an offer.', answer: false },
+    { type: 'match', q: 'طابق العرض مع الرد المناسب:\nMatch the offer with the suitable response:', pairs: [{ left: 'Shall I open the window?', right: 'Yes, please' }, { left: 'Would you like me to help you?', right: 'No, thanks' }, { left: 'Shall we go to the cinema?', right: 'Good idea' }] },
+    { type: 'essay', q: 'قدم عرضاً لمساعدة صديقك في حمل الحقيبة باستخدام (Shall I).\nMake an offer to help your friend carry the bag using (Shall I).', modelAnswer: 'Shall I carry the bag for you?' }
+  ]
+},
+{
+  id: 102,
+  name: 'Unit 3: Offers Practice (Making Offers)',
+  icon: '🙋‍♂️',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'رتب الكلمات لتكوين عرض: you / wait / me / to / would?\nPut in order: you / wait / me / to / would?', options: ['Would you like me to wait?', 'Would me like you to wait?', 'You would like me to wait?', 'Would you to wait me like?'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات لتكوين عرض: we / to / come / house / shall / your?\nPut in order: we / to / come / house / shall / your?', options: ['Shall we come to your house?', 'Shall we to come your house?', 'We shall come to your house?', 'Shall come we to your house?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل العرض: ____ I write down the number for you?\nComplete the offer: ____ I write down the number for you?', options: ['Shall', 'Will', 'Do', 'Are'], correct: 0 },
+    { type: 'mcq', q: 'أكمل العرض: ____ we lend you our laptop computer?\nComplete the offer: ____ we lend you our laptop computer?', options: ['Shall', 'Are', 'Did', 'Have'], correct: 0 },
+    { type: 'mcq', q: 'قدم عرضاً لمساعدة الأم في حمل الصناديق:\nMake an offer to help mother carry boxes:', options: ['Shall I help you?', 'Do you help me?', 'You are helping me?', 'I help you?'], correct: 0 },
+    { type: 'mcq', q: 'قدم عرضاً لتعليم الأخ للامتحان:\nMake an offer to teach your brother for the exam:', options: ['Would you like me to teach you?', 'Would you like me teaching you?', 'Are you like to teach?', 'Do you want teach you?'], correct: 0 },
+    { type: 'tf', q: 'عبارة (Good idea) هي رد مناسب للموافقة على العرض.\nThe phrase (Good idea) is a suitable response to accept an offer.', answer: true },
+    { type: 'tf', q: 'عبارة (Would you like me to write that down?) هي صيغة عرض صحيحة.\nThe phrase (Would you like me to write that down?) is a correct offer form.', answer: true },
+    { type: 'essay', q: 'قدم عرضاً لجلب بعض البطاريات باستخدام (Shall we).\nMake an offer to get some batteries using (Shall we).', modelAnswer: 'Shall we get you some batteries?' }
+  ]
+},
+{
+  id: 103,
+  name: 'Unit 3: Offers Practice (More Exercises)',
+  icon: '☕',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'قدم عرضاً باستخدام (would you like): A cup of coffee.\nMake an offer using (would you like): A cup of coffee.', options: ['Would you like a cup of coffee?', 'Would you like cup of coffee?', 'Would you like some cup of coffee?', 'Would you like the cup of coffee?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل العرض: ____ I write down the number for you?\nComplete the offer: ____ I write down the number for you?', options: ['Shall', 'Will', 'Would', 'Do'], correct: 0 },
+    { type: 'mcq', q: 'أكمل العرض: ____ we lend you our laptop computer to do the job?\nComplete the offer: ____ we lend you our laptop computer to do the job?', options: ['Shall', 'Will', 'Would', 'Are'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: you / like / wait / me / to / would / ?\nPut in order: you / like / wait / me / to / would / ?', options: ['Would you like me to wait?', 'Would you like to wait me?', 'You would like me to wait?', 'Would like you me to wait?'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: we / to / come / house / shall / your / ?\nPut in order: we / to / come / house / shall / your / ?', options: ['Shall we come to your house?', 'Shall we to come your house?', 'We shall come to your house?', 'Shall come we to your house?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل العرض: ____ collect your photos from the printers?\nComplete the offer: ____ collect your photos from the printers?', options: ['Shall I', 'Will I', 'Would I', 'Do I'], correct: 0 },
+    { type: 'tf', q: 'إذا بدأت الجملة بـ (a/an/some/the) نستخدم (Would you like) لتقديم عرض.\nIf the sentence starts with (a/an/some/the), we use (Would you like) to make an offer.', answer: true },
+    { type: 'tf', q: 'الصيغة (Shall I + فعل مجرد) تستخدم لتقديم عرض للمساعدة.\nThe form (Shall I + bare verb) is used to make an offer to help.', answer: true },
+    { type: 'essay', q: 'قدم عرضاً لفتح النافذة باستخدام (Shall I).\nMake an offer to open the window using (Shall I).', modelAnswer: 'Shall I open the window?' }
+  ]
+},
+{
+  id: 104,
+  name: 'Unit 3: Contractions (الاختصارات)',
+  icon: '✂️',
+  color: '#8A2BE2',
+  questions: [
+    { type: 'mcq', q: 'ما هو اختصار (Is)؟\nWhat is the contraction of (Is)?', options: ['\'s', '\'re', '\'m', '\'ve'], correct: 0 },
+    { type: 'mcq', q: 'ما هو اختصار (Are)؟\nWhat is the contraction of (Are)?', options: ['\'re', '\'s', '\'m', '\'d'], correct: 0 },
+    { type: 'mcq', q: 'ما هو اختصار (Will not)؟\nWhat is the contraction of (Will not)?', options: ['won\'t', 'willn\'t', 'w\'nt', 'willn\'t'], correct: 0 },
+    { type: 'mcq', q: 'ما هو اختصار (Can not)؟\nWhat is the contraction of (Can not)?', options: ['can\'t', 'cann\'t', 'canot', 'cant\'t'], correct: 0 },
+    { type: 'mcq', q: 'اختر الاختصار الصحيح للجملة: it is one of the few big animals.\nChoose the correct contraction: it is one of the few big animals.', options: ['It\'s one of the few big animals', 'Its one of the few big animals', 'It\'re one of the few big animals', 'It\'m one of the few big animals'], correct: 0 },
+    { type: 'mcq', q: 'اختر الاختصار الصحيح للجملة: it could not get away.\nChoose the correct contraction: it could not get away.', options: ['It couldn\'t get away', 'It could not\'t get away', 'It can\'t get away', 'It couldnt get away'], correct: 0 },
+    { type: 'tf', q: 'اختصار (Have) هو (\'ve).\nThe contraction of (Have) is (\'ve).', answer: true },
+    { type: 'tf', q: 'اختصار (Does not) هو (doesn\'t).\nThe contraction of (Does not) is (doesn\'t).', answer: true },
+    { type: 'essay', q: 'اكتب الجملة بالاختصار: I can not swim.\nWrite with contraction: I can not swim.', modelAnswer: 'I can\'t swim' }
+  ]
+},
+{
+  id: 105,
+  name: 'Unit 3: Exercise D p.66 (Contractions Practice)',
+  icon: '📝',
+  color: '#20B2AA',
+  questions: [
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: Tiger do not normally all act people.\nRewrite with contraction: Tiger do not normally all act people.', options: ['Tiger don\'t normally all act people.', 'Tiger doesn\'t normally all act people.', 'Tiger not normally all act people.', 'Tiger aren\'t normally all act people.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: I thought they had finished their work.\nRewrite with contraction: I thought they had finished their work.', options: ['I thought they\'d finished their work.', 'I thought they\'ve finished their work.', 'I thought they\'s finished their work.', 'I thought they\'re finished their work.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: you must not think about my problems.\nRewrite with contraction: you must not think about my problems.', options: ['You mustn\'t think about my problems.', 'You must not\'t think about my problems.', 'You don\'t must think about my problems.', 'You can\'t think about my problems.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: Oryx do not need much water.\nRewrite with contraction: Oryx do not need much water.', options: ['Oryx don\'t need much water.', 'Oryx doesn\'t need much water.', 'Oryx aren\'t need much water.', 'Oryx not need much water.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: the computers in the office are not working.\nRewrite with contraction: the computers in the office are not working.', options: ['The computers in the office aren\'t working.', 'The computers in the office isn\'t working.', 'The computers in the office don\'t working.', 'The computers in the office wasn\'t working.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: I would like to take a trip to the rain forest.\nRewrite with contraction: I would like to take a trip to the rain forest.', options: ['I\'d like to take a trip to the rain forest.', 'I\'ll like to take a trip to the rain forest.', 'I\'ve like to take a trip to the rain forest.', 'I\'m like to take a trip to the rain forest.'], correct: 0 },
+    { type: 'mcq', q: 'اكتب الجملة بالاختصار: the football games were not very exciting.\nRewrite with contraction: the football games were not very exciting.', options: ['The football games weren\'t very exciting.', 'The football games wasn\'t very exciting.', 'The football games aren\'t very exciting.', 'The football games don\'t very exciting.'], correct: 0 },
+    { type: 'tf', q: 'اختصار (Had) هو (\'d).\nThe contraction of (Had) is (\'d).', answer: true },
+    { type: 'essay', q: 'اكتب الجملة بالاختصار: They will not come tomorrow.\nRewrite with contraction: They will not come tomorrow.', modelAnswer: 'They won\'t come tomorrow.' }
+  ]
+},
+{
+  id: 106,
+  name: 'Unit 3: Order of Adjectives (ترتيب الصفات)',
+  icon: '📏',
+  color: '#DAA520',
+  questions: [
+    { type: 'mcq', q: 'ما هو ترتيب الصفات الصحيح عند وصف اسم؟\nWhat is the correct order of adjectives when describing a noun?', options: ['صفة عامة، حجم، عمر، شكل، لون، جنسية/منشأ، اسم المادة', 'حجم، لون، صفة عامة، عمر', 'لون، شكل، عمر، حجم', 'اسم المادة، لون، صفة عامة'], correct: 0 },
+    { type: 'mcq', q: 'أي من الكلمات التالية تعتبر صفة عامة (General)?\nWhich of the following words is a general adjective?', options: ['Beautiful', 'Large', 'New', 'Round'], correct: 0 },
+    { type: 'mcq', q: 'أي من الكلمات التالية تعتبر صفة حجم (Size)?\nWhich of the following words is a size adjective?', options: ['Small', 'Old', 'Green', 'Iraqi'], correct: 0 },
+    { type: 'mcq', q: 'أي من الكلمات التالية تعتبر صفة لون (Color)?\nWhich of the following words is a color adjective?', options: ['Blue', 'Long', 'Modern', 'Japanese'], correct: 0 },
+    { type: 'mcq', q: 'اختر الترتيب الصحيح: (a / red / big / car)\nChoose the correct order: (a / red / big / car)', options: ['a big red car', 'a red big car', 'a car big red', 'red a big car'], correct: 0 },
+    { type: 'tf', q: 'كلمة (Iraqi) تعتبر صفة جنسية/منشأ.\nThe word (Iraqi) is a nationality/origin adjective.', answer: true },
+    { type: 'tf', q: 'كلمة (Wooden) تعتبر اسم مادة (Material).\nThe word (Wooden) is a material adjective.', answer: true },
+    { type: 'match', q: 'طابق الصفة مع نوعها:\nMatch the adjective with its type:', pairs: [{ left: 'Beautiful', right: 'صفة عامة' }, { left: 'Round', right: 'شكل' }, { left: 'Egyptian', right: 'جنسية/منشأ' }] },
+    { type: 'essay', q: 'رتب الصفات: a / beautiful / small / old / French / table.\nOrder the adjectives: a / beautiful / small / old / French / table.', modelAnswer: 'a beautiful small old French table' }
+  ]
+},
+{
+  id: 107,
+  name: 'Unit 3: Order of Adjectives (Practice)',
+  icon: '🎨',
+  color: '#FF8C00',
+  questions: [
+    { type: 'mcq', q: 'أين توضع أدوات التعريف (a, an, the, my, this) في الجملة؟\nWhere do determiners (a, an, the, my, this) come in a sentence?', options: ['قبل الصفة والاسم', 'بعد الصفة', 'بعد الاسم', 'في نهاية الجملة'], correct: 0 },
+    { type: 'mcq', q: 'إذا كان لدينا لونان في الجملة، ماذا نضع بينهما؟\nIf we have two colors in the sentence, what do we put between them?', options: ['and', 'or', 'but', 'with'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (small / red / this / insect)\nArrange: (small / red / this / insect)', options: ['This small red insect.', 'This red small insect.', 'Small this red insect.', 'Red small this insect.'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (car / black / new / a)\nArrange: (car / black / new / a)', options: ['A new black car.', 'A black new car.', 'New black a car.', 'Black new a car.'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (pretty / the / scarf / blue / yellow / and)\nArrange: (pretty / the / scarf / blue / yellow / and)', options: ['The pretty blue and yellow scarf.', 'The blue and yellow pretty scarf.', 'Pretty the blue and yellow scarf.', 'The pretty yellow and blue scarf.'], correct: 0 },
+    { type: 'tf', q: 'أدوات التعريف تأتي قبل الصفات والاسم دائماً.', answer: true },
+    { type: 'tf', q: 'عند وجود لونين، نضع (and) بينهما.', answer: true },
+    { type: 'match', q: 'طابق الكلمة مع نوعها:', pairs: [{ left: 'This', right: 'أداة تعريف' }, { left: 'Small', right: 'صفة حجم' }, { left: 'Red', right: 'صفة لون' }] },
+    { type: 'essay', q: 'رتب الكلمات: (old / a / house / white)\nArrange: (old / a / house / white)', modelAnswer: 'A white old house' }
+  ]
+},
+{
+  id: 108,
+  name: 'Unit 3: Order of Adjectives (Exercises A p.54 & C p.75)',
+  icon: '📝',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'رتب الكلمات: (car / an / black / expensive)\nArrange: (car / an / black / expensive)', options: ['An expensive black car', 'An black expensive car', 'A expensive black car', 'Expensive an black car'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (your / nice / blue / eyes)\nArrange: (your / nice / blue / eyes)', options: ['Your nice blue eyes', 'Your blue nice eyes', 'Nice your blue eyes', 'Blue nice your eyes'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (carpet / the / small / red)\nArrange: (carpet / the / small / red)', options: ['The small red carpet', 'The red small carpet', 'Small the red carpet', 'Red small the carpet'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (black / cat / the / big)\nArrange: (black / cat / the / big)', options: ['The big black cat', 'The black big cat', 'Big the black cat', 'Black big the cat'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (old / shoes / grey / my)\nArrange: (old / shoes / grey / my)', options: ['My old grey shoes', 'My grey old shoes', 'Old my grey shoes', 'Grey old my shoes'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (is / hotel / a / it / white / big)\nArrange: (is / hotel / a / it / white / big)', options: ['It is a big white hotel', 'It is a white big hotel', 'It a big white is hotel', 'A big white hotel it is'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (they / car / old / an / have / blue)\nArrange: (they / car / old / an / have / blue)', options: ['They have an old blue car', 'They have a blue old car', 'They an old blue car have', 'Have they an old blue car'], correct: 0 },
+    { type: 'tf', q: 'في ترتيب الصفات، الصفة العامة تأتي قبل صفة الحجم.\nIn adjective order, the general adjective comes before the size adjective.', answer: true },
+    { type: 'essay', q: 'رتب الكلمات: (dress / she / green / not / like / that / ugly / will)\nArrange: (dress / she / green / not / like / that / ugly / will)', modelAnswer: 'She will not like that ugly green dress.' }
+  ]
+},
+{
+  id: 109,
+  name: 'Unit 3: Order of Adjectives (Exercises F p.94 & C p.81)',
+  icon: '📏',
+  color: '#4682B4',
+  questions: [
+    { type: 'mcq', q: 'اختر الترتيب الصحيح: he bought her ____ water.\nChoose the correct order: he bought her ____ water.', options: ['expensive gold', 'a gold expensive', 'an expensive gold', 'gold expensive'], correct: 0 },
+    { type: 'mcq', q: 'اختر الترتيب الصحيح: I\'ve just seen a ____ bird.\nChoose the correct order: I\'ve just seen a ____ bird.', options: ['strange blue and red', 'blue and red strange', 'blue, red strange', 'strange red and blue'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (Scottish / a / garden / peaceful)\nArrange: (Scottish / a / garden / peaceful)', options: ['A peaceful Scottish garden.', 'A Scottish peaceful garden.', 'Peaceful a Scottish garden.', 'Scottish a peaceful garden.'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (clothes / traditional / Lebanese)\nArrange: (clothes / traditional / Lebanese)', options: ['Traditional Lebanese clothes', 'Lebanese traditional clothes', 'Traditional clothes Lebanese', 'Clothes traditional Lebanese'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (an / film / Egyptian / interesting)\nArrange: (an / film / Egyptian / interesting)', options: ['An interesting Egyptian film', 'An Egyptian interesting film', 'Interesting an Egyptian film', 'An interesting film Egyptian'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (women / Iraqi / a / kind)\nArrange: (women / Iraqi / a / kind)', options: ['A kind Iraqi woman', 'A Iraqi kind woman', 'Kind a Iraqi woman', 'An kind Iraqi woman'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (poet / Indian / boring / a)\nArrange: (poet / Indian / boring / a)', options: ['A boring Indian poet', 'An Indian boring poet', 'Boring a Indian poet', 'A Indian boring poet'], correct: 0 },
+    { type: 'mcq', q: 'رتب الكلمات: (play / a / strange / Italian)\nArrange: (play / a / strange / Italian)', options: ['A strange Italian play', 'A Italian strange play', 'Strange a Italian play', 'An Italian strange play'], correct: 0 },
+    { type: 'essay', q: 'رتب الكلمات: (Italian / food / delicious)\nArrange: (Italian / food / delicious)', modelAnswer: 'Delicious Italian food' }
+  ]
+},
+{
+  id: 110,
+  name: 'Unit 3: Vocabulary (Verbs - Exercise B)',
+  icon: '🧩',
+  color: '#FF69B4',
+  questions: [
+    { type: 'mcq', q: 'أكمل الجملة: we must try to ____ the environment around the industrial site.\nComplete: we must try to ____ the environment around the industrial site.', options: ['protect', 'hunt', 'recycle', 'breed'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I ____ I will get a job with the oil company.\nComplete: I ____ I will get a job with the oil company.', options: ['expect', 'recharge', 'rewrote', 'rebuild'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: don\'t throw those plastic plates away. We can clean them and ____ them.\nComplete: don\'t throw those plastic plates away. We can clean them and ____ them.', options: ['reuse', 'killed', 'protect', 'breed'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: the hotel was damaged by the tsunami. They had to ____ it.\nComplete: the hotel was damaged by the tsunami. They had to ____ it.', options: ['rebuild', 'rewrite', 'recycle', 'recharge'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: I couldn\'t decide what to tell her. I ____ the letter four times.\nComplete: I couldn\'t decide what to tell her. I ____ the letter four times.', options: ['rewrote', 'reused', 'recycled', 'protected'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: People around here ____ with falcons. It\'s a traditional sport.\nComplete: People around here ____ with falcons. It\'s a traditional sport.', options: ['hunt', 'breed', 'recycle', 'recharge'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: don\'t forget to ____ your mobile phone - you\'ll need it.\nComplete: don\'t forget to ____ your mobile phone - you\'ll need it.', options: ['recharge', 'reuse', 'rebuild', 'rewrite'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة: Pollution from that factory has ____ most of the fish in the river near here.\nComplete: Pollution from that factory has ____ most of the fish in the river near here.', options: ['killed', 'bred', 'hunted', 'protected'], correct: 0 },
+    { type: 'essay', q: 'أكمل الجملة: It is possible to ____ most of the metal parts in computers.\nComplete: It is possible to ____ most of the metal parts in computers.', modelAnswer: 'recycle' }
+  ]
+},
+{
+  id: 111,
+  name: 'Unit 3: Communication & First Conditional Matching',
+  icon: '💬',
+  color: '#8B4513',
+  questions: [
+    { type: 'mcq', q: 'طابق الجملة مع الرد المناسب: Almost everything is ready for the party.\nMatch the sentence with the suitable reply: Almost everything is ready for the party.', options: ['what else have we got to do?', 'What did she say?', 'Do you mean it\'s broken down?', 'How long will he be away?'], correct: 0 },
+    { type: 'mcq', q: 'طابق الجملة مع الرد المناسب: I spoke to the maths teacher about your exam result.\nMatch: I spoke to the maths teacher about your exam result.', options: ['What did she say?', 'what else have we got to do?', 'do they really?', 'I think he did.'], correct: 0 },
+    { type: 'mcq', q: 'طابق الجملة مع الرد المناسب: If the car\'s not fixed, we\'ll have to take a taxi.\nMatch: If the car\'s not fixed, we\'ll have to take a taxi.', options: ['Do you mean it\'s broken down?', 'What did she say?', 'How long will he be away?', 'I think he did.'], correct: 0 },
+    { type: 'mcq', q: 'طابق الجملة مع الرد المناسب: your father is going to Germany on business.\nMatch: your father is going to Germany on business.', options: ['How long will he be away?', 'do they really?', 'what else have we got to do?', 'I think he did.'], correct: 0 },
+    { type: 'mcq', q: 'طابق الجملة مع الرد المناسب: your cousins want to come and stay for a week.\nMatch: your cousins want to come and stay for a week.', options: ['do they really?', 'What did she say?', 'How long will he be away?', 'Do you mean it\'s broken down?'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: if you have any problems, ____\nComplete the First Conditional: if you have any problems, ____', options: ['will you call me?', 'you called me', 'you would call me', 'you have called me'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: if the zoo has any success breeding gorillas, ____\nComplete: if the zoo has any success breeding gorillas, ____', options: ['they will be put back into the wild', 'they were put back', 'they are putting back', 'they would be put back'], correct: 0 },
+    { type: 'mcq', q: 'أكمل الجملة الشرطية: if the panda becomes extinct, ____\nComplete: if the panda becomes extinct, ____', options: ['the Chinese will feel very sad about it', 'the Chinese felt sad', 'the Chinese are feeling sad', 'the Chinese would feel sad'], correct: 0 },
+    { type: 'essay', q: 'أكمل الجملة الشرطية: if you throw away your phone, ____\nComplete: if you throw away your phone, ____', modelAnswer: 'it will end up on a rubbish dump.' }
+  ]
+},
+{
+  id: 112,
+  name: 'Unit 3: Endangered Animals - The Right Whale',
+  icon: '🐋',
+  color: '#1E90FF',
+  questions: [
+    { type: 'mcq', q: 'لماذا يسمى الحوت الصائب (Right whale) بهذا الاسم؟\nWhy is it called the (right) whale?', options: ['لأنه الحوت الصائب للصيد', 'لأنه يعيش في المحيط الأيمن', 'لأنه الحوت الأكبر حجماً', 'لأنه سريع السباحة'], correct: 0 },
+    { type: 'mcq', q: 'لماذا يكون صيد الحوت الصائب سهلاً؟\nWhy is it easy to catch the right whale?', options: ['لأنه بطيء الحركة', 'لأنه يعيش قرب الشاطئ', 'لأنه لا يرى جيداً', 'لأنه كبير الحجم فقط'], correct: 0 },
+    { type: 'mcq', q: 'ما هي صفات الحوت الصائب حسب النص؟\nWhat are the characteristics of the right whale according to the text?', options: ['بطيء وفي جسمه الكثير من الزيت', 'سريع جداً وذكي', 'يعيش في الأنهار', 'صغير الحجم'], correct: 0 },
+    { type: 'mcq', q: 'لماذا لا تتزايد أعداد الحوت الصائب؟\nWhy isn\'t the population of the right whale increasing?', options: ['بسبب تلوث البحر', 'بسبب قلة الطعام', 'بسبب الحروب', 'بسبب البرد الشديد'], correct: 0 },
+    { type: 'mcq', q: 'كيف يمكن إنقاذ الحوت الصائب؟\nHow can we save the right whale?', options: ['يجب أن نقلل من التلوث (cut pollution)', 'يجب أن نزيد الصيد', 'يجب أن ننقله لمكان آخر', 'يجب أن نتركه وشأنه'], correct: 0 },
+    { type: 'tf', q: 'الحوت الصائب هو الحوت المناسب والصحيح للصيد.', answer: true },
+    { type: 'tf', q: 'تزداد أعداد الحوت الصائب بسبب نقاء مياه البحر.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Right whale', right: 'الحوت الصائب' }, { left: 'Pollution', right: 'التلوث' }, { left: 'Slow', right: 'بطيء' }] },
+    { type: 'essay', q: 'كيف يمكننا مساعدة الحوت الصائب على البقاء؟\nHow can we help the right whale survive?', modelAnswer: 'يجب أن نقلل من تلوث البحر (cut pollution).' }
+  ]
+},
+{
+  id: 113,
+  name: 'Unit 3: Endangered Animals - Mountain Gorilla',
+  icon: '🦍',
+  color: '#556B2F',
+  questions: [
+    { type: 'mcq', q: 'أين يوجد فقط 350 من الحوت الصائب؟\nWhere are there only 350 of the right whale?', options: ['في شمال الأطلسي', 'في المحيط الهندي', 'في البحر المتوسط', 'في المحيط الهادئ'], correct: 0 },
+    { type: 'mcq', q: 'لماذا انخفض عدد الحوت الصائب إلى 350؟\nWhy did the number of right whales drop to 350?', options: ['بسبب قتل الصيادين لها', 'بسبب التلوث فقط', 'بسبب قلة الطعام', 'بسبب الأمراض'], correct: 0 },
+    { type: 'mcq', q: 'أين تعيش الغوريلا الجبلية؟\nWhere do Mountain Gorillas live?', options: ['في الغابة', 'في الصحراء', 'في الجبال الجليدية', 'في البحر'], correct: 0 },
+    { type: 'mcq', q: 'لماذا أصبحت موائل الغوريلا أصغر؟\nWhy is Gorilla\'s habitat getting smaller?', options: ['لأن الناس يقطعون الأشجار ويدمرون الغابة', 'لأن الغوريلا تهاجر', 'لأن المناخ يتغير فقط', 'لأن الجبال تذوب'], correct: 0 },
+    { type: 'mcq', q: 'هل صيد الغوريلا قانوني أم غير قانوني؟\nIs hunting Gorilla legal or illegal?', options: ['غير قانوني (Illegal)', 'قانوني (Legal)', 'مسموح في بعض الأحيان', 'مباح للعلماء فقط'], correct: 0 },
+    { type: 'mcq', q: 'كيف يمكننا إنقاذ الغوريلا حسب النص؟\nHow can we save Gorillas according to the text?', options: ['أن نوقف صيدها ونكثرها في حدائق الحيوان', 'أن نتركها وشأنها', 'أن ننقلها إلى الصحراء', 'أن نزيد قطع الأشجار'], correct: 0 },
+    { type: 'tf', q: 'الغوريلا الجبلية تعيش في الغابة.', answer: true },
+    { type: 'tf', q: 'صيد الغوريلا قانوني ومباح للجميع.', answer: false },
+    { type: 'essay', q: 'لماذا أصبحت موائل الغوريلا أصغر؟\nWhy is Gorilla\'s habitat getting smaller?', modelAnswer: 'لأن الناس يقطعون الأشجار ويدمرون الغابة.' }
+  ]
+},
+{
+  id: 114,
+  name: 'Unit 3: Endangered Animals - Giant Panda & Tiger',
+  icon: '🐼',
+  color: '#3CB371',
+  questions: [
+    { type: 'mcq', q: 'ماذا تأكل الباندا العملاقة؟\nWhat do pandas eat?', options: ['نبات الخيزران (Bamboo)', 'اللحوم', 'الأسماك', 'الحشرات'], correct: 0 },
+    { type: 'mcq', q: 'أين يمكن أن تعيش الباندا ولماذا؟\nWhere can a panda live and why?', options: ['في مكان يكثر فيه نبات الخيزران لأنها تأكله', 'في الصحراء لأنها تحب الحرارة', 'في الجبال الثلجية', 'في البحر'], correct: 0 },
+    { type: 'mcq', q: 'ما هي مشكلة الباندا حسب النص؟\nWhat is the panda\'s problem?', options: ['إذا دمر الناس بيئتها فلا تستطيع الانتقال لمكان آخر', 'لا تجد ماءً كافياً', 'تعاني من الأمراض', 'لا تستطيع السباحة'], correct: 0 },
+    { type: 'mcq', q: 'هل القانون ضد صيد النمور؟\nIs law against hunting tigers?', options: ['نعم، وهو غير قانوني (illegal)', 'لا، الصيد قانوني', 'مسموح في بعض الأوقات', 'غير محدد في النص'], correct: 0 },
+    { type: 'mcq', q: 'لماذا لا يزال هناك الكثير من صيد النمور؟\nWhy is there still a lot of tiger hunting?', options: ['لأن الناس يعتقدون أن النمور خطرة، ولأن عظامها تستخدم في الطب الصيني', 'لأنها تأكل الناس', 'لأنها تعيش في المدن', 'لأنها كثيرة العدد'], correct: 0 },
+    { type: 'tf', q: 'الباندا تأكل نبات الخيزران.', answer: true },
+    { type: 'tf', q: 'صيد النمور قانوني ومباح.', answer: false },
+    { type: 'match', q: 'طابق الحيوان مع صفته:\nMatch the animal with its feature:', pairs: [{ left: 'Panda', right: 'يأكل الخيزران' }, { left: 'Tiger', right: 'عظامه تستخدم في الطب الصيني' }, { left: 'Right whale', right: 'بطيء وفي جسمه زيت'}] },
+    { type: 'essay', q: 'لماذا يعتبر صيد النمور خطأً؟\nWhy is hunting tigers wrong?', modelAnswer: 'لأنه غير قانوني ولأن النمور مهددة بالانقراض.' }
+  ]
+},
+  {
+  id: 115,
+  name: 'Unit 3: The Arabian Oryx (حيوان المها العربية)',
+  icon: '🦌',
+  color: '#DAA520',
+  questions: [
+    { type: 'mcq', q: 'ما هو حيوان المها (Oryx)؟\nWhat is the Oryx?', options: ['ظبي جميل ذو قرنين طويلين', 'طائر كبير', 'حوت كبير', 'نمر مفترس'], correct: 0 },
+    { type: 'mcq', q: 'أين يمكن أن يعيش حيوان المها؟\nWhere can the Oryx live?', options: ['في الصحراء', 'في الغابة', 'في البحر', 'في الجبال الجليدية'], correct: 0 },
+    { type: 'mcq', q: 'من أين يحصل المها على معظم الماء؟\nWhere does the Oryx get most of its water?', options: ['من النباتات التي يأكلها في المساء عندما يكون في أوراقها ماء', 'من الأنهار', 'من المطر فقط', 'من الندى الصباحي'], correct: 0 },
+    { type: 'mcq', q: 'كيف كان عدد المها في شبه الجزيرة العربية في الستينيات؟\nHow was the Oryx population in the Arabian Peninsula in the 1960s?', options: ['كان صغيراً جداً', 'كان كبيراً جداً', 'انقرض تماماً', 'لا يوجد معلومات'], correct: 0 },
+    { type: 'mcq', q: 'لماذا كان المها مهدداً بالانقراض؟\nWhy was the Oryx endangered?', options: ['بسبب الصيد (hunting)', 'بسبب الجفاف', 'بسبب الأمراض', 'بسبب تغير المناخ'], correct: 0 },
+    { type: 'tf', q: 'المها حيوان يعيش في الصحراء.', answer: true },
+    { type: 'tf', q: 'المها يحصل على الماء من الأنهار الكبيرة.', answer: false },
+    { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Oryx', right: 'المها' }, { left: 'Desert', right: 'الصحراء' }, { left: 'Hunting', right: 'الصيد' }] },
+    { type: 'essay', q: 'لماذا كان المها مهدداً بالانقراض؟\nWhy was the Oryx endangered?', modelAnswer: 'بسبب الصيد الجائر (hunting).' }
+  ]
+},
+  {
+  id: 116,
+  name: 'Unit 3: The Arabian Oryx (Part 2)',
+  icon: '🏜️',
+  color: '#CD853F',
+  questions: [
+    { type: 'mcq', q: 'لماذا كان يتم صيد حيوان المها (Oryx)؟\nWhy was the Oryx hunted?', options: ['لسببين: لحمة من قبل البدو، وللرياضة من قبل أهل المدينة', 'للحصول على جلده فقط', 'للطب الصيني', 'لبيعه في حدائق الحيوان'], correct: 0 },
+    { type: 'mcq', q: 'متى تم اصطياد آخر حيوان مها بري؟\nWhen was the last wild Oryx shot?', options: ['في عام 1972', 'في عام 1960', 'في عام 1990', 'في عام 2000'], correct: 0 },
+    { type: 'mcq', q: 'لماذا كان المها قادراً على البقاء في الماضي وليس اليوم؟\nWhy could the Oryx survive in the past but not today?', options: ['لأن الصيادين كانوا يركبون الخيول قديماً، أما اليوم فيستخدمون سيارات الدفع الرباعي السريعة', 'لأن الصحراء أصبحت أكثر برودة', 'لأن المها أصبح أضعف', 'لأن الطعام قل'], correct: 0 },
+    { type: 'mcq', q: 'لماذا احتفظت حدائق الحيوان بحيوان المها؟\nWhy did the zoos get the Oryx?', options: ['لتكاثره وزيادة عدده', 'لبيعه للناس', 'لدراسته فقط', 'لحمايته من السرقة'], correct: 0 },
+    { type: 'mcq', q: 'ما هو عدد حيوان المها البري اليوم؟\nWhat is the population of wild Oryx today?', options: ['حوالي 900', 'حوالي 100', 'حوالي 5000', 'انقرض تماماً'], correct: 0 },
+    { type: 'tf', q: 'كان البدو يصطادون المها للحومه بينما أهل المدينة للرياضة.', answer: true },
+    { type: 'tf', q: 'آخر حيوان مها بري تم اصطياده في عام 1972.', answer: true },
+   { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Bedouin', right: 'البدو' }, { left: 'Sport', right: 'رياضة' }, { left: 'Breed', right: 'تكاثر' }] },
+    { type: 'essay', q: 'كيف ساعدت حدائق الحيوان في إنقاذ المها؟\nHow did zoos help save the Oryx?', modelAnswer: 'باحتضانها لتكاثرها وزيادة عددها (to breed and build up its number).' } 
+    ]
+  }
     ] }
   }
 };

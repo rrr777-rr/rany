@@ -3815,8 +3815,8 @@ window.DATA_5_LITERARY = {
     { type: 'tf', q: 'آخر حيوان مها بري تم اصطياده في عام 1972.', answer: true },
   { type: 'match', q: 'طابق الكلمة مع معناها:\nMatch the word with its meaning:', pairs: [{ left: 'Bedouin', right: 'البدو' }, { left: 'Sport', right: 'رياضة' }, { left: 'Breed', right: 'تكاثر' }] },
     { type: 'essay', q: 'كيف ساعدت حدائق الحيوان في إنقاذ المها؟\nHow did zoos help save the Oryx?', modelAnswer: 'باحتضانها لتكاثرها وزيادة عددها (to breed and build up its number).' }
-  },
-  
+    ]
+  }
     ] },
     math:    { name: 'الرياضيات',         icon: '📐', chapters: [] }
   }
