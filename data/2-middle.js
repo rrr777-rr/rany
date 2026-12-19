@@ -500,8 +500,8 @@ window.DATA_2_MIDDLE = {
   ]
   },
 
-],
-  social:      { name: 'الاجتماعيات',       icon: '🌍', chapters: [] },
-    computer:    { name: 'الحاسوب',           icon: '💻', chapters: [] },
-    }
-};
+]},
+  social:      { name: 'الاجتماعيات',       icon: '🌍', chapters: [] }
+ computer:    { name: 'الحاسوب',           icon: '💻', chapters: [] }
+}
+  };
